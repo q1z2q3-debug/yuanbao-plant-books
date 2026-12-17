@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–13 辑 · 130 种）
+《植物大世界》田字格标注对照表（1–14 辑 · 140 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -131,3 +131,13 @@
 第13辑 | 红掌 | hóng zhǎng | Anthurium andraeanum | 花烛、安祖花、火鹤花
 第13辑 | 马蹄莲 | mǎ tí lián | Zantedeschia aethiopica | 海芋（台湾别称）、白马蹄莲类
 第13辑 | 唐菖蒲 | táng chāng pú | Gladiolus × gandavensis | 剑兰、十样锦、菖兰、十三太保
+第14辑 | 芍药 | sháo yào | Paeonia lactiflora | 将离草、没骨花、花中宰相
+第14辑 | 花毛茛 | huā máo gèn | Ranunculus asiaticus | 洋牡丹、芹菜花、波斯毛茛
+第14辑 | 紫罗兰 | zǐ luó lán | Matthiola incana | 草桂花、草紫罗兰
+第14辑 | 金鱼草 | jīn yú cǎo | Antirrhinum majus | 龙头花、龙口花
+第14辑 | 飞燕草 | fēi yàn cǎo | Delphinium（翠雀属切花类群） | 翠雀、大花飞燕草
+第14辑 | 香豌豆 | xiāng wān dòu | Lathyrus odoratus | 麝香豌豆、花豌豆
+第14辑 | 星辰花 | xīng chén huā | Limonium sinuatum | 补血草、不凋花、干花勿忘我
+第14辑 | 石斛兰 | shí hú lán | Dendrobium（秋石斛杂交类群） | 父亲之花、蝴蝶石斛
+第14辑 | 文心兰 | wén xīn lán | Oncidium（杂交类群） | 舞女兰、吉祥兰
+第14辑 | 薰衣草 | xūn yī cǎo | Lavandula angustifolia | 灵香草、香草之后
