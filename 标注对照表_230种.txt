@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–22 辑 · 220 种）
+《植物大世界》田字格标注对照表（1–23 辑 · 230 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -221,3 +221,13 @@
 第22辑 | 枸杞 | gǒu qǐ | Lycium barbarum | 宁夏枸杞、枸杞子、红耳坠、甜菜子、西枸杞
 第22辑 | 五味子 | wǔ wèi zǐ | Schisandra chinensis | 北五味子、玄及、会及、山花椒（茎藤代称）
 第22辑 | 艾草 | ài cǎo | Artemisia argyi | 艾、艾叶、医草、蕲艾、炙草
+第23辑 | 棉花 | mián huā | Gossypium hirsutum（陆地棉；栽培种另有亚洲棉、草棉、海岛棉） | 陆地棉、美棉、吉贝（古称）、白叠（古称）
+第23辑 | 苎麻 | zhù má | Boehmeria nivea | 紵（古称）、中国草（China Grass）、白麻、青麻、银苧
+第23辑 | 亚麻 | yà má | Linum usitatissimum | 胡麻（古称）、亚麻籽、油用亚麻／纤用亚麻
+第23辑 | 黄麻 | huáng má | Corchorus capsularis（圆果黄麻；另有长果黄麻 C. olitorius） | 络麻、绿麻、荚头麻、圆果黄麻
+第23辑 | 剑麻 | jiàn má | Agave sisalana | 西色尔麻、菠萝麻、凤尾兰（俗称）、Sisal
+第23辑 | 蕉麻 | jiāo má | Musa textilis | 马尼拉麻、宿务麻、达沃麻、Abaca
+第23辑 | 葛 | gé | Pueraria montana var. lobata（旧作 Pueraria lobata） | 野葛、葛藤、山葛藤、葛根（根）、葛花（花）
+第23辑 | 构树 | gòu shù | Broussonetia papyrifera | 楮、谷（谷木）、构皮树、纸皮、恶木（古称）
+第23辑 | 桑树 | sāng shù | Morus alba | 桑、白桑、家桑、蚕桑、桑葚（果）、东方神木（美称）
+第23辑 | 杉木 | shān mù | Cunninghamia lanceolata | 沙木、沙树、刺杉、香杉、正杉
