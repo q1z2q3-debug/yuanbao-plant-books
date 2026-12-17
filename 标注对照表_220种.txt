@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–21 辑 · 210 种）
+《植物大世界》田字格标注对照表（1–22 辑 · 220 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -211,3 +211,13 @@
 第21辑 | 迷迭香 | mí dié xiāng | Salvia rosmarinus（旧作 Rosmarinus officinalis） | 海之露、Rosemary、迷迭香茶（嫩叶制）
 第21辑 | 肉豆蔻 | ròu dòu kòu | Myristica fragrans | 玉果、肉果、Nutmeg、肉豆蔻衣（假种皮，Mace）
 第21辑 | 香荚兰 | xiāng jiá lán | Vanilla planifolia | 香草荚、香荚兰豆荚、波旁香荚兰、Vanilla
+第22辑 | 人参 | rén shēn | Panax ginseng | 棒槌、地精、神草、人衔（古称）
+第22辑 | 甘草 | gān cǎo | Glycyrrhiza uralensis（药用亦含胀果甘草、光果甘草） | 国老、甜草、乌拉尔甘草、蜜甘
+第22辑 | 当归 | dāng guī | Angelica sinensis | 秦归、云归、西当归、岷归
+第22辑 | 黄连 | huáng lián | Coptis chinensis | 味连、川连、鸡爪连、王连
+第22辑 | 川贝母 | chuān bèi mǔ | Fritillaria cirrhosa（药材亦含暗紫贝母、甘肃贝母等） | 卷叶贝母、贝母、勤母、药实、灯笼花
+第22辑 | 天麻 | tiān má | Gastrodia elata | 赤箭、定风草、独摇芝、神草、离母
+第22辑 | 杜仲 | dù zhòng | Eucommia ulmoides | 思仙、思仲、木绵、扯丝皮、丝连皮
+第22辑 | 枸杞 | gǒu qǐ | Lycium barbarum | 宁夏枸杞、枸杞子、红耳坠、甜菜子、西枸杞
+第22辑 | 五味子 | wǔ wèi zǐ | Schisandra chinensis | 北五味子、玄及、会及、山花椒（茎藤代称）
+第22辑 | 艾草 | ài cǎo | Artemisia argyi | 艾、艾叶、医草、蕲艾、炙草
