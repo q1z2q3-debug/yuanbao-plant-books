@@ -1,0 +1,123 @@
+《植物大世界》田字格标注对照表（1–12 辑 · 120 种）
+格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
+
+第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
+第01辑 | 蒲公英 | pú gōng yīng | Taraxacum | 婆婆丁、黄花地丁
+第01辑 | 荷花 | hé huā | Nelumbo nucifera | 莲、莲花
+第01辑 | 仙人掌 | xiān rén zhǎng | Opuntia（仙人掌科） | 仙巴掌、霸王树
+第01辑 | 苹果树 | píng guǒ shù | Malus domestica | 苹果
+第01辑 | 银杏 | yín xìng | Ginkgo biloba | 白果、公孙树
+第01辑 | 竹子 | zhú zi | Phyllostachys edulis | 毛竹
+第01辑 | 牵牛花 | qiān niú huā | Ipomoea nil | 喇叭花、朝颜
+第01辑 | 草莓 | cǎo méi | Fragaria × ananassa | 洋莓、红莓
+第01辑 | 小麦 | xiǎo mài | Triticum aestivum | 麦子
+第02辑 | 番茄 | fān qié | Solanum lycopersicum | 西红柿
+第02辑 | 玉米 | yù mǐ | Zea mays | 玉蜀黍、苞谷
+第02辑 | 大白菜 | dà bái cài | Brassica rapa var. pekinensis | 白菜、黄芽白
+第02辑 | 香蕉 | xiāng jiāo | Musa acuminata | 甘蕉
+第02辑 | 葡萄 | pú táo | Vitis vinifera | 提子
+第02辑 | 西瓜 | xī guā | Citrullus lanatus | 寒瓜
+第02辑 | 松树 | sōng shù | Pinus | 油松、马尾松
+第02辑 | 胡萝卜 | hú luó bo | Daucus carota | 红萝卜、金笋
+第02辑 | 水稻 | shuǐ dào | Oryza sativa | 稻、稻谷
+第02辑 | 黄瓜 | huáng guā | Cucumis sativus | 胡瓜、青瓜
+第03辑 | 桃花 | táo huā | Prunus persica | 桃
+第03辑 | 樱花 | yīng huā | Cerasus | 樱、山樱
+第03辑 | 垂柳 | chuí liǔ | Salix babylonica | 杨柳、倒垂柳
+第03辑 | 玉兰 | yù lán | Yulania denudata | 白玉兰、望春花
+第03辑 | 油菜花 | yóu cài huā | Brassica rapa var. oleifera | 芸薹、菜花
+第03辑 | 菊花 | jú huā | Chrysanthemum morifolium | 秋菊、寿客
+第03辑 | 红枫叶 | hóng fēng yè | Acer palmatum | 鸡爪槭、红枫
+第03辑 | 桂花 | guì huā | Osmanthus fragrans | 木樨、岩桂
+第03辑 | 梅花 | méi huā | Prunus mume | 梅、春梅
+第03辑 | 水仙 | shuǐ xiān | Narcissus tazetta var. chinensis | 凌波仙子、金盏银台
+第04辑 | 绿萝 | lǜ luó | Epipremnum aureum | 黄金葛、魔鬼藤
+第04辑 | 吊兰 | diào lán | Chlorophytum comosum | 挂兰、折鹤兰
+第04辑 | 龟背竹 | guī bèi zhú | Monstera deliciosa | 龟背芋、蓬莱蕉
+第04辑 | 富贵竹 | fù guì zhú | Dracaena sanderiana | 转运竹、开运竹
+第04辑 | 虎皮兰 | hǔ pí lán | Sansevieria trifasciata | 虎尾兰、金边兰
+第04辑 | 芦荟 | lú huì | Aloe vera | 库拉索芦荟、翠叶芦荟
+第04辑 | 文竹 | wén zhú | Asparagus setaceus | 云片松、刺天冬
+第04辑 | 发财树 | fā cái shù | Pachira aquatica | 瓜栗、马拉巴栗
+第04辑 | 石莲花 | shí lián huā | Echeveria | 拟石莲花、宝石花
+第04辑 | 薄荷 | bò hé | Mentha canadensis | 野薄荷、银丹草
+第05辑 | 含羞草 | hán xiū cǎo | Mimosa pudica | 怕羞草、感应草
+第05辑 | 车前草 | chē qián cǎo | Plantago asiatica | 车轱辘菜、车轮草
+第05辑 | 白车轴草 | bái chē zhóu cǎo | Trifolium repens | 白三叶、白花三叶草
+第05辑 | 狗尾草 | gǒu wěi cǎo | Setaria viridis | 狗尾巴草、谷莠子
+第05辑 | 酢浆草 | cù jiāng cǎo | Oxalis corniculata | 三叶草、酸酸草
+第05辑 | 芦苇 | lú wěi | Phragmites australis | 芦、苇
+第05辑 | 香蒲 | xiāng pú | Typha orientalis | 水烛、蒲棒
+第05辑 | 紫花地丁 | zǐ huā dì dīng | Viola philippica | 野堇菜、地丁
+第05辑 | 蕨 | jué | Pteridium aquilinum var. latiusculum | 蕨菜、拳头菜
+第05辑 | 苔藓 | tái xiǎn | Funaria hygrometrica | 青苔、葫芦藓
+第06辑 | 香樟 | xiāng zhāng | Cinnamomum camphora | 樟树、乌樟
+第06辑 | 悬铃木 | xuán líng mù | Platanus | 法国梧桐
+第06辑 | 落羽杉 | luò yǔ shān | Taxodium distichum | 落羽松
+第06辑 | 栾树 | luán shù | Koelreuteria paniculata | 灯笼树、大夫树
+第06辑 | 睡莲 | shuì lián | Nymphaea | 子午莲、睡美人
+第06辑 | 二月兰 | èr yuè lán | Orychophragmus violaceus | 诸葛菜
+第06辑 | 粉黛乱子草 | fěn dài luàn zi cǎo | Muhlenbergia capillaris | 粉黛草、云雾草
+第06辑 | 郁金香 | yù jīn xiāng | Tulipa gesneriana | 洋荷花、草麝香
+第06辑 | 南天竹 | nán tiān zhú | Nandina domestica | 天烛、红枸子
+第06辑 | 绣球 | xiù qiú | Hydrangea macrophylla | 八仙花、紫阳花
+第07辑 | 一年蓬 | yī nián péng | Erigeron annuus | 白顶飞蓬、千层塔
+第07辑 | 阿拉伯婆婆纳 | ā lā bó pó pó nà | Veronica persica | 波斯婆婆纳
+第07辑 | 繁缕 | fán lǚ | Stellaria media | 鸡肠菜、鹅肠菜
+第07辑 | 黄鹌菜 | huáng ān cài | Youngia japonica | 野芥菜、毛连连
+第07辑 | 马齿苋 | mǎ chǐ xiàn | Portulaca oleracea | 马齿菜、长命菜
+第07辑 | 宝盖草 | bǎo gài cǎo | Lamium amplexicaule | 莲台夏枯草、珍珠莲
+第07辑 | 救荒野豌豆 | jiù huāng yě wān dòu | Vicia sativa | 大巢菜、苕子
+第07辑 | 石竹 | shí zhú | Dianthus chinensis | 洛阳花、竹节花
+第07辑 | 野胡萝卜 | yě hú luó bo | Daucus carota | 安妮王后的蕾丝
+第07辑 | 紫云英 | zǐ yún yīng | Astragalus sinicus | 红花草、翘摇
+第08辑 | 猴面包树 | hóu miàn bāo shù | Adansonia digitata | 波巴布树
+第08辑 | 旅人蕉 | lǚ rén jiāo | Ravenala madagascariensis | 扇芭蕉、旅人棕
+第08辑 | 王莲 | wáng lián | Victoria amazonica | 亚马逊王莲
+第08辑 | 巨杉 | jù shān | Sequoiadendron giganteum | 世界爷、加州红杉
+第08辑 | 可可树 | kě kě shù | Theobroma cacao | 可可、巧克力树
+第08辑 | 咖啡树 | kā fēi shù | Coffea arabica | 小果咖啡、阿拉比卡
+第08辑 | 桉树 | ān shù | Eucalyptus | 尤加利、桉
+第08辑 | 龙血树 | lóng xuè shù | Dracaena cinnabari | 索科特拉龙血树、血竭树
+第08辑 | 油橄榄 | yóu gǎn lǎn | Olea europaea | 齐墩果、橄榄树
+第08辑 | 玫瑰 | méi guī | Rosa | 蔷薇、徘徊花
+第09辑 | 橘子 | jú zi | Citrus reticulata | 桔子、柑橘
+第09辑 | 梨 | lí | Pyrus | 白梨、沙梨
+第09辑 | 荔枝 | lì zhī | Litchi chinensis | 离支、丹荔
+第09辑 | 杧果 | máng guǒ | Mangifera indica | 芒果
+第09辑 | 菠萝 | bō luó | Ananas comosus | 凤梨
+第09辑 | 猕猴桃 | mí hóu táo | Actinidia chinensis | 奇异果、中华猕猴桃
+第09辑 | 樱桃 | yīng táo | Prunus pseudocerasus | 中国樱桃、车厘子
+第09辑 | 石榴 | shí liú | Punica granatum | 安石榴
+第09辑 | 枇杷 | pí pá | Eriobotrya japonica | 金丸、芦橘
+第09辑 | 火龙果 | huǒ lóng guǒ | Hylocereus undatus | 量天尺、霸王花
+第10辑 | 牡丹 | mǔ dān | Paeonia suffruticosa | 花王、洛阳花
+第10辑 | 郁金香 | yù jīn xiāng | Tulipa gesneriana | 洋荷花、草麝香
+第10辑 | 蝴蝶兰 | hú dié lán | Phalaenopsis | 洋兰王后
+第10辑 | 绣球 | xiù qiú | Hydrangea macrophylla | 八仙花、紫阳花
+第10辑 | 山茶 | shān chá | Camellia japonica | 海石榴、耐冬
+第10辑 | 一品红 | yī pǐn hóng | Euphorbia pulcherrima | 圣诞红、老来娇
+第10辑 | 水仙 | shuǐ xiān | Narcissus tazetta var. chinensis | 金盏银台、凌波仙子
+第10辑 | 紫藤 | zǐ téng | Wisteria sinensis | 藤萝、朱藤
+第10辑 | 三色堇 | sān sè jǐn | Viola tricolor | 猫儿脸、鬼脸花
+第10辑 | 龟背竹 | guī bèi zhú | Monstera deliciosa | 龟背芋、电线兰
+第11辑 | 芦苇 | lú wěi | Phragmites australis | 芦、苇
+第11辑 | 香蒲 | xiāng pú | Typha orientalis | 水蜡烛、蒲棒
+第11辑 | 菖蒲 | chāng pú | Acorus calamus | 水菖蒲、水剑草
+第11辑 | 慈姑 | cí gū | Sagittaria trifolia | 燕尾草、白地栗
+第11辑 | 再力花 | zài lì huā | Thalia dealbata | 水竹芋、水上天堂鸟
+第11辑 | 菱 | líng | Trapa natans | 菱角、欧菱
+第11辑 | 荇菜 | xìng cài | Nymphoides peltata | 莕菜、金莲
+第11辑 | 凤眼莲 | fèng yǎn lián | Eichhornia crassipes | 水葫芦、凤眼蓝
+第11辑 | 浮萍 | fú píng | Lemna minor | 青萍、田萍
+第11辑 | 苦草 | kǔ cǎo | Vallisneria natans | 扁担草、面条草
+第12辑 | 桫椤 | suō luó | Alsophila spinulosa | 树蕨、蕨王
+第12辑 | 铁线蕨 | tiě xiàn jué | Adiantum capillus-veneris | 铁线草
+第12辑 | 肾蕨 | shèn jué | Nephrolepis cordifolia | 石黄皮、波士顿蕨（近缘）
+第12辑 | 鸟巢蕨 | niǎo cháo jué | Asplenium nidus | 巢蕨
+第12辑 | 石韦 | shí wéi | Pyrrosia lingua | 石皮、飞刀剑
+第12辑 | 贯众 | guàn zhòng | Cyrtomium fortunei | 小贯仲
+第12辑 | 芒萁 | máng qí | Dicranopteris pedata | 铁芒萁、狼萁
+第12辑 | 满江红 | mǎn jiāng hóng | Azolla imbricata | 红萍、绿萍
+第12辑 | 槐叶蘋 | huái yè píng | Salvinia natans | 槐叶萍
+第12辑 | 卷柏 | juàn bǎi | Selaginella tamariscina | 九死还魂草、万年松

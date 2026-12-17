@@ -1,0 +1,5 @@
+*.token
+*.key
+*credential*
+pypi.txt
+.env
