@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–23 辑 · 230 种）
+《植物大世界》田字格标注对照表（1–24 辑 · 240 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -231,3 +231,13 @@
 第23辑 | 构树 | gòu shù | Broussonetia papyrifera | 楮、谷（谷木）、构皮树、纸皮、恶木（古称）
 第23辑 | 桑树 | sāng shù | Morus alba | 桑、白桑、家桑、蚕桑、桑葚（果）、东方神木（美称）
 第23辑 | 杉木 | shān mù | Cunninghamia lanceolata | 沙木、沙树、刺杉、香杉、正杉
+第24辑 | 蓼蓝 | liǎo lán | Polygonum tinctorium（亦作 Persicaria tinctoria） | 蓝、蓼蓝草、靛青草、蓝草（古称）
+第24辑 | 菘蓝 | sōng lán | Isatis indigotica（FOC 修订作 Isatis tinctoria） | 大青根、北板蓝、板蓝根（根）、大青叶（叶）、青黛（加工品）
+第24辑 | 马蓝 | mǎ lán | Strobilanthes cusia（旧作 Baphicacanthus cusia） | 板蓝、山蓝、大青、南板蓝根（根茎及根）、靛花
+第24辑 | 茜草 | qiàn cǎo | Rubia cordifolia | 茜根、茹藘、活血草、四轮草、红根仔草
+第24辑 | 红花 | hóng huā | Carthamus tinctorius | 草红花、红蓝花、刺红花、红蓝、黄蓝、白平子（种子）
+第24辑 | 苏木 | sū mù | Caesalpinia sappan（现多作 Biancaea sappan） | 苏方、苏枋、苏方木、棕木（台湾）、苏木精（成分）
+第24辑 | 姜黄 | jiāng huáng | Curcuma longa | 黄姜、宝鼎香、毛姜黄、黄丝郁金、Turmeric
+第24辑 | 紫草 | zǐ cǎo | Lithospermum erythrorhizon（药材亦含新疆紫草、内蒙紫草） | 硬紫草、紫草根、紫根、紫丹、地血
+第24辑 | 薯莨 | shǔ liáng | Dioscorea cirrhosa | 赭魁、薯良、红药子、山猪薯、染布薯、红孩儿
+第24辑 | 胭脂树 | yān zhī shù | Bixa orellana | 红木、胭脂木、甘蜜、婀娜多（色素名）、Achiote
