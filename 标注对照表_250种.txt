@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–24 辑 · 240 种）
+《植物大世界》田字格标注对照表（1–25 辑 · 250 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -241,3 +241,13 @@
 第24辑 | 紫草 | zǐ cǎo | Lithospermum erythrorhizon（药材亦含新疆紫草、内蒙紫草） | 硬紫草、紫草根、紫根、紫丹、地血
 第24辑 | 薯莨 | shǔ liáng | Dioscorea cirrhosa | 赭魁、薯良、红药子、山猪薯、染布薯、红孩儿
 第24辑 | 胭脂树 | yān zhī shù | Bixa orellana | 红木、胭脂木、甘蜜、婀娜多（色素名）、Achiote
+第25辑 | 粟 | sù | Setaria italica（粟 Setaria italica var. germanica） | 谷子、小米、粱、稷（五谷之名）、黄米（易与黍混）
+第25辑 | 黍 | shǔ | Panicum miliaceum | 糜子、黄米、穄、黍子、稷（古籍常混用）
+第25辑 | 大豆 | dà dòu | Glycine max | 菽、黄豆、毛豆
+第25辑 | 大麦 | dà mài | Hordeum vulgare（青稞为其变种 var. nudum） | 麰、牟麦、饭麦、裸麦（青稞）
+第25辑 | 燕麦 | yàn mài | Avena sativa | 香麦、铃当麦、雀麦（俗称）、莜麦（裸燕麦，近缘）
+第25辑 | 高粱 | gāo liáng | Sorghum bicolor | 蜀黍、芦粟、秫秫、蜀秫、甜高粱（糖用变种）
+第25辑 | 薏苡 | yì yǐ | Coix lacryma-jobi（药用作 var. ma-yuen） | 药玉米、水玉米、六谷米、菩提子、晚念珠、草珠珠
+第25辑 | 甘薯 | gān shǔ | Ipomoea batatas | 番薯、红薯、地瓜、白薯、红苕、山芋、甜薯
+第25辑 | 绿豆 | lǜ dòu | Vigna radiata | 青小豆、菉豆、植豆、绿豆芽（发芽菜）
+第25辑 | 芝麻 | zhī ma | Sesamum indicum | 胡麻、脂麻、油麻、白脂麻／黑脂麻
