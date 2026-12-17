@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–19 辑 · 190 种）
+《植物大世界》田字格标注对照表（1–20 辑 · 200 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -191,3 +191,13 @@
 第19辑 | 捕蝇草 | bǔ yíng cǎo | Dionaea muscipula | 维纳斯捕蝇草、捕蝇草（Venus Flytrap）
 第19辑 | 猪笼草 | zhū lóng cǎo | Nepenthes（猪笼草属，常见园艺杂交类群） | 猪笼草、猴子杯、捕虫笼草
 第19辑 | 万寿菊 | wàn shòu jú | Tagetes erecta | 臭芙蓉、孔雀菊、蜂窝菊、万寿灯、缎子花
+第20辑 | 茶 | chá | Camellia sinensis | 茶树、茗、苦荼、茶芽
+第20辑 | 茶梅 | chá méi | Camellia sasanqua | 茶梅花、小茶花、海红（古称）
+第20辑 | 油茶 | yóu chá | Camellia oleifera | 茶油树、白花茶、茶子树
+第20辑 | 金花茶 | jīn huā chá | Camellia petelotii（亦作 C. chrysantha / C. nitidissima） | 黄色山茶、金茶花、多瓣山茶
+第20辑 | 茉莉 | mò lì | Jasminum sambac | 茉莉花、抹丽、香魂、人间第一香
+第20辑 | 白兰 | bái lán | Michelia alba（亦作 Magnolia × alba） | 白兰花、白玉兰、缅桂、白缅桂
+第20辑 | 栀子 | zhī zǐ | Gardenia jasminoides | 栀子花、黄栀子、山栀、玉荷花、白蟾（重瓣）
+第20辑 | 玫瑰茄 | méi guī qié | Hibiscus sabdariffa | 洛神花、洛神葵、Roselle、玫瑰茄花茶
+第20辑 | 甜叶菊 | tián yè jú | Stevia rebaudiana | 甜菊、甜草、糖草、代糖冠军
+第20辑 | 苦丁茶 | kǔ dīng chá | Ilex latifolia（亦作 Ilex kudingcha；「四川苦丁茶」常为木犀科女贞属） | 大叶冬青、角刺茶、茶丁、富丁茶、皋卢茶
