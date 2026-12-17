@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–18 辑 · 180 种）
+《植物大世界》田字格标注对照表（1–19 辑 · 190 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -181,3 +181,13 @@
 第18辑 | 铁线莲 | tiě xiàn lián | Clematis florida（铁线莲属，园艺大花品种群多为杂交） | 藤本花卉皇后、番莲、威灵仙（近缘类群）
 第18辑 | 葫芦 | hú lu | Lagenaria siceraria | 蒲瓜、瓠子、匏瓜、夜开花、Bottle Gourd
 第18辑 | 茑萝 | niǎo luó | Ipomoea quamoclit（旧作 Quamoclit pennata） | 茑萝松、羽叶茑萝、五角星花、金丝线
+第19辑 | 凤仙花 | fèng xiān huā | Impatiens balsamina | 指甲花、急性子、小桃红、凤仙透骨草
+第19辑 | 鸡冠花 | jī guān huā | Celosia cristata | 鸡冠、红鸡冠、鸡公花、老来红、凤尾鸡冠（品种类群）
+第19辑 | 甘蔗 | gān zhè | Saccharum officinarum | 糖蔗、果蔗、黑皮果蔗、竹蔗（近缘栽培种）
+第19辑 | 花生 | huā shēng | Arachis hypogaea | 落花生、长生果、地豆、番豆
+第19辑 | 马铃薯 | mǎ líng shǔ | Solanum tuberosum | 土豆、洋芋、地蛋、山药蛋
+第19辑 | 姜 | jiāng | Zingiber officinale | 生姜、黄姜、薑、姜母（母姜）
+第19辑 | 荞麦 | qiáo mài | Fagopyrum esculentum | 甜荞、普通荞麦、三角麦、乌麦
+第19辑 | 捕蝇草 | bǔ yíng cǎo | Dionaea muscipula | 维纳斯捕蝇草、捕蝇草（Venus Flytrap）
+第19辑 | 猪笼草 | zhū lóng cǎo | Nepenthes（猪笼草属，常见园艺杂交类群） | 猪笼草、猴子杯、捕虫笼草
+第19辑 | 万寿菊 | wàn shòu jú | Tagetes erecta | 臭芙蓉、孔雀菊、蜂窝菊、万寿灯、缎子花
