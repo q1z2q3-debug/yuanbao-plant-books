@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–20 辑 · 200 种）
+《植物大世界》田字格标注对照表（1–21 辑 · 210 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -201,3 +201,13 @@
 第20辑 | 玫瑰茄 | méi guī qié | Hibiscus sabdariffa | 洛神花、洛神葵、Roselle、玫瑰茄花茶
 第20辑 | 甜叶菊 | tián yè jú | Stevia rebaudiana | 甜菊、甜草、糖草、代糖冠军
 第20辑 | 苦丁茶 | kǔ dīng chá | Ilex latifolia（亦作 Ilex kudingcha；「四川苦丁茶」常为木犀科女贞属） | 大叶冬青、角刺茶、茶丁、富丁茶、皋卢茶
+第21辑 | 肉桂 | ròu guì | Cinnamomum cassia | 桂皮、玉桂、牡桂、紫桂、中国肉桂
+第21辑 | 八角 | bā jiǎo | Illicium verum | 大料、八角茴香、大茴香
+第21辑 | 花椒 | huā jiāo | Zanthoxylum bungeanum | 秦椒、蜀椒、大椒、巴椒、椒目（种子）
+第21辑 | 丁香 | dīng xiāng | Syzygium aromaticum（旧作 Eugenia caryophyllata） | 丁子香、公丁香、支解香、百里馨
+第21辑 | 小茴香 | xiǎo huí xiāng | Foeniculum vulgare | 茴香、怀香、茴香子、小茴、小茴香籽
+第21辑 | 胡椒 | hú jiāo | Piper nigrum | 黑胡椒、白胡椒、黑川、古月（旧称）
+第21辑 | 香茅 | xiāng máo | Cymbopogon citratus | 柠檬草、柠檬香茅、香茅草、风茅、茅草茶
+第21辑 | 迷迭香 | mí dié xiāng | Salvia rosmarinus（旧作 Rosmarinus officinalis） | 海之露、Rosemary、迷迭香茶（嫩叶制）
+第21辑 | 肉豆蔻 | ròu dòu kòu | Myristica fragrans | 玉果、肉果、Nutmeg、肉豆蔻衣（假种皮，Mace）
+第21辑 | 香荚兰 | xiāng jiá lán | Vanilla planifolia | 香草荚、香荚兰豆荚、波旁香荚兰、Vanilla
