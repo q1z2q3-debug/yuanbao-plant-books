@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–12 辑 · 120 种）
+《植物大世界》田字格标注对照表（1–13 辑 · 130 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -121,3 +121,13 @@
 第12辑 | 满江红 | mǎn jiāng hóng | Azolla imbricata | 红萍、绿萍
 第12辑 | 槐叶蘋 | huái yè píng | Salvinia natans | 槐叶萍
 第12辑 | 卷柏 | juàn bǎi | Selaginella tamariscina | 九死还魂草、万年松
+第13辑 | 月季 | yuè jì | Rosa hybrida（现代月季杂交类群） | 玫瑰（花店通称）、月月红
+第13辑 | 康乃馨 | kāng nǎi xīn | Dianthus caryophyllus | 香石竹、母亲节之花
+第13辑 | 百合 | bǎi hé | Lilium（切花杂交系） | 香水百合、山百合
+第13辑 | 洋桔梗 | yáng jié gěng | Eustoma grandiflorum | 草原龙胆、无刺玫瑰、土耳其桔梗
+第13辑 | 满天星 | mǎn tiān xīng | Gypsophila paniculata | 圆锥石头花、丝石竹、霞草
+第13辑 | 勿忘我 | wù wàng wǒ | Myosotis sylvatica | 勿忘草、星辰花（花店干花常称）
+第13辑 | 非洲菊 | fēi zhōu jú | Gerbera jamesonii | 扶郎花、太阳花、灯盏花
+第13辑 | 红掌 | hóng zhǎng | Anthurium andraeanum | 花烛、安祖花、火鹤花
+第13辑 | 马蹄莲 | mǎ tí lián | Zantedeschia aethiopica | 海芋（台湾别称）、白马蹄莲类
+第13辑 | 唐菖蒲 | táng chāng pú | Gladiolus × gandavensis | 剑兰、十样锦、菖兰、十三太保
