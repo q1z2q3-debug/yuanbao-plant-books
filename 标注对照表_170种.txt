@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–16 辑 · 160 种）
+《植物大世界》田字格标注对照表（1–17 辑 · 170 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -161,3 +161,13 @@
 第16辑 | 铜钱草 | tóng qián cǎo | Hydrocotyle verticillata | 香菇草、南美天胡荽、大铜钱菜（近似类群）
 第16辑 | 罗勒 | luó lè | Ocimum basilicum | 九层塔、金不换、甜罗勒
 第16辑 | 生菜 | shēng cài | Lactuca sativa | 叶用莴苣、结球莴苣、沙拉菜
+第17辑 | 梧桐 | wú tóng | Firmiana simplex | 青桐、碧梧桐
+第17辑 | 国槐 | guó huái | Styphnolobium japonicum（亦作 Sophora japonica） | 槐树、家槐、中国槐、豆槐
+第17辑 | 合欢 | hé huān | Albizia julibrissin | 绒花树、马缨花、夜合树
+第17辑 | 木棉 | mù mián | Bombax ceiba | 英雄树、英雄花、红棉、攀枝花
+第17辑 | 紫薇 | zǐ wēi | Lagerstroemia indica | 百日红、满堂红、痒痒树、无皮树
+第17辑 | 榕树 | róng shù | Ficus microcarpa | 细叶榕、小叶榕、正榕、万年青
+第17辑 | 榆树 | yú shù | Ulmus pumila | 家榆、白榆、钻天榆
+第17辑 | 蜡梅 | là méi | Chimonanthus praecox | 腊梅、黄梅花、金梅、蜡花
+第17辑 | 侧柏 | cè bǎi | Platycladus orientalis | 香柏、扁桧、黄柏、香柯树
+第17辑 | 杜鹃 | dù juān | Rhododendron simsii | 映山红、山石榴、杜鹃花
