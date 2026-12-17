@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–14 辑 · 140 种）
+《植物大世界》田字格标注对照表（1–15 辑 · 150 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -141,3 +141,13 @@
 第14辑 | 石斛兰 | shí hú lán | Dendrobium（秋石斛杂交类群） | 父亲之花、蝴蝶石斛
 第14辑 | 文心兰 | wén xīn lán | Oncidium（杂交类群） | 舞女兰、吉祥兰
 第14辑 | 薰衣草 | xūn yī cǎo | Lavandula angustifolia | 灵香草、香草之后
+第15辑 | 熊童子 | xióng tóng zǐ | Cotyledon tomentosa | 熊爪、Bear's Paw
+第15辑 | 桃之卵 | táo zhī luǎn | Graptopetalum amethystinum | 桃蛋、醉美人、薰衣草色鹅卵石
+第15辑 | 虹之玉 | hóng zhī yù | Sedum × rubrotinctum | 玉米石、耳坠草
+第15辑 | 黑法师 | hēi fǎ shī | Aeonium arboreum 'Atropurpureum' | 紫叶莲花掌、艳姿（属名旧称）
+第15辑 | 钱串 | qián chuàn | Crassula perforata | 串钱景天、钱串景天、星乙女
+第15辑 | 条纹十二卷 | tiáo wén shí èr juǎn | Haworthia fasciata（亦作 Haworthiopsis fasciata） | 条纹蛇尾兰、锦鸡尾、斑马十二卷
+第15辑 | 金琥 | jīn hǔ | Echinocactus grusonii | 象牙球、金毛狮王
+第15辑 | 星球 | xīng qiú | Astrophytum asterias | 兜、星兜、海星仙人掌
+第15辑 | 玉树 | yù shù | Crassula ovata（玉树／燕子掌类群，亦作 C. arborescens） | 燕子掌、景天树、花月、玻璃翠
+第15辑 | 子持莲华 | zǐ chí lián huá | Orostachys boehmeri（亦作 O. iwarenge var. boehmeri） | 子持年华、子持ち蓮華
