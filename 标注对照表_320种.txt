@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–31 辑 · 310 种）
+《植物大世界》田字格标注对照表（1–32 辑 · 320 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -311,3 +311,13 @@
 第31辑 | 金发藓 | jīn fà xiǎn | Polytrichum commune | 土马鬃、大金发藓、金发藓属（含桧叶金发藓）
 第31辑 | 白发藓 | bái fà xiǎn | Leucobryum（白发藓 L. glaucum、桧叶白发藓 L. juniperoideum 等） | 桧叶白发藓、白发藓属、白藓、苔藓微景观用藓
 第31辑 | 角苔 | jiǎo tái | Anthoceros punctatus（角苔属） | 角藓、褐角苔（近缘）、hornwort、角苔纲（独立类群）
+第32辑 | 沉香 | chén xiāng | Aquilaria sinensis（白木香／土沉香） | 芫香、六麻树、女儿香、牙香树、莞香
+第32辑 | 檀香 | tán xiāng | Santalum album | 白檀、真檀、旃檀、黄金之树、神圣之树
+第32辑 | 乳香 | rǔ xiāng | Boswellia carterii（乳香树） | 乳头香、塌香、天泽香、摩勒香、多伽罗香、浴香
+第32辑 | 没药 | mò yào | Commiphora myrrha（地丁树／哈地丁树） | 末药、明没药、索马里没药、胶质没药
+第32辑 | 安息香 | ān xī xiāng | Styrax tonkinensis（越南安息香；近缘 S. benzoin） | 拙贝罗香、越南安息香、安息香树
+第32辑 | 龙脑香 | lóng nǎo xiāng | Dryobalanops aromatica（龙脑香树） | 冰片、龙脑冰片、梅片、天然冰片（近缘樟科制法）
+第32辑 | 苏合香 | sū hé xiāng | Liquidambar orientalis（苏合香树） | 苏合油、苏合香油、帝膏
+第32辑 | 血竭 | xuè jié | Daemonorops draco（麒麟竭） | 骐驎竭、麒麟血、海蜡、木血竭
+第32辑 | 儿茶 | ér chá | Acacia catechu（Senegalia catechu，儿茶树） | 儿茶膏、孩儿茶、乌爹泥、黑儿茶
+第32辑 | 枫香 | fēng xiāng | Liquidambar formosana（枫香树） | 枫香脂、白胶香、枫脂、白胶、芸香、胶香
