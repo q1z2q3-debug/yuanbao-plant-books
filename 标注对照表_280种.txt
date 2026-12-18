@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–27 辑 · 270 种）
+《植物大世界》田字格标注对照表（1–28 辑 · 280 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -271,3 +271,13 @@
 第27辑 | 巴西栗 | bā xī lì | Bertholletia excelsa | 巴西坚果、鲍鱼果、巴西果（易与西番莲混）、cream nut
 第27辑 | 枣 | zǎo | Ziziphus jujuba（var. jujuba） | 红枣、大枣、枣子、枣核（内果皮）、酸枣（近缘）
 第27辑 | 柿 | shì | Diospyros kaki | 柿子、柿树、朱果、猴枣、柿饼（干制品）
+第28辑 | 啤酒花 | pí jiǔ huā | Humulus lupulus | 蛇麻、忽布、野酒花、蛇麻草
+第28辑 | 菊苣 | jú jù | Cichorium intybus | 蓝花菊苣、咖啡萝卜、咖啡草、苦苣、苦菜
+第28辑 | 巴拉圭冬青 | bā lā guī dōng qīng | Ilex paraguariensis | 马黛树、玛黛茶树、巴拉圭茶树、南美冬青
+第28辑 | 可乐果 | kě lè guǒ | Cola nitida（近缘 C. acuminata） | 红可拉、可拉、可乐树、kola nut
+第28辑 | 瓜拉纳 | guā lā nà | Paullinia cupana | 巴西香可可、瓜拿纳、Guaraná、巴西国饮（誉称）
+第28辑 | 绞股蓝 | jiǎo gǔ lán | Gynostemma pentaphyllum | 七叶胆、小苦药、遍地生根、南方人参（俗称）
+第28辑 | 罗望子 | luó wàng zǐ | Tamarindus indica | 酸角、酸豆、酸梅、酸饺、通血香
+第28辑 | 桑 | sāng | Morus alba | 桑树、家桑、蚕桑、白桑、桑葚（聚花果）
+第28辑 | 槟榔 | bīn láng | Areca catechu | 槟榔子、大腹槟榔、宾门、青仔、Betel-nut Palm
+第28辑 | 烟草 | yān cǎo | Nicotiana tabacum | 烟草叶、淡色烟草（品种类）、花烟草（观赏杂交种）
