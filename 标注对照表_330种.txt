@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–32 辑 · 320 种）
+《植物大世界》田字格标注对照表（1–33 辑 · 330 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -321,3 +321,13 @@
 第32辑 | 血竭 | xuè jié | Daemonorops draco（麒麟竭） | 骐驎竭、麒麟血、海蜡、木血竭
 第32辑 | 儿茶 | ér chá | Acacia catechu（Senegalia catechu，儿茶树） | 儿茶膏、孩儿茶、乌爹泥、黑儿茶
 第32辑 | 枫香 | fēng xiāng | Liquidambar formosana（枫香树） | 枫香脂、白胶香、枫脂、白胶、芸香、胶香
+第33辑 | 银耳 | yín ěr | Tremella fuciformis | 白木耳、雪耳、白耳子、菌中之冠
+第33辑 | 猴头菇 | hóu tóu gū | Hericium erinaceus | 猴头菌、猴蘑、刺猬菌、山珍猴头
+第33辑 | 茯苓 | fú líng | Wolfiporia cocos（Poria cocos，茯苓） | 玉灵、茯灵、万灵桂、茯菟、云苓、白茯苓
+第33辑 | 猪苓 | zhū líng | Polyporus umbellatus | 野猪粪、地乌桃、粉猪苓、Polyporus（药材正名）
+第33辑 | 金针菇 | jīn zhēn gū | Flammulina velutipes | 冬菇、朴菇、构菌、毛柄金钱菌、金菇
+第33辑 | 杏鲍菇 | xìng bào gū | Pleurotus eryngii | 干贝菇、平菇王、刺芹侧耳、杏仁鲍鱼菇
+第33辑 | 茶树菇 | chá shù gū | Agrocybe aegerita | 柱状田头菇、杨树菇、茶薪菇、柳环菌、柱状环锈伞
+第33辑 | 松茸 | sōng róng | Tricholoma matsutake | 松口蘑、松蘑、鸡丝菌（西藏）、蘑菇之王
+第33辑 | 羊肚菌 | yáng dǔ jūn | Morchella esculenta | 羊肚菜、羊肚蘑、马鞍菌属（旧归）
+第33辑 | 松露 | sōng lù | Tuber spp.（块菌属） | 块菌、猪拱菌、黑金刚石、Truffles
