@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–25 辑 · 250 种）
+《植物大世界》田字格标注对照表（1–26 辑 · 260 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -251,3 +251,13 @@
 第25辑 | 甘薯 | gān shǔ | Ipomoea batatas | 番薯、红薯、地瓜、白薯、红苕、山芋、甜薯
 第25辑 | 绿豆 | lǜ dòu | Vigna radiata | 青小豆、菉豆、植豆、绿豆芽（发芽菜）
 第25辑 | 芝麻 | zhī ma | Sesamum indicum | 胡麻、脂麻、油麻、白脂麻／黑脂麻
+第26辑 | 油棕 | yóu zōng | Elaeis guineensis | 油椰子、非洲油棕、油棕榈、世界油王（誉称）
+第26辑 | 蓖麻 | bì má | Ricinus communis | 蓖麻子、大麻子、红蓖麻、草麻（俗称）
+第26辑 | 紫苏 | zǐ sū | Perilla frutescens | 苏子、苏叶、赤苏、白苏、荏、桂荏
+第26辑 | 核桃 | hé táo | Juglans regia | 胡桃、羌桃、万岁子、核桃仁（种仁）
+第26辑 | 油桐 | yóu tóng | Vernicia fordii（旧作 Aleurites fordii） | 桐油树、桐子树、罂子桐、荏桐、三年桐
+第26辑 | 甜菜 | tián cài | Beta vulgaris（糖用变种 var. altissima，糖萝卜） | 菾菜、糖萝卜、甜菜根、红菜头（食用类型）
+第26辑 | 糖槭 | táng qì | Acer saccharum | 糖槭树、糖枫、硬枫、枫糖树
+第26辑 | 罗汉果 | luó hàn guǒ | Siraitia grosvenorii | 神仙果、拉汉果、假苦瓜、光果木鳖（近缘俗称）
+第26辑 | 糖棕 | táng zōng | Borassus flabellifer | 扇叶糖棕、棕榈糖树、扇葵（俗称）、Toddy Palm
+第26辑 | 菊芋 | jú yù | Helianthus tuberosus | 洋姜、鬼子姜、五星草、番姜、耶路撒冷洋蓟（译名）
