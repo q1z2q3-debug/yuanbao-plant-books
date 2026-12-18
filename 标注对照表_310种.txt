@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–30 辑 · 300 种）
+《植物大世界》田字格标注对照表（1–31 辑 · 310 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -301,3 +301,13 @@
 第30辑 | 石花菜 | shí huā cài | Gelidium amansii | 鸡毛菜、牛毛菜、冻菜、洋菜、凤尾、红丝
 第30辑 | 螺旋藻 | luó xuán zǎo | Arthrospira platensis（钝顶螺旋藻；商品常称 Spirulina） | 钝顶螺旋藻、极大螺旋藻（近缘）、Spirulina、藻蓝蛋白（成分）
 第30辑 | 水绵 | shuǐ mián | Spirogyra（普通水绵 S. communis 等，约 300 余种） | 水青苔、水绵丝、青苔（俗误称）、梯形接合（生殖方式）
+第31辑 | 松萝 | sōng luó | Usnea（长松萝 U. longissima、裂环松萝等） | 松上寄生、飞天蜈蚣、松毛胡须草、茶须、石须、女萝（节松萝）
+第31辑 | 石耳 | shí ěr | Umbilicaria esculenta | 美味石耳、岩耳、脐衣、石壁花、石木耳、庐山石耳
+第31辑 | 石蕊 | shí ruǐ | Cladonia（含驯鹿石蕊 C. rangiferina、雀石蕊 C. stellaris） | 杯状地衣、喇叭石蕊、驯鹿苔、红果石蕊（近缘）、石濡（古名）
+第31辑 | 地卷 | dì juǎn | Peltigera（犬地卷 P. canina、绿皮地卷 P. aphthosa 等） | 犬地卷、绿皮地卷、狗苔藓、地卷属（约 20 种中国记录）
+第31辑 | 文字衣 | wén zì yī | Graphis scripta | 文字地衣、书带衣、script lichen、文字衣属（约 400 种）
+第31辑 | 地钱 | dì qián | Marchantia polymorpha | 巴骨龙、脓痂草、米海苔、地梭罗、龙眼草、地钱属
+第31辑 | 泥炭藓 | ní tàn xiǎn | Sphagnum palustre（泥炭藓属） | 水苔、海花草、泥炭苔、Sphagnum（属，曾被独立为泥炭藓门）
+第31辑 | 金发藓 | jīn fà xiǎn | Polytrichum commune | 土马鬃、大金发藓、金发藓属（含桧叶金发藓）
+第31辑 | 白发藓 | bái fà xiǎn | Leucobryum（白发藓 L. glaucum、桧叶白发藓 L. juniperoideum 等） | 桧叶白发藓、白发藓属、白藓、苔藓微景观用藓
+第31辑 | 角苔 | jiǎo tái | Anthoceros punctatus（角苔属） | 角藓、褐角苔（近缘）、hornwort、角苔纲（独立类群）
