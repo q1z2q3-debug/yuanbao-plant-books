@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–26 辑 · 260 种）
+《植物大世界》田字格标注对照表（1–27 辑 · 270 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -261,3 +261,13 @@
 第26辑 | 罗汉果 | luó hàn guǒ | Siraitia grosvenorii | 神仙果、拉汉果、假苦瓜、光果木鳖（近缘俗称）
 第26辑 | 糖棕 | táng zōng | Borassus flabellifer | 扇叶糖棕、棕榈糖树、扇葵（俗称）、Toddy Palm
 第26辑 | 菊芋 | jú yù | Helianthus tuberosus | 洋姜、鬼子姜、五星草、番姜、耶路撒冷洋蓟（译名）
+第27辑 | 板栗 | bǎn lì | Castanea mollissima | 栗、魁栗、毛栗、栗子（种仁）
+第27辑 | 榛 | zhēn | Corylus heterophylla（平榛；欧榛为 C. avellana） | 榛子、平榛、山板栗、尖栗、棰子
+第27辑 | 香榧 | xiāng fěi | Torreya grandis（栽培品种「细榧」cv. Merrillii） | 榧子、细榧、真香榧、枫桥香榧、玉山果
+第27辑 | 腰果 | yāo guǒ | Anacardium occidentale | 鸡腰果、槚如果、介寿果、腰果梨（假果）
+第27辑 | 扁桃 | biǎn táo | Prunus dulcis（旧作 Amygdalus communis） | 巴旦木、巴旦杏、偏桃、美国大杏仁（商业旧称）
+第27辑 | 阿月浑子 | ā yuè hún zǐ | Pistacia vera | 开心果、胡榛子（古称）、Pistachio
+第27辑 | 澳洲坚果 | ào zhōu jiān guǒ | Macadamia integrifolia（旧作 M. ternifolia） | 夏威夷果、昆士兰栗、澳洲胡桃、光壳种澳洲坚果
+第27辑 | 巴西栗 | bā xī lì | Bertholletia excelsa | 巴西坚果、鲍鱼果、巴西果（易与西番莲混）、cream nut
+第27辑 | 枣 | zǎo | Ziziphus jujuba（var. jujuba） | 红枣、大枣、枣子、枣核（内果皮）、酸枣（近缘）
+第27辑 | 柿 | shì | Diospyros kaki | 柿子、柿树、朱果、猴枣、柿饼（干制品）
