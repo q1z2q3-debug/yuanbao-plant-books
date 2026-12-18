@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–29 辑 · 290 种）
+《植物大世界》田字格标注对照表（1–30 辑 · 300 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -291,3 +291,13 @@
 第29辑 | 莲藕 | lián ǒu | Nelumbo nucifera（藕为地下根状茎） | 藕、莲菜、荷藕、藕丝、莲蓬（花托）、莲子（小坚果）
 第29辑 | 洋葱 | yáng cōng | Allium cepa | 葱头、圆葱、球葱、玉葱、胡葱（古称）
 第29辑 | 莴笋 | wō sǔn | Lactuca sativa var. angustata | 茎用莴苣、莴苣笋、青笋、莴菜、贡菜（干制品）
+第30辑 | 香菇 | xiāng gū | Lentinula edodes | 花蕈、香信、椎茸、冬菰、花菇（裂纹品）
+第30辑 | 平菇 | píng gū | Pleurotus ostreatus | 侧耳、糙皮侧耳、北风菌、冻菌、天花（古称）
+第30辑 | 灵芝 | líng zhī | Ganoderma lucidum（赤芝；紫芝为近缘种） | 赤芝、丹芝、灵芝草、木芝（紫芝）、瑞草
+第30辑 | 木耳 | mù ěr | Auricularia auricula-judae（近缘毛木耳 A. polytricha） | 黑木耳、光木耳、云耳、木蛾、树鸡、木机（古称）
+第30辑 | 竹荪 | zhú sūn | Phallus indusiatus（旧作 Dictyophora indusiata） | 长裙竹荪、竹笙、竹菌、雪裙仙子、竹荪蛋（菌蕾）
+第30辑 | 海带 | hǎi dài | Saccharina japonica（旧作 Laminaria japonica） | 昆布、江白菜、海带丝（制品）、海带芽（近缘）
+第30辑 | 紫菜 | zǐ cài | Pyropia / Porphyra（条斑紫菜、坛紫菜等） | 海苔（烤制品）、Laver、Nori、紫菜属（统称）
+第30辑 | 石花菜 | shí huā cài | Gelidium amansii | 鸡毛菜、牛毛菜、冻菜、洋菜、凤尾、红丝
+第30辑 | 螺旋藻 | luó xuán zǎo | Arthrospira platensis（钝顶螺旋藻；商品常称 Spirulina） | 钝顶螺旋藻、极大螺旋藻（近缘）、Spirulina、藻蓝蛋白（成分）
+第30辑 | 水绵 | shuǐ mián | Spirogyra（普通水绵 S. communis 等，约 300 余种） | 水青苔、水绵丝、青苔（俗误称）、梯形接合（生殖方式）
