@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–33 辑 · 330 种）
+《植物大世界》田字格标注对照表（1–34 辑 · 340 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -331,3 +331,13 @@
 第33辑 | 松茸 | sōng róng | Tricholoma matsutake | 松口蘑、松蘑、鸡丝菌（西藏）、蘑菇之王
 第33辑 | 羊肚菌 | yáng dǔ jūn | Morchella esculenta | 羊肚菜、羊肚蘑、马鞍菌属（旧归）
 第33辑 | 松露 | sōng lù | Tuber spp.（块菌属） | 块菌、猪拱菌、黑金刚石、Truffles
+第34辑 | 梭鱼草 | suō yú cǎo | Pontederia cordata | 北美梭鱼草、海寿花、蓝穗临水
+第34辑 | 水葱 | shuǐ cōng | Schoenoplectus tabernaemontani | 葱蒲、莞草、蒲苹、水丈葱、冲天草、青绿玉竿
+第34辑 | 千屈菜 | qiān qū cài | Lythrum salicaria | 水枝柳、水柳、对叶莲、铁菱角、败毒草
+第34辑 | 黄菖蒲 | huáng chāng pú | Iris pseudacorus | 黄鸢尾、水生鸢尾、信者之福
+第34辑 | 萍蓬草 | píng péng cǎo | Nuphar pumilum（N. pumila） | 黄金莲、萍蓬莲、水粟、水面一盏灯、矮萍蓬
+第34辑 | 芡实 | qiàn shí | Euryale ferox | 鸡头实、鸡头米、雁喙实、肇实、鸡头盘
+第34辑 | 莼菜 | chún cài | Brasenia schreberi | 茆（诗经）、水葵、露葵、马蹄菜、湖菜、蒪菜
+第34辑 | 金鱼藻 | jīn yú zǎo | Ceratophyllum demersum | 细草、鱼草、软草、松藻、水下小松
+第34辑 | 狐尾藻 | hú wěi zǎo | Myriophyllum aquaticum（粉绿狐尾藻；近缘 M. spicatum） | 大聚藻、羽毛草、粉绿狐尾藻、脱氮精灵
+第34辑 | 水杉 | shuǐ shān | Metasequoia glyptostroboides | 活化石、孑遗植物、水杉树、复活的化石植物
