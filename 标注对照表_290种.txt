@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–28 辑 · 280 种）
+《植物大世界》田字格标注对照表（1–29 辑 · 290 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -281,3 +281,13 @@
 第28辑 | 桑 | sāng | Morus alba | 桑树、家桑、蚕桑、白桑、桑葚（聚花果）
 第28辑 | 槟榔 | bīn láng | Areca catechu | 槟榔子、大腹槟榔、宾门、青仔、Betel-nut Palm
 第28辑 | 烟草 | yān cǎo | Nicotiana tabacum | 烟草叶、淡色烟草（品种类）、花烟草（观赏杂交种）
+第29辑 | 白萝卜 | bái luó bo | Raphanus sativus | 萝卜、莱菔、白萝卜缨（叶）、心里美（近缘品种）
+第29辑 | 结球甘蓝 | jié qiú gān lán | Brassica oleracea var. capitata | 卷心菜、包菜、圆白菜、洋白菜、莲花白、高丽菜
+第29辑 | 花椰菜 | huā yē cài | Brassica oleracea var. botrytis | 菜花、花菜、洋花菜、椰菜花、球花甘蓝
+第29辑 | 茄子 | qié zi | Solanum melongena | 茄、矮瓜、吊菜子、紫茄（品种类）
+第29辑 | 辣椒 | là jiāo | Capsicum annuum（含菜椒 var. grossum） | 牛角椒、长辣椒、青椒、甜椒、柿子椒、朝天椒（变种）
+第29辑 | 南瓜 | nán guā | Cucurbita moschata | 倭瓜、番瓜、饭瓜、北瓜、金瓜
+第29辑 | 豇豆 | jiāng dòu | Vigna unguiculata | 豆角、长豆角、菜豆角、红豆、饭豆（种子）
+第29辑 | 莲藕 | lián ǒu | Nelumbo nucifera（藕为地下根状茎） | 藕、莲菜、荷藕、藕丝、莲蓬（花托）、莲子（小坚果）
+第29辑 | 洋葱 | yáng cōng | Allium cepa | 葱头、圆葱、球葱、玉葱、胡葱（古称）
+第29辑 | 莴笋 | wō sǔn | Lactuca sativa var. angustata | 茎用莴苣、莴苣笋、青笋、莴菜、贡菜（干制品）
