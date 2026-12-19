@@ -433,3 +433,13 @@
 428 | 第43辑·8 | 毛地黄 | máo dì huáng | Digitalis purpurea | 洋地黄、自由神、指顶花、狐狸手套（英俗）、吊钟花（易混俗名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 车前科 | Digitalis | 全档 | 婆婆纳属旧归玄参科
 429 | 第43辑·9 | 泡桐 | pāo tóng | Paulownia fortunei | 白花泡桐、白花桐、大果泡桐、华桐、通心条（俗）、火筒木（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 泡桐科 | Paulownia | 全档 | APG IV 自旧玄参科分出；第 43 辑新增科
 430 | 第43辑·10 | 玄参 | xuán shēn | Scrophularia ningpoensis | 元参、浙玄参、黑参、水萝卜、八秽麻（江西） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 玄参科 | Scrophularia | 全档 | APG IV 狭义玄参科；第 43 辑新增科
+431 | 第44辑·1 | 石蒜 | shí suàn | Lycoris radiata | 龙爪花、蟑螂花、老鸦蒜、彼岸花、曼珠沙华、两生花（俗） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 石蒜科 | Lycoris | 全档 | 
+432 | 第44辑·2 | 朱顶红 | zhū dǐng hóng | Hippeastrum striatum（旧作 Hippeastrum rutilum） | 红花莲、华胄兰、孤挺花（易混）、朱顶兰（俗） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 石蒜科 | Hippeastrum | 全档 | 
+433 | 第44辑·3 | 葱莲 | cōng lián | Zephyranthes candida | 葱兰、玉帘、白花菖蒲莲、葱叶水仙、风雨兰（rain lily，俗） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 石蒜科 | Zephyranthes | 全档 | 
+434 | 第44辑·4 | 葡萄风信子 | pú táo fēng xìn zǐ | Muscari botryoides（植物智正名：蓝壶花） | 蓝壶花、串铃花、葡萄水仙（误称）、葡萄麝香兰（俗） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Muscari | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+435 | 第44辑·5 | 绵枣儿 | mián zǎo ér | Barnardia japonica（旧作 Scilla scilloides） | 地枣、粘鱼须（俗）、蓝瑰花（旧属名通称）、绵枣儿（上海原生种） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Barnardia | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+436 | 第44辑·6 | 晚香玉 | wǎn xiāng yù | Polianthes tuberosa | 月下香、夜来香（易混）、晚香玉（植物名实图考）、玉簪花（误称） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Polianthes | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+437 | 第44辑·7 | 玉簪 | yù zān | Hosta plantaginea | 玉簪花、白萼、白鹤花（俗）、玉春棒（俗）、Hosta（属名通称） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Hosta | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+438 | 第44辑·8 | 麦冬 | mài dōng | Ophiopogon japonicus | 麦门冬、沿阶草、书带草、养神草、小麦冬（俗）、寸冬（药材名） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Ophiopogon | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+439 | 第44辑·9 | 番红花 | fān hóng huā | Crocus sativus | 西红花、藏红花（药材名）、撒馥兰（古名）、秋番红花（俗） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 鸢尾科 | Crocus | 全档 | 
+440 | 第44辑·10 | 萱草 | xuān cǎo | Hemerocallis fulva | 忘忧草、川草花、鹿葱（古名）、宜男草（古名）、金针菜（易混俗名） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 阿福花科 | Hemerocallis | 全档 | 旧芦荟科／独尾草科
