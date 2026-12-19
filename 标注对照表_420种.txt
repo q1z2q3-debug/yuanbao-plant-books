@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–41 辑 · 410 种）
+《植物大世界》田字格标注对照表（1–42 辑 · 420 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -411,3 +411,13 @@
 第41辑 | 楠木 | nán mù | Phoebe zhennan | 桢楠、雅楠、金丝楠（木材质地俗）、楠树
 第41辑 | 檫木 | chá mù | Sassafras tzumu | 檫树、青檫、黄楝树、梓木（俗）、南檫
 第41辑 | 番荔枝 | fān lì zhī | Annona squamosa | 释迦、佛头果、洋波罗、林檎（广东潮州）、唛螺陀（广西）
+第42辑 | 耧斗菜 | lóu dǒu cài | Aquilegia viridiflora | 耧斗花、救荒本草（古名）、紫花耧斗菜（变种）
+第42辑 | 唐松草 | táng sōng cǎo | Thalictrum petaloideum（瓣蕊唐松草，唐松草属代表） | 瓣蕊唐松草、马尾黄连、查存一其其格（蒙名）
+第42辑 | 银莲花 | yín lián huā | Anemone cathayensis | 华北银莲花、银莲（俗）、风花（近缘类群通称）
+第42辑 | 白头翁 | bái tóu wēng | Pulsatilla chinensis | 白头公、老公花、羊胡子花、将军草（俗）、金县白头翁（变种）
+第42辑 | 乌头 | wū tóu | Aconitum carmichaelii | 草乌、附子（侧生子根名）、乌药、铁花、鹅儿花、五毒（俗）
+第42辑 | 淫羊藿 | yín yáng huò | Epimedium brevicornu | 短角淫羊藿、三枝九叶草、仙灵脾（药材名）、放杖草（古名）
+第42辑 | 虞美人 | yú měi rén | Papaver rhoeas | 野罂粟（误称）、虞美人草、corner-poppy（英俗）、田野罂粟（英俗）
+第42辑 | 荷包牡丹 | hé bāo mǔ dān | Lamprocapnos spectabilis（旧作 Dicentra spectabilis） | 鱼儿牡丹、荷包花、耳环花、活血草、土当归（古名）
+第42辑 | 蝙蝠葛 | biān fú gé | Menispermum dauricum | 山豆根（北豆根药材名，易混）、蝙蝠藤、狗葡萄秧（俗）
+第42辑 | 木通 | mù tōng | Akebia quinata | 五叶木通、八月瓜（果实俗名）、野木瓜（易混）、通草（药材名、易混）
