@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–37 辑 · 370 种）
+《植物大世界》田字格标注对照表（1–38 辑 · 380 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -371,3 +371,13 @@
 第37辑 | 薹草 | tái cǎo | Carex（薹草属） | 苔草（旧写）、莎草苔、羊胡子草近缘
 第37辑 | 荸荠 | bí qí | Eleocharis dulcis | 马蹄、水栗、地栗、乌芋、芍
 第37辑 | 藨草 | biāo cǎo | Scirpus triqueter | 三棱藨草、席草、水葱草近缘
+第38辑 | 苜蓿 | mù xu | Medicago sativa | 紫花苜蓿、牧蓿、草头（南苜蓿另种）、苜蓿草
+第38辑 | 田菁 | tián jīng | Sesbania cannabina | 田菁草、碱菁、涝豆、野槐条
+第38辑 | 胡枝子 | hú zhī zǐ | Lespedeza bicolor | 萩、胡枝条、扫皮、随军茶
+第38辑 | 豌豆 | wān dòu | Pisum sativum | 青豆、荷兰豆（软荚类型）、麦豌豆、毕豆
+第38辑 | 鹰嘴豆 | yīng zuǐ dòu | Cicer arietinum | 鸡头豆、羊头豆、脑豆子、回鹘豆
+第38辑 | 扁豆 | biǎn dòu | Lablab purpureus | 藊豆、鹊豆、沿篱豆、眉豆、紫扁豆
+第38辑 | 相思子 | xiāng sī zǐ | Abrus precatorius | 红豆、相思豆、美人豆、鸡母珠（另指近缘）、念珠豆
+第38辑 | 凤凰木 | fèng huáng mù | Delonix regia | 凤凰花、红花楹、火树、凤凰树、火焰树（俗称）
+第38辑 | 皂荚 | zào jiá | Gleditsia sinensis | 皂角、皂荚树、猪牙皂、牙皂、刀皂
+第38辑 | 紫荆 | zǐ jīng | Cercis chinensis | 满条红、苏芳花、紫珠（俗）、箩筐树
