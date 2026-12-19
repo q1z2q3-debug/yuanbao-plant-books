@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–35 辑 · 350 种）
+《植物大世界》田字格标注对照表（1–36 辑 · 360 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -351,3 +351,13 @@
 第35辑 | 老鹳草 | lǎo guàn cǎo | Geranium wilfordii | 鸭脚草、五叶草、老贯筋、老鹳嘴
 第35辑 | 蒺藜 | jí lí | Tribulus terrestris | 白蒺藜、刺蒺藜、硬蒺藜、地菱儿
 第35辑 | 五桠果 | wǔ yā guǒ | Dillenia indica | 第伦桃、象苹果、五桠果树、chulta
+第36辑 | 卡特兰 | kǎ tè lán | Cattleya（卡特兰属杂交类群） | 卡特利亚兰、嘉德利亚兰、洋兰之王
+第36辑 | 兜兰 | dōu lán | Paphiopedilum（兜兰属） | 拖鞋兰、仙履兰、女神之拖鞋、兜唇兰
+第36辑 | 春兰 | chūn lán | Cymbidium goeringii | 草兰、山兰、朵朵香、扑地兰
+第36辑 | 蕙兰 | huì lán | Cymbidium faberi | 九节兰、九子兰、夏蕙、中国兰
+第36辑 | 建兰 | jiàn lán | Cymbidium ensifolium | 四季兰、秋兰、剑蕙、雄兰
+第36辑 | 墨兰 | mò lán | Cymbidium sinense | 报岁兰、拜岁兰、人岁兰、岁兰
+第36辑 | 绶草 | shòu cǎo | Spiranthes sinensis | 盘龙参、红龙盘柱、一线香、龙抱柱
+第36辑 | 白及 | bái jí | Bletilla striata | 甘根、连及草、白给、冰球子、白鸡儿
+第36辑 | 杓兰 | sháo lán | Cypripedium（杓兰属；扇脉杓兰 C. japonicum） | 扇脉杓兰、女神之拖鞋、兰花双叶草、阴阳扇
+第36辑 | 独蒜兰 | dú suàn lán | Pleione bulbocodioides | 一叶兰、独叶兰、冰球子、岩寿桃
