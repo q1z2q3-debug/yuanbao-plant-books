@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–34 辑 · 340 种）
+《植物大世界》田字格标注对照表（1–35 辑 · 350 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -341,3 +341,13 @@
 第34辑 | 金鱼藻 | jīn yú zǎo | Ceratophyllum demersum | 细草、鱼草、软草、松藻、水下小松
 第34辑 | 狐尾藻 | hú wěi zǎo | Myriophyllum aquaticum（粉绿狐尾藻；近缘 M. spicatum） | 大聚藻、羽毛草、粉绿狐尾藻、脱氮精灵
 第34辑 | 水杉 | shuǐ shān | Metasequoia glyptostroboides | 活化石、孑遗植物、水杉树、复活的化石植物
+第35辑 | 草珊瑚 | cǎo shān hú | Sarcandra glabra | 九节茶、肿节风、接骨金粟兰、竹节草
+第35辑 | 金粟兰 | jīn sù lán | Chloranthus spicatus | 珠兰、珍珠兰、真珠兰、鱼子兰
+第35辑 | 露兜树 | lù dōu shù | Pandanus tectorius | 林投、露兜簕、假菠萝、野菠萝
+第35辑 | 黄杨 | huáng yáng | Buxus sinica | 黄杨木、瓜子黄杨、千年矮、乌龙木
+第35辑 | 卫矛 | wèi máo | Euonymus alatus | 鬼箭羽、四棱树、山扁榆、卫矛树
+第35辑 | 南蛇藤 | nán shé téng | Celastrus orbiculatus | 过山风、金银柳、老牛筋、南蛇风
+第35辑 | 天竺葵 | tiān zhú kuí | Pelargonium × hortorum | 洋绣球、石蜡红、入腊红、天竺葵属栽培类群
+第35辑 | 老鹳草 | lǎo guàn cǎo | Geranium wilfordii | 鸭脚草、五叶草、老贯筋、老鹳嘴
+第35辑 | 蒺藜 | jí lí | Tribulus terrestris | 白蒺藜、刺蒺藜、硬蒺藜、地菱儿
+第35辑 | 五桠果 | wǔ yā guǒ | Dillenia indica | 第伦桃、象苹果、五桠果树、chulta
