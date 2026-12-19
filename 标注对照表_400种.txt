@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–39 辑 · 390 种）
+《植物大世界》田字格标注对照表（1–40 辑 · 400 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -391,3 +391,13 @@
 第39辑 | 苘麻 | qǐng má | Abutilon theophrasti | 青麻、白麻、桐麻、车轮草、磨盘草（俗）
 第39辑 | 金铃花 | jīn líng huā | Abutilon pictum（旧作 Abutilon striatum） | 显脉苘麻、风铃花、灯笼花、脉纹悬铃花、网纹悬铃花
 第39辑 | 悬铃花 | xuán líng huā | Malvaviscus arboreus（常见栽培为 var. penduliflorus） | 垂花悬铃花、小悬铃花、南美朱槿（俗）、灯笼扶桑（俗）
+第40辑 | 橡胶树 | xiàng jiāo shù | Hevea brasiliensis | 三叶橡胶、巴西橡胶、帕拉橡胶树
+第40辑 | 木薯 | mù shǔ | Manihot esculenta | 树薯、木番薯、南洋薯、 cassava（英）、面包木薯（低毒品系）
+第40辑 | 续随子 | xù suí zǐ | Euphorbia lathyris | 千金子、小巴豆、打鼓子、拒冬（俗）、Euphorbia lathylris（旧拼）
+第40辑 | 泽漆 | zé qī | Euphorbia helioscopia | 五朵云、五灯草、五风草、猫儿眼草、漆茎、鹅脚板
+第40辑 | 乌桕 | wū jiù | Triadica sebifera（旧作 Sapium sebiferum） | 桕树、木蜡树、木油树、蜡烛树、乌裇、桊子树
+第40辑 | 巴豆 | bā dòu | Croton tiglium | 双眼龙、大叶双眼龙、猛子树、巴果、刚子
+第40辑 | 麻疯树 | má fēng shù | Jatropha curcas | 小桐子、黄肿树、假白榄、臭油桐、膏桐（俗）
+第40辑 | 虎刺梅 | hǔ cì méi | Euphorbia milii | 铁海棠、虎刺、麒麟刺、麒麟花、基督刺（英俗）
+第40辑 | 变叶木 | biàn yè mù | Codiaeum variegatum | 变色月桂、洒金榕（俗）、彩叶木、细叶变叶木（栽培型）
+第40辑 | 光棍树 | guāng gùn shù | Euphorbia tirucalli | 绿玉树、绿珊瑚、铁罗、神仙棒（俗）、奶树（俗）

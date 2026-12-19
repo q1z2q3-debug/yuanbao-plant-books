@@ -393,3 +393,13 @@
 388 | 第39辑·8 | 苘麻 | qǐng má | Abutilon theophrasti | 青麻、白麻、桐麻、车轮草、磨盘草（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Abutilon | 全档 | 旧梧桐科／木棉科并入
 389 | 第39辑·9 | 金铃花 | jīn líng huā | Abutilon pictum（旧作 Abutilon striatum） | 显脉苘麻、风铃花、灯笼花、脉纹悬铃花、网纹悬铃花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Abutilon | 全档 | 旧梧桐科／木棉科并入
 390 | 第39辑·10 | 悬铃花 | xuán líng huā | Malvaviscus arboreus（常见栽培为 var. penduliflorus） | 垂花悬铃花、小悬铃花、南美朱槿（俗）、灯笼扶桑（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Malvaviscus | 全档 | 旧梧桐科／木棉科并入
+391 | 第40辑·1 | 橡胶树 | xiàng jiāo shù | Hevea brasiliensis | 三叶橡胶、巴西橡胶、帕拉橡胶树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Hevea | 全档 | 
+392 | 第40辑·2 | 木薯 | mù shǔ | Manihot esculenta | 树薯、木番薯、南洋薯、 cassava（英）、面包木薯（低毒品系） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Manihot | 全档 | 
+393 | 第40辑·3 | 续随子 | xù suí zǐ | Euphorbia lathyris | 千金子、小巴豆、打鼓子、拒冬（俗）、Euphorbia lathylris（旧拼） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Euphorbia | 全档 | 
+394 | 第40辑·4 | 泽漆 | zé qī | Euphorbia helioscopia | 五朵云、五灯草、五风草、猫儿眼草、漆茎、鹅脚板 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Euphorbia | 全档 | 
+395 | 第40辑·5 | 乌桕 | wū jiù | Triadica sebifera（旧作 Sapium sebiferum） | 桕树、木蜡树、木油树、蜡烛树、乌裇、桊子树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Triadica | 全档 | 
+396 | 第40辑·6 | 巴豆 | bā dòu | Croton tiglium | 双眼龙、大叶双眼龙、猛子树、巴果、刚子 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Croton | 全档 | 
+397 | 第40辑·7 | 麻疯树 | má fēng shù | Jatropha curcas | 小桐子、黄肿树、假白榄、臭油桐、膏桐（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Jatropha | 全档 | 
+398 | 第40辑·8 | 虎刺梅 | hǔ cì méi | Euphorbia milii | 铁海棠、虎刺、麒麟刺、麒麟花、基督刺（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Euphorbia | 全档 | 
+399 | 第40辑·9 | 变叶木 | biàn yè mù | Codiaeum variegatum | 变色月桂、洒金榕（俗）、彩叶木、细叶变叶木（栽培型） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Codiaeum | 全档 | 
+400 | 第40辑·10 | 光棍树 | guāng gùn shù | Euphorbia tirucalli | 绿玉树、绿珊瑚、铁罗、神仙棒（俗）、奶树（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Euphorbia | 全档 | 
