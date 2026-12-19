@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–43 辑 · 430 种）
+《植物大世界》田字格标注对照表（1–44 辑 · 440 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -431,3 +431,13 @@
 第43辑 | 毛地黄 | máo dì huáng | Digitalis purpurea | 洋地黄、自由神、指顶花、狐狸手套（英俗）、吊钟花（易混俗名）
 第43辑 | 泡桐 | pāo tóng | Paulownia fortunei | 白花泡桐、白花桐、大果泡桐、华桐、通心条（俗）、火筒木（俗）
 第43辑 | 玄参 | xuán shēn | Scrophularia ningpoensis | 元参、浙玄参、黑参、水萝卜、八秽麻（江西）
+第44辑 | 石蒜 | shí suàn | Lycoris radiata | 龙爪花、蟑螂花、老鸦蒜、彼岸花、曼珠沙华、两生花（俗）
+第44辑 | 朱顶红 | zhū dǐng hóng | Hippeastrum striatum（旧作 Hippeastrum rutilum） | 红花莲、华胄兰、孤挺花（易混）、朱顶兰（俗）
+第44辑 | 葱莲 | cōng lián | Zephyranthes candida | 葱兰、玉帘、白花菖蒲莲、葱叶水仙、风雨兰（rain lily，俗）
+第44辑 | 葡萄风信子 | pú táo fēng xìn zǐ | Muscari botryoides（植物智正名：蓝壶花） | 蓝壶花、串铃花、葡萄水仙（误称）、葡萄麝香兰（俗）
+第44辑 | 绵枣儿 | mián zǎo ér | Barnardia japonica（旧作 Scilla scilloides） | 地枣、粘鱼须（俗）、蓝瑰花（旧属名通称）、绵枣儿（上海原生种）
+第44辑 | 晚香玉 | wǎn xiāng yù | Polianthes tuberosa | 月下香、夜来香（易混）、晚香玉（植物名实图考）、玉簪花（误称）
+第44辑 | 玉簪 | yù zān | Hosta plantaginea | 玉簪花、白萼、白鹤花（俗）、玉春棒（俗）、Hosta（属名通称）
+第44辑 | 麦冬 | mài dōng | Ophiopogon japonicus | 麦门冬、沿阶草、书带草、养神草、小麦冬（俗）、寸冬（药材名）
+第44辑 | 番红花 | fān hóng huā | Crocus sativus | 西红花、藏红花（药材名）、撒馥兰（古名）、秋番红花（俗）
+第44辑 | 萱草 | xuān cǎo | Hemerocallis fulva | 忘忧草、川草花、鹿葱（古名）、宜男草（古名）、金针菜（易混俗名）
