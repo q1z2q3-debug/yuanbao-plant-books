@@ -343,3 +343,13 @@
 338 | 第34辑·8 | 金鱼藻 | jīn yú zǎo | Ceratophyllum demersum | 细草、鱼草、软草、松藻、水下小松 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 金鱼藻目 Ceratophyllales | 金鱼藻科 | Ceratophyllum | 全档 | 
 339 | 第34辑·9 | 狐尾藻 | hú wěi zǎo | Myriophyllum aquaticum（粉绿狐尾藻；近缘 M. spicatum） | 大聚藻、羽毛草、粉绿狐尾藻、脱氮精灵 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 小二仙草科 | Myriophyllum | 全档 | 狐尾藻属
 340 | 第34辑·10 | 水杉 | shuǐ shān | Metasequoia glyptostroboides | 活化石、孑遗植物、水杉树、复活的化石植物 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 柏科 | Metasequoia | 全档 | 旧杉科并入柏科；落羽杉／水杉／巨杉／侧柏均在此
+341 | 第35辑·1 | 草珊瑚 | cǎo shān hú | Sarcandra glabra | 九节茶、肿节风、接骨金粟兰、竹节草 | 植物界 | 被子植物门 Angiospermae | 位置未定分支（Chloranthales） | 金粟兰目 Chloranthales | 金粟兰科 | Sarcandra | 全档 | APG IV 系统位置未定的独立目
+342 | 第35辑·2 | 金粟兰 | jīn sù lán | Chloranthus spicatus | 珠兰、珍珠兰、真珠兰、鱼子兰 | 植物界 | 被子植物门 Angiospermae | 位置未定分支（Chloranthales） | 金粟兰目 Chloranthales | 金粟兰科 | Chloranthus | 全档 | APG IV 系统位置未定的独立目
+343 | 第35辑·3 | 露兜树 | lù dōu shù | Pandanus tectorius | 林投、露兜簕、假菠萝、野菠萝 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 露兜树目 Pandanales | 露兜树科 | Pandanus | 全档 | 
+344 | 第35辑·4 | 黄杨 | huáng yáng | Buxus sinica | 黄杨木、瓜子黄杨、千年矮、乌龙木 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 黄杨目 Buxales | 黄杨科 | Buxus | 全档 | 真双子叶基部小目
+345 | 第35辑·5 | 卫矛 | wèi máo | Euonymus alatus | 鬼箭羽、四棱树、山扁榆、卫矛树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 卫矛目 Celastrales | 卫矛科 | Euonymus | 全档 | 
+346 | 第35辑·6 | 南蛇藤 | nán shé téng | Celastrus orbiculatus | 过山风、金银柳、老牛筋、南蛇风 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 卫矛目 Celastrales | 卫矛科 | Celastrus | 全档 | 
+347 | 第35辑·7 | 天竺葵 | tiān zhú kuí | Pelargonium × hortorum | 洋绣球、石蜡红、入腊红、天竺葵属栽培类群 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 牻牛儿苗目 Geraniales | 牻牛儿苗科 | Pelargonium | 全档 | 
+348 | 第35辑·8 | 老鹳草 | lǎo guàn cǎo | Geranium wilfordii | 鸭脚草、五叶草、老贯筋、老鹳嘴 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 牻牛儿苗目 Geraniales | 牻牛儿苗科 | Geranium | 全档 | 
+349 | 第35辑·9 | 蒺藜 | jí lí | Tribulus terrestris | 白蒺藜、刺蒺藜、硬蒺藜、地菱儿 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蒺藜目 Zygophyllales | 蒺藜科 | Tribulus | 全档 | 
+350 | 第35辑·10 | 五桠果 | wǔ yā guǒ | Dillenia indica | 第伦桃、象苹果、五桠果树、chulta | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 五桠果目 Dilleniales | 五桠果科 | Dillenia | 全档 | APG IV 才正式列目，核心真双子叶基部
