@@ -413,3 +413,13 @@
 408 | 第41辑·8 | 楠木 | nán mù | Phoebe zhennan | 桢楠、雅楠、金丝楠（木材质地俗）、楠树 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 樟目 Laurales | 樟科 | Phoebe | 全档 | 
 409 | 第41辑·9 | 檫木 | chá mù | Sassafras tzumu | 檫树、青檫、黄楝树、梓木（俗）、南檫 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 樟目 Laurales | 樟科 | Sassafras | 全档 | 
 410 | 第41辑·10 | 番荔枝 | fān lì zhī | Annona squamosa | 释迦、佛头果、洋波罗、林檎（广东潮州）、唛螺陀（广西） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 番荔枝科 | Annona | 全档 | APG IV 木兰目；第 41 辑新增科
+411 | 第42辑·1 | 耧斗菜 | lóu dǒu cài | Aquilegia viridiflora | 耧斗花、救荒本草（古名）、紫花耧斗菜（变种） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 毛茛科 | Aquilegia | 全档 | 
+412 | 第42辑·2 | 唐松草 | táng sōng cǎo | Thalictrum petaloideum（瓣蕊唐松草，唐松草属代表） | 瓣蕊唐松草、马尾黄连、查存一其其格（蒙名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 毛茛科 | Thalictrum | 全档 | 
+413 | 第42辑·3 | 银莲花 | yín lián huā | Anemone cathayensis | 华北银莲花、银莲（俗）、风花（近缘类群通称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 毛茛科 | Anemone | 全档 | 
+414 | 第42辑·4 | 白头翁 | bái tóu wēng | Pulsatilla chinensis | 白头公、老公花、羊胡子花、将军草（俗）、金县白头翁（变种） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 毛茛科 | Pulsatilla | 全档 | 
+415 | 第42辑·5 | 乌头 | wū tóu | Aconitum carmichaelii | 草乌、附子（侧生子根名）、乌药、铁花、鹅儿花、五毒（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 毛茛科 | Aconitum | 全档 | 
+416 | 第42辑·6 | 淫羊藿 | yín yáng huò | Epimedium brevicornu | 短角淫羊藿、三枝九叶草、仙灵脾（药材名）、放杖草（古名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 小檗科 | Epimedium | 全档 | 
+417 | 第42辑·7 | 虞美人 | yú měi rén | Papaver rhoeas | 野罂粟（误称）、虞美人草、corner-poppy（英俗）、田野罂粟（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 罂粟科 | Papaver | 全档 | APG IV 含旧紫堇科／荷包牡丹科；第 42 辑新增科
+418 | 第42辑·8 | 荷包牡丹 | hé bāo mǔ dān | Lamprocapnos spectabilis（旧作 Dicentra spectabilis） | 鱼儿牡丹、荷包花、耳环花、活血草、土当归（古名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 罂粟科 | Lamprocapnos | 全档 | APG IV 含旧紫堇科／荷包牡丹科；第 42 辑新增科
+419 | 第42辑·9 | 蝙蝠葛 | biān fú gé | Menispermum dauricum | 山豆根（北豆根药材名，易混）、蝙蝠藤、狗葡萄秧（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 防己科 | Menispermum | 全档 | 第 42 辑新增科
+420 | 第42辑·10 | 木通 | mù tōng | Akebia quinata | 五叶木通、八月瓜（果实俗名）、野木瓜（易混）、通草（药材名、易混） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 木通科 | Akebia | 全档 | 第 42 辑新增科
