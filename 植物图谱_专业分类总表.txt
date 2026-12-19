@@ -463,3 +463,13 @@
 458 | 第46辑·8 | 番木瓜 | fān mù guā | Carica papaya | 木瓜（通称）、万寿果、番瓜、树冬瓜（云南玉溪）、满山抛（云南德宏） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 十字花目 Brassicales | 番木瓜科 | Carica | 全档 | 第 46 辑新增科
 459 | 第46辑·9 | 旱金莲 | hàn jīn lián | Tropaeolum majus | 荷叶七（云南保山）、旱莲花（广西）、金莲花（易混俗名）、旱荷（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 十字花目 Brassicales | 旱金莲科 | Tropaeolum | 全档 | 第 46 辑新增科
 460 | 第46辑·10 | 辣木 | là mù | Moringa oleifera | 鼓槌果（果俗名）、鸡腿果（果俗名）、辣木树、M. pterygosperma（旧学名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 十字花目 Brassicales | 辣木科 | Moringa | 全档 | 第 46 辑新增科
+461 | 第47辑·1 | 长春花 | cháng chūn huā | Catharanthus roseus | 日日新、四时春、雁头红、三万花（俗）、Vinca rosea（旧学名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 夹竹桃科 | Catharanthus | 全档 | 
+462 | 第47辑·2 | 鸡蛋花 | jī dàn huā | Plumeria rubra | 红鸡蛋花（《中国植物志》正名）、缅栀子、蛋黄花、印度素馨、鹿角树（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 夹竹桃科 | Plumeria | 全档 | 
+463 | 第47辑·3 | 罗布麻 | luó bù má | Apocynum venetum | 红麻（俗）、野麻、泽漆麻（易混）、茶叶花（俗）、罗布麻茶（其制品） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 夹竹桃科 | Apocynum | 全档 | 
+464 | 第47辑·4 | 马利筋 | mǎ lì jīn | Asclepias curassavica | 莲生桂子花、芳草花、金凤花、羊角丽、唐绵（广东）、水羊角（广西）、草木棉（贵州） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 夹竹桃科 | Asclepias | 全档 | 
+465 | 第47辑·5 | 龙胆 | lóng dǎn | Gentiana scabra | 陵游、草龙胆、龙胆草、苦龙胆（俗）、龙胆（药材名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 龙胆科 | Gentiana | 全档 | 洋桔梗
+466 | 第47辑·6 | 獐牙菜 | zhāng yá cài | Swertia bimaculata | 双点獐牙菜（俗）、大苦草（俗）、黑节苦草（俗）、当药（近缘药材名，易混） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 龙胆科 | Swertia | 全档 | 洋桔梗
+467 | 第47辑·7 | 马钱 | mǎ qián | Strychnos nux-vomica | 马钱子、番木鳖、苦实、马钱树、马钱木（俗名，均指种子或树） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 马钱科 | Strychnos | 全档 | 第 47 辑新增科
+468 | 第47辑·8 | 龙船花 | lóng chuán huā | Ixora chinensis | 仙丹花（俗）、百日红（易混）、山丹（易混）、买子木（古名）、英丹花（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 茜草科 | Ixora | 全档 | 
+469 | 第47辑·9 | 钩藤 | gōu téng | Uncaria rhynchophylla | 双钩藤（俗）、吊藤（俗）、钩丁（药材名）、金钩藤（易混） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 茜草科 | Uncaria | 全档 | 
+470 | 第47辑·10 | 金鸡纳树 | jīn jī nà shù | Cinchona ledgeriana | 金鸡纳（通称）、奎宁树（俗）、规那树（旧译）、鸡纳树（旧称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 茜草科 | Cinchona | 全档 | 
