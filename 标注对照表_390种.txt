@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–38 辑 · 380 种）
+《植物大世界》田字格标注对照表（1–39 辑 · 390 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -381,3 +381,13 @@
 第38辑 | 凤凰木 | fèng huáng mù | Delonix regia | 凤凰花、红花楹、火树、凤凰树、火焰树（俗称）
 第38辑 | 皂荚 | zào jiá | Gleditsia sinensis | 皂角、皂荚树、猪牙皂、牙皂、刀皂
 第38辑 | 紫荆 | zǐ jīng | Cercis chinensis | 满条红、苏芳花、紫珠（俗）、箩筐树
+第39辑 | 蜀葵 | shǔ kuí | Alcea rosea（旧作 Althaea rosea） | 淑气花、蜀季花、一丈红、熟季花、端午锦
+第39辑 | 木槿 | mù jǐn | Hibiscus syriacus | 朝开暮落花、喇叭花、篱障花、鸡肉花、白饭花
+第39辑 | 朱槿 | zhū jǐn | Hibiscus rosa-sinensis | 扶桑、大红花、中国蔷薇、佛桑、花上花
+第39辑 | 秋葵 | qiū kuí | Abelmoschus esculentus | 咖啡黄葵、羊角豆、黄秋葵、毛茄、潺茄
+第39辑 | 锦葵 | jǐn kuí | Malva sinensis | 锦葵花、小熟季钱、棋盘花（俗）
+第39辑 | 黄蜀葵 | huáng shǔ kuí | Abelmoschus manihot | 养面花、豹子眼睛花、黄芙蓉、野芙蓉、假阳桃、棉花葵
+第39辑 | 木芙蓉 | mù fú róng | Hibiscus mutabilis | 芙蓉花、拒霜花、三变花、醉芙蓉、地芙蓉
+第39辑 | 苘麻 | qǐng má | Abutilon theophrasti | 青麻、白麻、桐麻、车轮草、磨盘草（俗）
+第39辑 | 金铃花 | jīn líng huā | Abutilon pictum（旧作 Abutilon striatum） | 显脉苘麻、风铃花、灯笼花、脉纹悬铃花、网纹悬铃花
+第39辑 | 悬铃花 | xuán líng huā | Malvaviscus arboreus（常见栽培为 var. penduliflorus） | 垂花悬铃花、小悬铃花、南美朱槿（俗）、灯笼扶桑（俗）

@@ -383,3 +383,13 @@
 378 | 第38辑·8 | 凤凰木 | fèng huáng mù | Delonix regia | 凤凰花、红花楹、火树、凤凰树、火焰树（俗称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Delonix | 全档 | 
 379 | 第38辑·9 | 皂荚 | zào jiá | Gleditsia sinensis | 皂角、皂荚树、猪牙皂、牙皂、刀皂 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Gleditsia | 全档 | 
 380 | 第38辑·10 | 紫荆 | zǐ jīng | Cercis chinensis | 满条红、苏芳花、紫珠（俗）、箩筐树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Cercis | 全档 | 
+381 | 第39辑·1 | 蜀葵 | shǔ kuí | Alcea rosea（旧作 Althaea rosea） | 淑气花、蜀季花、一丈红、熟季花、端午锦 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Alcea | 全档 | 旧梧桐科／木棉科并入
+382 | 第39辑·2 | 木槿 | mù jǐn | Hibiscus syriacus | 朝开暮落花、喇叭花、篱障花、鸡肉花、白饭花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Hibiscus | 全档 | 旧梧桐科／木棉科并入
+383 | 第39辑·3 | 朱槿 | zhū jǐn | Hibiscus rosa-sinensis | 扶桑、大红花、中国蔷薇、佛桑、花上花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Hibiscus | 全档 | 旧梧桐科／木棉科并入
+384 | 第39辑·4 | 秋葵 | qiū kuí | Abelmoschus esculentus | 咖啡黄葵、羊角豆、黄秋葵、毛茄、潺茄 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Abelmoschus | 全档 | 旧梧桐科／木棉科并入
+385 | 第39辑·5 | 锦葵 | jǐn kuí | Malva sinensis | 锦葵花、小熟季钱、棋盘花（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Malva | 全档 | 旧梧桐科／木棉科并入
+386 | 第39辑·6 | 黄蜀葵 | huáng shǔ kuí | Abelmoschus manihot | 养面花、豹子眼睛花、黄芙蓉、野芙蓉、假阳桃、棉花葵 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Abelmoschus | 全档 | 旧梧桐科／木棉科并入
+387 | 第39辑·7 | 木芙蓉 | mù fú róng | Hibiscus mutabilis | 芙蓉花、拒霜花、三变花、醉芙蓉、地芙蓉 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Hibiscus | 全档 | 旧梧桐科／木棉科并入
+388 | 第39辑·8 | 苘麻 | qǐng má | Abutilon theophrasti | 青麻、白麻、桐麻、车轮草、磨盘草（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Abutilon | 全档 | 旧梧桐科／木棉科并入
+389 | 第39辑·9 | 金铃花 | jīn líng huā | Abutilon pictum（旧作 Abutilon striatum） | 显脉苘麻、风铃花、灯笼花、脉纹悬铃花、网纹悬铃花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Abutilon | 全档 | 旧梧桐科／木棉科并入
+390 | 第39辑·10 | 悬铃花 | xuán líng huā | Malvaviscus arboreus（常见栽培为 var. penduliflorus） | 垂花悬铃花、小悬铃花、南美朱槿（俗）、灯笼扶桑（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Malvaviscus | 全档 | 旧梧桐科／木棉科并入
