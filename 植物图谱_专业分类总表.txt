@@ -373,3 +373,13 @@
 368 | 第37辑·8 | 薹草 | tái cǎo | Carex（薹草属） | 苔草（旧写）、莎草苔、羊胡子草近缘 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 莎草科 | Carex | 全档 | 
 369 | 第37辑·9 | 荸荠 | bí qí | Eleocharis dulcis | 马蹄、水栗、地栗、乌芋、芍 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 莎草科 | Eleocharis | 全档 | 
 370 | 第37辑·10 | 藨草 | biāo cǎo | Scirpus triqueter | 三棱藨草、席草、水葱草近缘 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 莎草科 | Scirpus | 全档 | 
+371 | 第38辑·1 | 苜蓿 | mù xu | Medicago sativa | 紫花苜蓿、牧蓿、草头（南苜蓿另种）、苜蓿草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Medicago | 全档 | 
+372 | 第38辑·2 | 田菁 | tián jīng | Sesbania cannabina | 田菁草、碱菁、涝豆、野槐条 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Sesbania | 全档 | 
+373 | 第38辑·3 | 胡枝子 | hú zhī zǐ | Lespedeza bicolor | 萩、胡枝条、扫皮、随军茶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Lespedeza | 全档 | 
+374 | 第38辑·4 | 豌豆 | wān dòu | Pisum sativum | 青豆、荷兰豆（软荚类型）、麦豌豆、毕豆 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Pisum | 全档 | 
+375 | 第38辑·5 | 鹰嘴豆 | yīng zuǐ dòu | Cicer arietinum | 鸡头豆、羊头豆、脑豆子、回鹘豆 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Cicer | 全档 | 
+376 | 第38辑·6 | 扁豆 | biǎn dòu | Lablab purpureus | 藊豆、鹊豆、沿篱豆、眉豆、紫扁豆 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Lablab | 全档 | 
+377 | 第38辑·7 | 相思子 | xiāng sī zǐ | Abrus precatorius | 红豆、相思豆、美人豆、鸡母珠（另指近缘）、念珠豆 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Abrus | 全档 | 
+378 | 第38辑·8 | 凤凰木 | fèng huáng mù | Delonix regia | 凤凰花、红花楹、火树、凤凰树、火焰树（俗称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Delonix | 全档 | 
+379 | 第38辑·9 | 皂荚 | zào jiá | Gleditsia sinensis | 皂角、皂荚树、猪牙皂、牙皂、刀皂 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Gleditsia | 全档 | 
+380 | 第38辑·10 | 紫荆 | zǐ jīng | Cercis chinensis | 满条红、苏芳花、紫珠（俗）、箩筐树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Cercis | 全档 | 
