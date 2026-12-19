@@ -403,3 +403,13 @@
 398 | 第40辑·8 | 虎刺梅 | hǔ cì méi | Euphorbia milii | 铁海棠、虎刺、麒麟刺、麒麟花、基督刺（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Euphorbia | 全档 | 
 399 | 第40辑·9 | 变叶木 | biàn yè mù | Codiaeum variegatum | 变色月桂、洒金榕（俗）、彩叶木、细叶变叶木（栽培型） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Codiaeum | 全档 | 
 400 | 第40辑·10 | 光棍树 | guāng gùn shù | Euphorbia tirucalli | 绿玉树、绿珊瑚、铁罗、神仙棒（俗）、奶树（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Euphorbia | 全档 | 
+401 | 第41辑·1 | 鹅掌楸 | é zhǎng qiū | Liriodendron chinense | 马褂木、中国郁金香树、黄马褂（秋色俗） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 木兰科 | Liriodendron | 全档 | 
+402 | 第41辑·2 | 含笑 | hán xiào | Magnolia figo（旧作 Michelia figo） | 含笑花、香蕉花、醉香含笑（近缘别种） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 木兰科 | Magnolia | 全档 | 
+403 | 第41辑·3 | 荷花玉兰 | hé huā yù lán | Magnolia grandiflora | 广玉兰、洋玉兰、荷花木兰、大花玉兰 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 木兰科 | Magnolia | 全档 | 
+404 | 第41辑·4 | 紫玉兰 | zǐ yù lán | Yulania liliiflora（旧作 Magnolia liliiflora） | 辛夷、木笔、紫木兰、木兰（古称） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 木兰科 | Yulania | 全档 | 
+405 | 第41辑·5 | 厚朴 | hòu pò | Houpoea officinalis（旧作 Magnolia officinalis） | 川朴、烈朴、赤朴、厚皮（俗）、凹叶厚朴（亚种） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 木兰科 | Houpoea | 全档 | 
+406 | 第41辑·6 | 月桂 | yuè guì | Laurus nobilis | 香叶、月桂树、桂冠树、月桂叶（香料名） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 樟目 Laurales | 樟科 | Laurus | 全档 | 
+407 | 第41辑·7 | 鳄梨 | è lí | Persea americana | 牛油果、油梨、樟梨、酪梨、幸福果（俗） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 樟目 Laurales | 樟科 | Persea | 全档 | 
+408 | 第41辑·8 | 楠木 | nán mù | Phoebe zhennan | 桢楠、雅楠、金丝楠（木材质地俗）、楠树 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 樟目 Laurales | 樟科 | Phoebe | 全档 | 
+409 | 第41辑·9 | 檫木 | chá mù | Sassafras tzumu | 檫树、青檫、黄楝树、梓木（俗）、南檫 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 樟目 Laurales | 樟科 | Sassafras | 全档 | 
+410 | 第41辑·10 | 番荔枝 | fān lì zhī | Annona squamosa | 释迦、佛头果、洋波罗、林檎（广东潮州）、唛螺陀（广西） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 番荔枝科 | Annona | 全档 | APG IV 木兰目；第 41 辑新增科
