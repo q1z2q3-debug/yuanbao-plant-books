@@ -1,0 +1,345 @@
+《植物大世界》植物图谱·专业分类总表（1–34 辑 · 340 种）
+分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
+　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
+格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
+
+001 | 第01辑·1 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Helianthus | 简档 | 菊类
+002 | 第01辑·2 | 蒲公英 | pú gōng yīng | Taraxacum | 婆婆丁、黄花地丁 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Taraxacum | 简档 | 菊类
+003 | 第01辑·3 | 荷花 | hé huā | Nelumbo nucifera | 莲、莲花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 莲科 | Nelumbo | 简档 | 旧归睡莲科
+004 | 第01辑·4 | 仙人掌 | xiān rén zhǎng | Opuntia（仙人掌科） | 仙巴掌、霸王树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 仙人掌科 | Opuntia | 简档 | 原书科名线索：按学名/常识补
+005 | 第01辑·5 | 苹果树 | píng guǒ shù | Malus domestica | 苹果 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Malus | 简档 | 蔷薇类·豆类
+006 | 第01辑·6 | 银杏 | yín xìng | Ginkgo biloba | 白果、公孙树 | 植物界 | 银杏门 Ginkgophyta | 银杏纲 Ginkgoopsida | 银杏目 Ginkgoales | 银杏科 | Ginkgo | 简档 | 裸子植物，现存仅 1 种；原书科名线索：银杏科落叶乔木
+007 | 第01辑·7 | 竹子 | zhú zi | Phyllostachys edulis | 毛竹 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Phyllostachys | 简档 | 
+008 | 第01辑·8 | 牵牛花 | qiān niú huā | Ipomoea nil | 喇叭花、朝颜 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 茄目 Solanales | 旋花科 | Ipomoea | 简档 | 原书科名线索：旋花科缠绕草本
+009 | 第01辑·9 | 草莓 | cǎo méi | Fragaria × ananassa | 洋莓、红莓 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Fragaria | 简档 | 蔷薇类·豆类
+010 | 第01辑·10 | 小麦 | xiǎo mài | Triticum aestivum | 麦子 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Triticum | 简档 | 
+011 | 第02辑·1 | 番茄 | fān qié | Solanum lycopersicum | 西红柿 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 茄目 Solanales | 茄科 | Solanum | 简档 | 
+012 | 第02辑·2 | 玉米 | yù mǐ | Zea mays | 玉蜀黍、苞谷 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Zea | 简档 | 
+013 | 第02辑·3 | 大白菜 | dà bái cài | Brassica rapa var. pekinensis | 白菜、黄芽白 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 十字花目 Brassicales | 十字花科 | Brassica | 简档 | 
+014 | 第02辑·4 | 香蕉 | xiāng jiāo | Musa acuminata | 甘蕉 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 芭蕉科 | Musa | 简档 | 
+015 | 第02辑·5 | 葡萄 | pú táo | Vitis vinifera | 提子 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 葡萄目 Vitales | 葡萄科 | Vitis | 简档 | 蔷薇类基部独立目；原书科名线索：葡萄科木质藤本
+016 | 第02辑·6 | 西瓜 | xī guā | Citrullus lanatus | 寒瓜 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 葫芦目 Cucurbitales | 葫芦科 | Citrullus | 简档 | 原书科名线索：葫芦科蔓生草本
+017 | 第02辑·7 | 松树 | sōng shù | Pinus | 油松、马尾松 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 松科 | Pinus | 简档 | 原书科名线索：松科常绿乔木
+018 | 第02辑·8 | 胡萝卜 | hú luó bo | Daucus carota | 红萝卜、金笋 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 伞形科 | Daucus | 简档 | 
+019 | 第02辑·9 | 水稻 | shuǐ dào | Oryza sativa | 稻、稻谷 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Oryza | 简档 | 
+020 | 第02辑·10 | 黄瓜 | huáng guā | Cucumis sativus | 胡瓜、青瓜 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 葫芦目 Cucurbitales | 葫芦科 | Cucumis | 简档 | 原书科名线索：葫芦科攀援藤本
+021 | 第03辑·1 | 桃花 | táo huā | Prunus persica | 桃 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Prunus | 简档 | 蔷薇类·豆类
+022 | 第03辑·2 | 樱花 | yīng huā | Cerasus | 樱、山樱 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Cerasus | 简档 | 蔷薇类·豆类；原书科名线索：按学名/常识补
+023 | 第03辑·3 | 垂柳 | chuí liǔ | Salix babylonica | 杨柳、倒垂柳 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 杨柳科 | Salix | 简档 | 原书科名线索：杨柳科落叶乔木
+024 | 第03辑·4 | 玉兰 | yù lán | Yulania denudata | 白玉兰、望春花 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 木兰科 | Yulania | 简档 | 
+025 | 第03辑·5 | 油菜花 | yóu cài huā | Brassica rapa var. oleifera | 芸薹、菜花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 十字花目 Brassicales | 十字花科 | Brassica | 简档 | 
+026 | 第03辑·6 | 菊花 | jú huā | Chrysanthemum morifolium | 秋菊、寿客 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Chrysanthemum | 简档 | 菊类
+027 | 第03辑·7 | 红枫叶 | hóng fēng yè | Acer palmatum | 鸡爪槭、红枫 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 无患子科 | Acer | 简档 | 旧槭树科并入；栾树／荔枝／红枫叶；原书科名线索：槭树科
+028 | 第03辑·8 | 桂花 | guì huā | Osmanthus fragrans | 木樨、岩桂 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 木犀科 | Osmanthus | 简档 | 亦写木樨科；原书科名线索：木樨科常绿
+029 | 第03辑·9 | 梅花 | méi huā | Prunus mume | 梅、春梅 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Prunus | 简档 | 蔷薇类·豆类
+030 | 第03辑·10 | 水仙 | shuǐ xiān | Narcissus tazetta var. chinensis | 凌波仙子、金盏银台 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 石蒜科 | Narcissus | 简档 | 
+031 | 第04辑·1 | 绿萝 | lǜ luó | Epipremnum aureum | 黄金葛、魔鬼藤 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Epipremnum | 简档 | 浮萍亚科（旧浮萍科）并入
+032 | 第04辑·2 | 吊兰 | diào lán | Chlorophytum comosum | 挂兰、折鹤兰 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Chlorophytum | 简档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+033 | 第04辑·3 | 龟背竹 | guī bèi zhú | Monstera deliciosa | 龟背芋、蓬莱蕉 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Monstera | 简档 | 浮萍亚科（旧浮萍科）并入
+034 | 第04辑·4 | 富贵竹 | fù guì zhú | Dracaena sanderiana | 转运竹、开运竹 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Dracaena | 简档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子；原书科名线索：龙舌兰科龙血树属
+035 | 第04辑·5 | 虎皮兰 | hǔ pí lán | Sansevieria trifasciata | 虎尾兰、金边兰 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Sansevieria | 简档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子；原书科名线索：按学名/常识补
+036 | 第04辑·6 | 芦荟 | lú huì | Aloe vera | 库拉索芦荟、翠叶芦荟 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 阿福花科 | Aloe | 简档 | 旧芦荟科／独尾草科；原书科名线索：芦荟科
+037 | 第04辑·7 | 文竹 | wén zhú | Asparagus setaceus | 云片松、刺天冬 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Asparagus | 简档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+038 | 第04辑·8 | 发财树 | fā cái shù | Pachira aquatica | 瓜栗、马拉巴栗 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Pachira | 简档 | 旧梧桐科／木棉科并入；原书科名线索：木棉科
+039 | 第04辑·9 | 石莲花 | shí lián huā | Echeveria | 拟石莲花、宝石花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 景天科 | Echeveria | 简档 | 
+040 | 第04辑·10 | 薄荷 | bò hé | Mentha canadensis | 野薄荷、银丹草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Mentha | 简档 | 
+041 | 第05辑·1 | 含羞草 | hán xiū cǎo | Mimosa pudica | 怕羞草、感应草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Mimosa | 全档 | 
+042 | 第05辑·2 | 车前草 | chē qián cǎo | Plantago asiatica | 车轱辘菜、车轮草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 车前科 | Plantago | 全档 | 婆婆纳属旧归玄参科
+043 | 第05辑·3 | 白车轴草 | bái chē zhóu cǎo | Trifolium repens | 白三叶、白花三叶草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Trifolium | 全档 | 
+044 | 第05辑·4 | 狗尾草 | gǒu wěi cǎo | Setaria viridis | 狗尾巴草、谷莠子 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Setaria | 全档 | 原书科名线索：禾本科狗尾草属
+045 | 第05辑·5 | 酢浆草 | cù jiāng cǎo | Oxalis corniculata | 三叶草、酸酸草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 酢浆草目 Oxalidales | 酢浆草科 | Oxalis | 全档 | 
+046 | 第05辑·6 | 芦苇 | lú wěi | Phragmites australis | 芦、苇 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Phragmites | 全档 | 原书科名线索：禾本科芦苇属
+047 | 第05辑·7 | 香蒲 | xiāng pú | Typha orientalis | 水烛、蒲棒 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 香蒲科 | Typha | 全档 | 旧香蒲科独立目，APG IV 并入禾本目
+048 | 第05辑·8 | 紫花地丁 | zǐ huā dì dīng | Viola philippica | 野堇菜、地丁 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 堇菜科 | Viola | 全档 | 原书科名线索：堇菜科堇菜属
+049 | 第05辑·9 | 蕨 | jué | Pteridium aquilinum var. latiusculum | 蕨菜、拳头菜 | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 水龙骨目 Polypodiales | 碗蕨科 | Pteridium | 全档 | PPG I：蕨属归碗蕨科（旧蕨科／姬蕨科）
+050 | 第05辑·10 | 苔藓 | tái xiǎn | Funaria hygrometrica | 青苔、葫芦藓 | 植物界 | 藓门 Bryophyta | 藓纲 Bryopsida | 真藓目 Funariales | 葫芦藓科 | Funaria | 全档 | 第 5 辑泛指苔藓，学名为葫芦藓
+051 | 第06辑·1 | 香樟 | xiāng zhāng | Cinnamomum camphora | 樟树、乌樟 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 樟目 Laurales | 樟科 | Cinnamomum | 全档 | 原书科名线索：樟科樟属
+052 | 第06辑·2 | 悬铃木 | xuán líng mù | Platanus | 法国梧桐 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 悬铃木科 | Platanus | 全档 | 
+053 | 第06辑·3 | 落羽杉 | luò yǔ shān | Taxodium distichum | 落羽松 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 柏科 | Taxodium | 全档 | 旧杉科并入柏科；落羽杉／水杉／巨杉／侧柏均在此；原书科名线索：柏科落羽杉属
+054 | 第06辑·4 | 栾树 | luán shù | Koelreuteria paniculata | 灯笼树、大夫树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 无患子科 | Koelreuteria | 全档 | 旧槭树科并入；栾树／荔枝／红枫叶；原书科名线索：无患子科栾树属
+055 | 第06辑·5 | 睡莲 | shuì lián | Nymphaea | 子午莲、睡美人 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 睡莲目 Nymphaeales | 睡莲科 | Nymphaea | 全档 | 原书科名线索：睡莲科睡莲属
+056 | 第06辑·6 | 二月兰 | èr yuè lán | Orychophragmus violaceus | 诸葛菜 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 十字花目 Brassicales | 十字花科 | Orychophragmus | 全档 | 原书科名线索：十字花科诸葛菜属
+057 | 第06辑·7 | 粉黛乱子草 | fěn dài luàn zi cǎo | Muhlenbergia capillaris | 粉黛草、云雾草 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Muhlenbergia | 全档 | 原书科名线索：禾本科乱子草属
+058 | 第06辑·8 | 郁金香 | yù jīn xiāng | Tulipa gesneriana | 洋荷花、草麝香 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 百合目 Liliales | 百合科 | Tulipa | 全档 | 原书科名线索：百合科郁金香属
+059 | 第06辑·9 | 南天竹 | nán tiān zhú | Nandina domestica | 天烛、红枸子 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 小檗科 | Nandina | 全档 | 原书科名线索：小檗科南天竹属
+060 | 第06辑·10 | 绣球 | xiù qiú | Hydrangea macrophylla | 八仙花、紫阳花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山茱萸目 Cornales | 绣球科 | Hydrangea | 全档 | 旧虎耳草科／八仙花科；原书科名线索：绣球花科绣球属
+061 | 第07辑·1 | 一年蓬 | yī nián péng | Erigeron annuus | 白顶飞蓬、千层塔 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Erigeron | 全档 | 菊类；原书科名线索：菊科飞蓬属
+062 | 第07辑·2 | 阿拉伯婆婆纳 | ā lā bó pó pó nà | Veronica persica | 波斯婆婆纳 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 车前科 | Veronica | 全档 | 婆婆纳属旧归玄参科；原书科名线索：车前科婆婆纳属
+063 | 第07辑·3 | 繁缕 | fán lǚ | Stellaria media | 鸡肠菜、鹅肠菜 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 石竹科 | Stellaria | 全档 | 原书科名线索：石竹科繁缕属
+064 | 第07辑·4 | 黄鹌菜 | huáng ān cài | Youngia japonica | 野芥菜、毛连连 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Youngia | 全档 | 菊类；原书科名线索：菊科黄鹌菜属
+065 | 第07辑·5 | 马齿苋 | mǎ chǐ xiàn | Portulaca oleracea | 马齿菜、长命菜 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 马齿苋科 | Portulaca | 全档 | 
+066 | 第07辑·6 | 宝盖草 | bǎo gài cǎo | Lamium amplexicaule | 莲台夏枯草、珍珠莲 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Lamium | 全档 | 原书科名线索：唇形科野芝麻属
+067 | 第07辑·7 | 救荒野豌豆 | jiù huāng yě wān dòu | Vicia sativa | 大巢菜、苕子 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Vicia | 全档 | 原书科名线索：豆科野豌豆属
+068 | 第07辑·8 | 石竹 | shí zhú | Dianthus chinensis | 洛阳花、竹节花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 石竹科 | Dianthus | 全档 | 原书科名线索：石竹科石竹属
+069 | 第07辑·9 | 野胡萝卜 | yě hú luó bo | Daucus carota | 安妮王后的蕾丝 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 伞形科 | Daucus | 全档 | 原书科名线索：伞形科胡萝卜属
+070 | 第07辑·10 | 紫云英 | zǐ yún yīng | Astragalus sinicus | 红花草、翘摇 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Astragalus | 全档 | 原书科名线索：豆科黄芪属
+071 | 第08辑·1 | 猴面包树 | hóu miàn bāo shù | Adansonia digitata | 波巴布树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Adansonia | 全档 | 旧梧桐科／木棉科并入；原书科名线索：木棉科猴面包树属
+072 | 第08辑·2 | 旅人蕉 | lǚ rén jiāo | Ravenala madagascariensis | 扇芭蕉、旅人棕 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 旅人蕉科 | Ravenala | 全档 | 
+073 | 第08辑·3 | 王莲 | wáng lián | Victoria amazonica | 亚马逊王莲 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 睡莲目 Nymphaeales | 睡莲科 | Victoria | 全档 | 原书科名线索：睡莲科王莲属
+074 | 第08辑·4 | 巨杉 | jù shān | Sequoiadendron giganteum | 世界爷、加州红杉 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 柏科 | Sequoiadendron | 全档 | 旧杉科并入柏科；落羽杉／水杉／巨杉／侧柏均在此；原书科名线索：柏科巨杉属
+075 | 第08辑·5 | 可可树 | kě kě shù | Theobroma cacao | 可可、巧克力树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Theobroma | 全档 | 旧梧桐科／木棉科并入；原书科名线索：梧桐科可可属
+076 | 第08辑·6 | 咖啡树 | kā fēi shù | Coffea arabica | 小果咖啡、阿拉比卡 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 茜草科 | Coffea | 全档 | 原书科名线索：茜草科咖啡属
+077 | 第08辑·7 | 桉树 | ān shù | Eucalyptus | 尤加利、桉 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Eucalyptus | 全档 | Eucalyptus 属统称
+078 | 第08辑·8 | 龙血树 | lóng xuè shù | Dracaena cinnabari | 索科特拉龙血树、血竭树 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Dracaena | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子；原书科名线索：龙血树属
+079 | 第08辑·9 | 油橄榄 | yóu gǎn lǎn | Olea europaea | 齐墩果、橄榄树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 木犀科 | Olea | 全档 | 亦写木樨科；原书科名线索：木犀科木樨榄属
+080 | 第08辑·10 | 玫瑰 | méi guī | Rosa | 蔷薇、徘徊花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Rosa | 全档 | 蔷薇类·豆类；原书科名线索：蔷薇科蔷薇属多种植物与培育花卉的通称
+081 | 第09辑·1 | 橘子 | jú zi | Citrus reticulata | 桔子、柑橘 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 芸香科 | Citrus | 全档 | 原书科名线索：芸香科柑橘属
+082 | 第09辑·2 | 梨 | lí | Pyrus | 白梨、沙梨 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Pyrus | 全档 | 蔷薇类·豆类；原书科名线索：蔷薇科梨属
+083 | 第09辑·3 | 荔枝 | lì zhī | Litchi chinensis | 离支、丹荔 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 无患子科 | Litchi | 全档 | 旧槭树科并入；栾树／荔枝／红枫叶；原书科名线索：无患子科荔枝属
+084 | 第09辑·4 | 杧果 | máng guǒ | Mangifera indica | 芒果 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 漆树科 | Mangifera | 全档 | 原书科名线索：漆树科杧果属
+085 | 第09辑·5 | 菠萝 | bō luó | Ananas comosus | 凤梨 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 凤梨科 | Ananas | 全档 | 原书科名线索：凤梨科凤梨属
+086 | 第09辑·6 | 猕猴桃 | mí hóu táo | Actinidia chinensis | 奇异果、中华猕猴桃 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 猕猴桃科 | Actinidia | 全档 | 原书科名线索：猕猴桃科猕猴桃属
+087 | 第09辑·7 | 樱桃 | yīng táo | Prunus pseudocerasus | 中国樱桃、车厘子 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Prunus | 全档 | 蔷薇类·豆类；原书科名线索：蔷薇科李属
+088 | 第09辑·8 | 石榴 | shí liú | Punica granatum | 安石榴 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 千屈菜科 | Punica | 全档 | 菱属（旧菱科）归菱亚科；石榴属旧石榴科并入；原书科名线索：千屈菜科石榴属
+089 | 第09辑·9 | 枇杷 | pí pá | Eriobotrya japonica | 金丸、芦橘 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Eriobotrya | 全档 | 蔷薇类·豆类；原书科名线索：蔷薇科枇杷属
+090 | 第09辑·10 | 火龙果 | huǒ lóng guǒ | Hylocereus undatus | 量天尺、霸王花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 仙人掌科 | Hylocereus | 全档 | 原书科名线索：仙人掌科量天尺属
+091 | 第10辑·1 | 牡丹 | mǔ dān | Paeonia suffruticosa | 花王、洛阳花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 芍药科 | Paeonia | 全档 | 旧归毛茛科；原书科名线索：芍药科芍药属
+092 | 第10辑·2 | 郁金香 | yù jīn xiāng | Tulipa gesneriana | 洋荷花、草麝香 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 百合目 Liliales | 百合科 | Tulipa | 全档 | 原书科名线索：百合科郁金香属
+093 | 第10辑·3 | 蝴蝶兰 | hú dié lán | Phalaenopsis | 洋兰王后 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 兰科 | Phalaenopsis | 全档 | 原书科名线索：兰科蝴蝶兰属
+094 | 第10辑·4 | 绣球 | xiù qiú | Hydrangea macrophylla | 八仙花、紫阳花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山茱萸目 Cornales | 绣球科 | Hydrangea | 全档 | 旧虎耳草科／八仙花科；原书科名线索：绣球科绣球属
+095 | 第10辑·5 | 山茶 | shān chá | Camellia japonica | 海石榴、耐冬 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山茶科 | Camellia | 全档 | 原书科名线索：山茶科山茶属
+096 | 第10辑·6 | 一品红 | yī pǐn hóng | Euphorbia pulcherrima | 圣诞红、老来娇 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Euphorbia | 全档 | 原书科名线索：大戟科大戟属
+097 | 第10辑·7 | 水仙 | shuǐ xiān | Narcissus tazetta var. chinensis | 金盏银台、凌波仙子 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 石蒜科 | Narcissus | 全档 | 原书科名线索：石蒜科水仙属
+098 | 第10辑·8 | 紫藤 | zǐ téng | Wisteria sinensis | 藤萝、朱藤 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Wisteria | 全档 | 原书科名线索：豆科紫藤属
+099 | 第10辑·9 | 三色堇 | sān sè jǐn | Viola tricolor | 猫儿脸、鬼脸花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 堇菜科 | Viola | 全档 | 原书科名线索：堇菜科堇菜属
+100 | 第10辑·10 | 龟背竹 | guī bèi zhú | Monstera deliciosa | 龟背芋、电线兰 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Monstera | 全档 | 浮萍亚科（旧浮萍科）并入；原书科名线索：天南星科龟背竹属
+101 | 第11辑·1 | 芦苇 | lú wěi | Phragmites australis | 芦、苇 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Phragmites | 全档 | 原书科名线索：禾本科芦苇属
+102 | 第11辑·2 | 香蒲 | xiāng pú | Typha orientalis | 水蜡烛、蒲棒 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 香蒲科 | Typha | 全档 | 旧香蒲科独立目，APG IV 并入禾本目；原书科名线索：香蒲科香蒲属
+103 | 第11辑·3 | 菖蒲 | chāng pú | Acorus calamus | 水菖蒲、水剑草 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 菖蒲目 Acorales | 菖蒲科 | Acorus | 全档 | 单子叶最基部一支；原书科名线索：菖蒲科菖蒲属
+104 | 第11辑·4 | 慈姑 | cí gū | Sagittaria trifolia | 燕尾草、白地栗 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 泽泻科 | Sagittaria | 全档 | 原书科名线索：泽泻科慈姑属
+105 | 第11辑·5 | 再力花 | zài lì huā | Thalia dealbata | 水竹芋、水上天堂鸟 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 竹芋科 | Thalia | 全档 | 原书科名线索：竹芋科水竹芋属
+106 | 第11辑·6 | 菱 | líng | Trapa natans | 菱角、欧菱 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 千屈菜科 | Trapa | 全档 | 菱属（旧菱科）归菱亚科；石榴属旧石榴科并入；原书科名线索：千屈菜科菱亚科菱属
+107 | 第11辑·7 | 荇菜 | xìng cài | Nymphoides peltata | 莕菜、金莲 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 睡菜科 | Nymphoides | 全档 | 荇菜属；原书科名线索：睡菜科荇菜属
+108 | 第11辑·8 | 凤眼莲 | fèng yǎn lián | Eichhornia crassipes | 水葫芦、凤眼蓝 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 鸭跖草目 Commelinales | 雨久花科 | Eichhornia | 全档 | 原书科名线索：雨久花科凤眼莲属
+109 | 第11辑·9 | 浮萍 | fú píng | Lemna minor | 青萍、田萍 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Lemna | 全档 | 浮萍亚科（旧浮萍科）并入；原书科名线索：天南星科浮萍亚科浮萍属
+110 | 第11辑·10 | 苦草 | kǔ cǎo | Vallisneria natans | 扁担草、面条草 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 水鳖科 | Vallisneria | 全档 | 原书科名线索：水鳖科苦草属
+111 | 第12辑·1 | 桫椤 | suō luó | Alsophila spinulosa | 树蕨、蕨王 | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 桫椤目 Cyatheales | 桫椤科 | Alsophila | 全档 | 原书科名线索：桫椤科桫椤属
+112 | 第12辑·2 | 铁线蕨 | tiě xiàn jué | Adiantum capillus-veneris | 铁线草 | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 水龙骨目 Polypodiales | 凤尾蕨科 | Adiantum | 全档 | 旧铁线蕨科并入；原书科名线索：凤尾蕨科铁线蕨属
+113 | 第12辑·3 | 肾蕨 | shèn jué | Nephrolepis cordifolia | 石黄皮、波士顿蕨（近缘） | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 水龙骨目 Polypodiales | 肾蕨科 | Nephrolepis | 全档 | 原书科名线索：肾蕨科肾蕨属
+114 | 第12辑·4 | 鸟巢蕨 | niǎo cháo jué | Asplenium nidus | 巢蕨 | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 水龙骨目 Polypodiales | 铁角蕨科 | Asplenium | 全档 | 鸟巢蕨属；原书科名线索：铁角蕨科铁角蕨属
+115 | 第12辑·5 | 石韦 | shí wéi | Pyrrosia lingua | 石皮、飞刀剑 | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 水龙骨目 Polypodiales | 水龙骨科 | Pyrrosia | 全档 | 石韦属；原书科名线索：水龙骨科石韦属
+116 | 第12辑·6 | 贯众 | guàn zhòng | Cyrtomium fortunei | 小贯仲 | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 水龙骨目 Polypodiales | 鳞毛蕨科 | Cyrtomium | 全档 | 贯众属；原书科名线索：鳞毛蕨科贯众属
+117 | 第12辑·7 | 芒萁 | máng qí | Dicranopteris pedata | 铁芒萁、狼萁 | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 里白目 Gleicheniales | 里白科 | Dicranopteris | 全档 | 原书科名线索：里白科芒萁属
+118 | 第12辑·8 | 满江红 | mǎn jiāng hóng | Azolla imbricata | 红萍、绿萍 | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 槐叶蘋目 Salviniales | 槐叶蘋科 | Azolla | 全档 | 满江红属、槐叶蘋属；水生蕨；原书科名线索：槐叶蘋科满江红属
+119 | 第12辑·9 | 槐叶蘋 | huái yè píng | Salvinia natans | 槐叶萍 | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 槐叶蘋目 Salviniales | 槐叶蘋科 | Salvinia | 全档 | 满江红属、槐叶蘋属；水生蕨；原书科名线索：槐叶蘋科槐叶蘋属
+120 | 第12辑·10 | 卷柏 | juàn bǎi | Selaginella tamariscina | 九死还魂草、万年松 | 植物界 | 维管植物门 Tracheophyta | 石松纲 Lycopodiopsida | 卷柏目 Selaginellales | 卷柏科 | Selaginella | 全档 | 石松类，非真蕨；原书科名线索：卷柏科卷柏属
+121 | 第13辑·1 | 月季 | yuè jì | Rosa hybrida（现代月季杂交类群） | 玫瑰（花店通称）、月月红 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Rosa | 全档 | 蔷薇类·豆类；原书科名线索：蔷薇科蔷薇属
+122 | 第13辑·2 | 康乃馨 | kāng nǎi xīn | Dianthus caryophyllus | 香石竹、母亲节之花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 石竹科 | Dianthus | 全档 | 原书科名线索：石竹科石竹属
+123 | 第13辑·3 | 百合 | bǎi hé | Lilium（切花杂交系） | 香水百合、山百合 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 百合目 Liliales | 百合科 | Lilium | 全档 | 原书科名线索：百合科百合属
+124 | 第13辑·4 | 洋桔梗 | yáng jié gěng | Eustoma grandiflorum | 草原龙胆、无刺玫瑰、土耳其桔梗 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 龙胆科 | Eustoma | 全档 | 洋桔梗；原书科名线索：龙胆科洋桔梗属
+125 | 第13辑·5 | 满天星 | mǎn tiān xīng | Gypsophila paniculata | 圆锥石头花、丝石竹、霞草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 石竹科 | Gypsophila | 全档 | 原书科名线索：石竹科石头花属
+126 | 第13辑·6 | 勿忘我 | wù wàng wǒ | Myosotis sylvatica | 勿忘草、星辰花（花店干花常称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 紫草目 Boraginales | 紫草科 | Myosotis | 全档 | APG IV 未定目，常用 Boraginales；原书科名线索：紫草科勿忘草属
+127 | 第13辑·7 | 非洲菊 | fēi zhōu jú | Gerbera jamesonii | 扶郎花、太阳花、灯盏花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Gerbera | 全档 | 菊类；原书科名线索：菊科火石花属
+128 | 第13辑·8 | 红掌 | hóng zhǎng | Anthurium andraeanum | 花烛、安祖花、火鹤花 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Anthurium | 全档 | 浮萍亚科（旧浮萍科）并入；原书科名线索：天南星科花烛属
+129 | 第13辑·9 | 马蹄莲 | mǎ tí lián | Zantedeschia aethiopica | 海芋（台湾别称）、白马蹄莲类 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Zantedeschia | 全档 | 浮萍亚科（旧浮萍科）并入；原书科名线索：天南星科马蹄莲属
+130 | 第13辑·10 | 唐菖蒲 | táng chāng pú | Gladiolus × gandavensis | 剑兰、十样锦、菖兰、十三太保 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 鸢尾科 | Gladiolus | 全档 | 原书科名线索：鸢尾科唐菖蒲属
+131 | 第14辑·1 | 芍药 | sháo yào | Paeonia lactiflora | 将离草、没骨花、花中宰相 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 芍药科 | Paeonia | 全档 | 旧归毛茛科
+132 | 第14辑·2 | 花毛茛 | huā máo gèn | Ranunculus asiaticus | 洋牡丹、芹菜花、波斯毛茛 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 毛茛科 | Ranunculus | 全档 | 
+133 | 第14辑·3 | 紫罗兰 | zǐ luó lán | Matthiola incana | 草桂花、草紫罗兰 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 十字花目 Brassicales | 十字花科 | Matthiola | 全档 | 
+134 | 第14辑·4 | 金鱼草 | jīn yú cǎo | Antirrhinum majus | 龙头花、龙口花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 车前科 | Antirrhinum | 全档 | 婆婆纳属旧归玄参科
+135 | 第14辑·5 | 飞燕草 | fēi yàn cǎo | Delphinium（翠雀属切花类群） | 翠雀、大花飞燕草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 毛茛科 | Delphinium | 全档 | 
+136 | 第14辑·6 | 香豌豆 | xiāng wān dòu | Lathyrus odoratus | 麝香豌豆、花豌豆 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Lathyrus | 全档 | 
+137 | 第14辑·7 | 星辰花 | xīng chén huā | Limonium sinuatum | 补血草、不凋花、干花勿忘我 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 白花丹科 | Limonium | 全档 | 补血草／星辰花
+138 | 第14辑·8 | 石斛兰 | shí hú lán | Dendrobium（秋石斛杂交类群） | 父亲之花、蝴蝶石斛 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 兰科 | Dendrobium | 全档 | 
+139 | 第14辑·9 | 文心兰 | wén xīn lán | Oncidium（杂交类群） | 舞女兰、吉祥兰 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 兰科 | Oncidium | 全档 | 
+140 | 第14辑·10 | 薰衣草 | xūn yī cǎo | Lavandula angustifolia | 灵香草、香草之后 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Lavandula | 全档 | 
+141 | 第15辑·1 | 熊童子 | xióng tóng zǐ | Cotyledon tomentosa | 熊爪、Bear's Paw | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 景天科 | Cotyledon | 全档 | 
+142 | 第15辑·2 | 桃之卵 | táo zhī luǎn | Graptopetalum amethystinum | 桃蛋、醉美人、薰衣草色鹅卵石 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 景天科 | Graptopetalum | 全档 | 
+143 | 第15辑·3 | 虹之玉 | hóng zhī yù | Sedum × rubrotinctum | 玉米石、耳坠草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 景天科 | Sedum | 全档 | 
+144 | 第15辑·4 | 黑法师 | hēi fǎ shī | Aeonium arboreum 'Atropurpureum' | 紫叶莲花掌、艳姿（属名旧称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 景天科 | Aeonium | 全档 | 
+145 | 第15辑·5 | 钱串 | qián chuàn | Crassula perforata | 串钱景天、钱串景天、星乙女 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 景天科 | Crassula | 全档 | 
+146 | 第15辑·6 | 条纹十二卷 | tiáo wén shí èr juǎn | Haworthia fasciata（亦作 Haworthiopsis fasciata） | 条纹蛇尾兰、锦鸡尾、斑马十二卷 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 阿福花科 | Haworthia | 全档 | 旧芦荟科／独尾草科
+147 | 第15辑·7 | 金琥 | jīn hǔ | Echinocactus grusonii | 象牙球、金毛狮王 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 仙人掌科 | Echinocactus | 全档 | 
+148 | 第15辑·8 | 星球 | xīng qiú | Astrophytum asterias | 兜、星兜、海星仙人掌 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 仙人掌科 | Astrophytum | 全档 | 
+149 | 第15辑·9 | 玉树 | yù shù | Crassula ovata（玉树／燕子掌类群，亦作 C. arborescens） | 燕子掌、景天树、花月、玻璃翠 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 景天科 | Crassula | 全档 | 
+150 | 第15辑·10 | 子持莲华 | zǐ chí lián huá | Orostachys boehmeri（亦作 O. iwarenge var. boehmeri） | 子持年华、子持ち蓮華 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 景天科 | Orostachys | 全档 | 
+151 | 第16辑·1 | 白掌 | bái zhǎng | Spathiphyllum（白鹤芋属栽培类群，常作 S. kochii） | 白鹤芋、苞叶芋、一帆风顺 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Spathiphyllum | 全档 | 浮萍亚科（旧浮萍科）并入
+152 | 第16辑·2 | 常春藤 | cháng chūn téng | Hedera helix | 洋常春藤、英国常春藤、常青藤 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 五加科 | Hedera | 全档 | 
+153 | 第16辑·3 | 合果芋 | hé guǒ yù | Syngonium podophyllum | 箭叶芋、长柄合果芋、白蝴蝶 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Syngonium | 全档 | 浮萍亚科（旧浮萍科）并入
+154 | 第16辑·4 | 吊竹梅 | diào zhú méi | Tradescantia zebrina | 吊竹兰、水竹草、斑叶鸭跖草、红莲 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 鸭跖草目 Commelinales | 鸭跖草科 | Tradescantia | 全档 | 
+155 | 第16辑·5 | 风信子 | fēng xìn zǐ | Hyacinthus orientalis | 西洋水仙、五色水仙、球根风信子 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Hyacinthus | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+156 | 第16辑·6 | 巴西木 | bā xī mù | Dracaena fragrans | 香龙血树、巴西铁树、巴西千年木、金边香龙血树 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Dracaena | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+157 | 第16辑·7 | 袖珍椰子 | xiù zhēn yē zǐ | Chamaedorea elegans | 矮生椰子、袖珍棕、桌上椰 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Chamaedorea | 全档 | 
+158 | 第16辑·8 | 铜钱草 | tóng qián cǎo | Hydrocotyle verticillata | 香菇草、南美天胡荽、大铜钱菜（近似类群） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 伞形科 | Hydrocotyle | 全档 | 
+159 | 第16辑·9 | 罗勒 | luó lè | Ocimum basilicum | 九层塔、金不换、甜罗勒 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Ocimum | 全档 | 
+160 | 第16辑·10 | 生菜 | shēng cài | Lactuca sativa | 叶用莴苣、结球莴苣、沙拉菜 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Lactuca | 全档 | 菊类
+161 | 第17辑·1 | 梧桐 | wú tóng | Firmiana simplex | 青桐、碧梧桐 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Firmiana | 全档 | 旧梧桐科／木棉科并入
+162 | 第17辑·2 | 国槐 | guó huái | Styphnolobium japonicum（亦作 Sophora japonica） | 槐树、家槐、中国槐、豆槐 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Styphnolobium | 全档 | 
+163 | 第17辑·3 | 合欢 | hé huān | Albizia julibrissin | 绒花树、马缨花、夜合树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Albizia | 全档 | 
+164 | 第17辑·4 | 木棉 | mù mián | Bombax ceiba | 英雄树、英雄花、红棉、攀枝花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Bombax | 全档 | 旧梧桐科／木棉科并入
+165 | 第17辑·5 | 紫薇 | zǐ wēi | Lagerstroemia indica | 百日红、满堂红、痒痒树、无皮树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 千屈菜科 | Lagerstroemia | 全档 | 菱属（旧菱科）归菱亚科；石榴属旧石榴科并入
+166 | 第17辑·6 | 榕树 | róng shù | Ficus microcarpa | 细叶榕、小叶榕、正榕、万年青 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 桑科 | Ficus | 全档 | 
+167 | 第17辑·7 | 榆树 | yú shù | Ulmus pumila | 家榆、白榆、钻天榆 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 榆科 | Ulmus | 全档 | 
+168 | 第17辑·8 | 蜡梅 | là méi | Chimonanthus praecox | 腊梅、黄梅花、金梅、蜡花 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 樟目 Laurales | 蜡梅科 | Chimonanthus | 全档 | 
+169 | 第17辑·9 | 侧柏 | cè bǎi | Platycladus orientalis | 香柏、扁桧、黄柏、香柯树 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 柏科 | Platycladus | 全档 | 旧杉科并入柏科；落羽杉／水杉／巨杉／侧柏均在此
+170 | 第17辑·10 | 杜鹃 | dù juān | Rhododendron simsii | 映山红、山石榴、杜鹃花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 杜鹃花科 | Rhododendron | 全档 | 
+171 | 第18辑·1 | 凌霄 | líng xiāo | Campsis grandiflora | 紫葳、凌霄花、倒挂金钟、红花倒水莲 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 紫葳科 | Campsis | 全档 | 
+172 | 第18辑·2 | 金银花 | jīn yín huā | Lonicera japonica | 忍冬、双花、二花、金银藤 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 川续断目 Dipsacales | 忍冬科 | Lonicera | 全档 | 
+173 | 第18辑·3 | 爬山虎 | pá shān hǔ | Parthenocissus tricuspidata | 地锦、爬墙虎、铺地锦、红葛 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 葡萄目 Vitales | 葡萄科 | Parthenocissus | 全档 | 蔷薇类基部独立目
+174 | 第18辑·4 | 络石 | luò shí | Trachelospermum jasminoides | 风车茉莉、万字茉莉、石龙藤 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 夹竹桃科 | Trachelospermum | 全档 | 
+175 | 第18辑·5 | 使君子 | shǐ jūn zǐ | Quisqualis indica（亦作 Combretum indicum） | 留求子、五棱子、史君子、君子仁 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 使君子科 | Quisqualis | 全档 | 
+176 | 第18辑·6 | 炮仗花 | pào zhàng huā | Pyrostegia venusta | 黄金珊瑚、黄鳝藤、炮仗藤 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 紫葳科 | Pyrostegia | 全档 | 
+177 | 第18辑·7 | 西番莲 | xī fān lián | Passiflora caerulea | 时钟花、时计草、转心莲、百香果近亲 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 西番莲科 | Passiflora | 全档 | 
+178 | 第18辑·8 | 铁线莲 | tiě xiàn lián | Clematis florida（铁线莲属，园艺大花品种群多为杂交） | 藤本花卉皇后、番莲、威灵仙（近缘类群） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 毛茛科 | Clematis | 全档 | 
+179 | 第18辑·9 | 葫芦 | hú lu | Lagenaria siceraria | 蒲瓜、瓠子、匏瓜、夜开花、Bottle Gourd | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 葫芦目 Cucurbitales | 葫芦科 | Lagenaria | 全档 | 
+180 | 第18辑·10 | 茑萝 | niǎo luó | Ipomoea quamoclit（旧作 Quamoclit pennata） | 茑萝松、羽叶茑萝、五角星花、金丝线 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 茄目 Solanales | 旋花科 | Ipomoea | 全档 | 
+181 | 第19辑·1 | 凤仙花 | fèng xiān huā | Impatiens balsamina | 指甲花、急性子、小桃红、凤仙透骨草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 凤仙花科 | Impatiens | 全档 | 
+182 | 第19辑·2 | 鸡冠花 | jī guān huā | Celosia cristata | 鸡冠、红鸡冠、鸡公花、老来红、凤尾鸡冠（品种类群） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 苋科 | Celosia | 全档 | 旧藜科并入
+183 | 第19辑·3 | 甘蔗 | gān zhè | Saccharum officinarum | 糖蔗、果蔗、黑皮果蔗、竹蔗（近缘栽培种） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Saccharum | 全档 | 
+184 | 第19辑·4 | 花生 | huā shēng | Arachis hypogaea | 落花生、长生果、地豆、番豆 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Arachis | 全档 | 
+185 | 第19辑·5 | 马铃薯 | mǎ líng shǔ | Solanum tuberosum | 土豆、洋芋、地蛋、山药蛋 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 茄目 Solanales | 茄科 | Solanum | 全档 | 
+186 | 第19辑·6 | 姜 | jiāng | Zingiber officinale | 生姜、黄姜、薑、姜母（母姜） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 姜科 | Zingiber | 全档 | 
+187 | 第19辑·7 | 荞麦 | qiáo mài | Fagopyrum esculentum | 甜荞、普通荞麦、三角麦、乌麦 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 蓼科 | Fagopyrum | 全档 | 
+188 | 第19辑·8 | 捕蝇草 | bǔ yíng cǎo | Dionaea muscipula | 维纳斯捕蝇草、捕蝇草（Venus Flytrap） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 茅膏菜科 | Dionaea | 全档 | 捕蝇草
+189 | 第19辑·9 | 猪笼草 | zhū lóng cǎo | Nepenthes（猪笼草属，常见园艺杂交类群） | 猪笼草、猴子杯、捕虫笼草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 猪笼草科 | Nepenthes | 全档 | 
+190 | 第19辑·10 | 万寿菊 | wàn shòu jú | Tagetes erecta | 臭芙蓉、孔雀菊、蜂窝菊、万寿灯、缎子花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Tagetes | 全档 | 菊类
+191 | 第20辑·1 | 茶 | chá | Camellia sinensis | 茶树、茗、苦荼、茶芽 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山茶科 | Camellia | 全档 | 
+192 | 第20辑·2 | 茶梅 | chá méi | Camellia sasanqua | 茶梅花、小茶花、海红（古称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山茶科 | Camellia | 全档 | 
+193 | 第20辑·3 | 油茶 | yóu chá | Camellia oleifera | 茶油树、白花茶、茶子树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山茶科 | Camellia | 全档 | 
+194 | 第20辑·4 | 金花茶 | jīn huā chá | Camellia petelotii（亦作 C. chrysantha / C. nitidissima） | 黄色山茶、金茶花、多瓣山茶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山茶科 | Camellia | 全档 | 
+195 | 第20辑·5 | 茉莉 | mò lì | Jasminum sambac | 茉莉花、抹丽、香魂、人间第一香 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 木犀科 | Jasminum | 全档 | 亦写木樨科
+196 | 第20辑·6 | 白兰 | bái lán | Michelia alba（亦作 Magnolia × alba） | 白兰花、白玉兰、缅桂、白缅桂 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 木兰科 | Michelia | 全档 | 
+197 | 第20辑·7 | 栀子 | zhī zǐ | Gardenia jasminoides | 栀子花、黄栀子、山栀、玉荷花、白蟾（重瓣） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 茜草科 | Gardenia | 全档 | 
+198 | 第20辑·8 | 玫瑰茄 | méi guī qié | Hibiscus sabdariffa | 洛神花、洛神葵、Roselle、玫瑰茄花茶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Hibiscus | 全档 | 旧梧桐科／木棉科并入
+199 | 第20辑·9 | 甜叶菊 | tián yè jú | Stevia rebaudiana | 甜菊、甜草、糖草、代糖冠军 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Stevia | 全档 | 菊类
+200 | 第20辑·10 | 苦丁茶 | kǔ dīng chá | Ilex latifolia（亦作 Ilex kudingcha；「四川苦丁茶」常为木犀科女贞属） | 大叶冬青、角刺茶、茶丁、富丁茶、皋卢茶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 冬青目 Aquifoliales | 冬青科 | Ilex | 全档 | 
+201 | 第21辑·1 | 肉桂 | ròu guì | Cinnamomum cassia | 桂皮、玉桂、牡桂、紫桂、中国肉桂 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 樟目 Laurales | 樟科 | Cinnamomum | 全档 | 
+202 | 第21辑·2 | 八角 | bā jiǎo | Illicium verum | 大料、八角茴香、大茴香 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰藤目 Austrobaileyales | 五味子科 | Illicium | 全档 | 八角属按 APG IV 并入五味子科
+203 | 第21辑·3 | 花椒 | huā jiāo | Zanthoxylum bungeanum | 秦椒、蜀椒、大椒、巴椒、椒目（种子） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 芸香科 | Zanthoxylum | 全档 | 
+204 | 第21辑·4 | 丁香 | hú jiāo | Syzygium aromaticum（旧作 Eugenia caryophyllata） | 丁子香、公丁香、支解香、百里馨 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 胡椒科 | Syzygium | 全档 | 
+205 | 第21辑·5 | 小茴香 | dīng xiāng | Foeniculum vulgare | 茴香、怀香、茴香子、小茴、小茴香籽 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Foeniculum | 全档 | 
+206 | 第21辑·6 | 胡椒 | xiāng máo | Piper nigrum | 黑胡椒、白胡椒、黑川、古月（旧称） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Piper | 全档 | 
+207 | 第21辑·7 | 香茅 | mí dié xiāng | Cymbopogon citratus | 柠檬草、柠檬香茅、香茅草、风茅、茅草茶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Cymbopogon | 全档 | 
+208 | 第21辑·8 | 迷迭香 | xiǎo huí xiāng | Salvia rosmarinus（旧作 Rosmarinus officinalis） | 海之露、Rosemary、迷迭香茶（嫩叶制） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 伞形科 | Salvia | 全档 | 
+209 | 第21辑·9 | 肉豆蔻 | ròu dòu kòu | Myristica fragrans | 玉果、肉果、Nutmeg、肉豆蔻衣（假种皮，Mace） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 肉豆蔻科 | Myristica | 全档 | 
+210 | 第21辑·10 | 香荚兰 | xiāng jiá lán | Vanilla planifolia | 香草荚、香荚兰豆荚、波旁香荚兰、Vanilla | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 兰科 | Vanilla | 全档 | 
+211 | 第22辑·1 | 人参 | rén shēn | Panax ginseng | 棒槌、地精、神草、人衔（古称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 五加科 | Panax | 全档 | 
+212 | 第22辑·2 | 甘草 | gān cǎo | Glycyrrhiza uralensis（药用亦含胀果甘草、光果甘草） | 国老、甜草、乌拉尔甘草、蜜甘 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Glycyrrhiza | 全档 | 
+213 | 第22辑·3 | 当归 | dāng guī | Angelica sinensis | 秦归、云归、西当归、岷归 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 伞形科 | Angelica | 全档 | 
+214 | 第22辑·4 | 黄连 | huáng lián | Coptis chinensis | 味连、川连、鸡爪连、王连 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 毛茛科 | Coptis | 全档 | 
+215 | 第22辑·5 | 川贝母 | chuān bèi mǔ | Fritillaria cirrhosa（药材亦含暗紫贝母、甘肃贝母等） | 卷叶贝母、贝母、勤母、药实、灯笼花 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 百合目 Liliales | 百合科 | Fritillaria | 全档 | 
+216 | 第22辑·6 | 天麻 | tiān má | Gastrodia elata | 赤箭、定风草、独摇芝、神草、离母 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 兰科 | Gastrodia | 全档 | 
+217 | 第22辑·7 | 杜仲 | dù zhòng | Eucommia ulmoides | 思仙、思仲、木绵、扯丝皮、丝连皮 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 丝缨花目 Garryales | 杜仲科 | Eucommia | 全档 | 
+218 | 第22辑·8 | 枸杞 | gǒu qǐ | Lycium barbarum | 宁夏枸杞、枸杞子、红耳坠、甜菜子、西枸杞 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 茄目 Solanales | 茄科 | Lycium | 全档 | 
+219 | 第22辑·9 | 五味子 | wǔ wèi zǐ | Schisandra chinensis | 北五味子、玄及、会及、山花椒（茎藤代称） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰藤目 Austrobaileyales | 五味子科 | Schisandra | 全档 | 八角属按 APG IV 并入五味子科
+220 | 第22辑·10 | 艾草 | ài cǎo | Artemisia argyi | 艾、艾叶、医草、蕲艾、炙草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Artemisia | 全档 | 菊类
+221 | 第23辑·1 | 棉花 | mián huā | Gossypium hirsutum（陆地棉；栽培种另有亚洲棉、草棉、海岛棉） | 陆地棉、美棉、吉贝（古称）、白叠（古称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Gossypium | 全档 | 旧梧桐科／木棉科并入
+222 | 第23辑·2 | 苎麻 | zhù má | Boehmeria nivea | 紵（古称）、中国草（China Grass）、白麻、青麻、银苧 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 荨麻科 | Boehmeria | 全档 | 
+223 | 第23辑·3 | 亚麻 | yà má | Linum usitatissimum | 胡麻（古称）、亚麻籽、油用亚麻／纤用亚麻 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 亚麻科 | Linum | 全档 | 
+224 | 第23辑·4 | 黄麻 | huáng má | Corchorus capsularis（圆果黄麻；另有长果黄麻 C. olitorius） | 络麻、绿麻、荚头麻、圆果黄麻 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Corchorus | 全档 | 旧梧桐科／木棉科并入
+225 | 第23辑·5 | 剑麻 | jiàn má | Agave sisalana | 西色尔麻、菠萝麻、凤尾兰（俗称）、Sisal | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Agave | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+226 | 第23辑·6 | 蕉麻 | jiāo má | Musa textilis | 马尼拉麻、宿务麻、达沃麻、Abaca | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 芭蕉科 | Musa | 全档 | 
+227 | 第23辑·7 | 葛 | gé | Pueraria montana var. lobata（旧作 Pueraria lobata） | 野葛、葛藤、山葛藤、葛根（根）、葛花（花） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Pueraria | 全档 | 
+228 | 第23辑·8 | 构树 | gòu shù | Broussonetia papyrifera | 楮、谷（谷木）、构皮树、纸皮、恶木（古称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 桑科 | Broussonetia | 全档 | 
+229 | 第23辑·9 | 桑树 | sāng shù | Morus alba | 桑、白桑、家桑、蚕桑、桑葚（果）、东方神木（美称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 桑科 | Morus | 全档 | 
+230 | 第23辑·10 | 杉木 | shān mù | Cunninghamia lanceolata | 沙木、沙树、刺杉、香杉、正杉 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 柏科 | Cunninghamia | 全档 | 旧杉科并入柏科；落羽杉／水杉／巨杉／侧柏均在此
+231 | 第24辑·1 | 蓼蓝 | liǎo lán | Polygonum tinctorium（亦作 Persicaria tinctoria） | 蓝、蓼蓝草、靛青草、蓝草（古称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 蓼科 | Polygonum | 全档 | 
+232 | 第24辑·2 | 菘蓝 | sōng lán | Isatis indigotica（FOC 修订作 Isatis tinctoria） | 大青根、北板蓝、板蓝根（根）、大青叶（叶）、青黛（加工品） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 十字花目 Brassicales | 十字花科 | Isatis | 全档 | 
+233 | 第24辑·3 | 马蓝 | mǎ lán | Strobilanthes cusia（旧作 Baphicacanthus cusia） | 板蓝、山蓝、大青、南板蓝根（根茎及根）、靛花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 爵床科 | Strobilanthes | 全档 | 马蓝属等
+234 | 第24辑·4 | 茜草 | qiàn cǎo | Rubia cordifolia | 茜根、茹藘、活血草、四轮草、红根仔草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 茜草科 | Rubia | 全档 | 
+235 | 第24辑·5 | 红花 | hóng huā | Carthamus tinctorius | 草红花、红蓝花、刺红花、红蓝、黄蓝、白平子（种子） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Carthamus | 全档 | 菊类
+236 | 第24辑·6 | 苏木 | sū mù | Caesalpinia sappan（现多作 Biancaea sappan） | 苏方、苏枋、苏方木、棕木（台湾）、苏木精（成分） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Caesalpinia | 全档 | 
+237 | 第24辑·7 | 姜黄 | jiāng huáng | Curcuma longa | 黄姜、宝鼎香、毛姜黄、黄丝郁金、Turmeric | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 姜科 | Curcuma | 全档 | 
+238 | 第24辑·8 | 紫草 | zǐ cǎo | Lithospermum erythrorhizon（药材亦含新疆紫草、内蒙紫草） | 硬紫草、紫草根、紫根、紫丹、地血 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 紫草目 Boraginales | 紫草科 | Lithospermum | 全档 | APG IV 未定目，常用 Boraginales
+239 | 第24辑·9 | 薯莨 | shǔ liáng | Dioscorea cirrhosa | 赭魁、薯良、红药子、山猪薯、染布薯、红孩儿 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 薯蓣目 Dioscoreales | 薯蓣科 | Dioscorea | 全档 | 
+240 | 第24辑·10 | 胭脂树 | yān zhī shù | Bixa orellana | 红木、胭脂木、甘蜜、婀娜多（色素名）、Achiote | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 红木科 | Bixa | 全档 | 胭脂树
+241 | 第25辑·1 | 粟 | sù | Setaria italica（粟 Setaria italica var. germanica） | 谷子、小米、粱、稷（五谷之名）、黄米（易与黍混） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Setaria | 全档 | 
+242 | 第25辑·2 | 黍 | shǔ | Panicum miliaceum | 糜子、黄米、穄、黍子、稷（古籍常混用） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Panicum | 全档 | 
+243 | 第25辑·3 | 大豆 | dà dòu | Glycine max | 菽、黄豆、毛豆 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Glycine | 全档 | 
+244 | 第25辑·4 | 大麦 | dà mài | Hordeum vulgare（青稞为其变种 var. nudum） | 麰、牟麦、饭麦、裸麦（青稞） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Hordeum | 全档 | 
+245 | 第25辑·5 | 燕麦 | yàn mài | Avena sativa | 香麦、铃当麦、雀麦（俗称）、莜麦（裸燕麦，近缘） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Avena | 全档 | 
+246 | 第25辑·6 | 高粱 | gāo liáng | Sorghum bicolor | 蜀黍、芦粟、秫秫、蜀秫、甜高粱（糖用变种） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Sorghum | 全档 | 
+247 | 第25辑·7 | 薏苡 | yì yǐ | Coix lacryma-jobi（药用作 var. ma-yuen） | 药玉米、水玉米、六谷米、菩提子、晚念珠、草珠珠 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Coix | 全档 | 
+248 | 第25辑·8 | 甘薯 | gān shǔ | Ipomoea batatas | 番薯、红薯、地瓜、白薯、红苕、山芋、甜薯 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 茄目 Solanales | 旋花科 | Ipomoea | 全档 | 
+249 | 第25辑·9 | 绿豆 | lǜ dòu | Vigna radiata | 青小豆、菉豆、植豆、绿豆芽（发芽菜） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Vigna | 全档 | 
+250 | 第25辑·10 | 芝麻 | zhī ma | Sesamum indicum | 胡麻、脂麻、油麻、白脂麻／黑脂麻 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 胡麻科 | Sesamum | 全档 | 
+251 | 第26辑·1 | 油棕 | yóu zōng | Elaeis guineensis | 油椰子、非洲油棕、油棕榈、世界油王（誉称） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Elaeis | 全档 | 
+252 | 第26辑·2 | 蓖麻 | bì má | Ricinus communis | 蓖麻子、大麻子、红蓖麻、草麻（俗称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Ricinus | 全档 | 
+253 | 第26辑·3 | 紫苏 | zǐ sū | Perilla frutescens | 苏子、苏叶、赤苏、白苏、荏、桂荏 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Perilla | 全档 | 
+254 | 第26辑·4 | 核桃 | hé táo | Juglans regia | 胡桃、羌桃、万岁子、核桃仁（种仁） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 胡桃科 | Juglans | 全档 | 
+255 | 第26辑·5 | 油桐 | yóu tóng | Vernicia fordii（旧作 Aleurites fordii） | 桐油树、桐子树、罂子桐、荏桐、三年桐 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Vernicia | 全档 | 
+256 | 第26辑·6 | 甜菜 | tián cài | Beta vulgaris（糖用变种 var. altissima，糖萝卜） | 菾菜、糖萝卜、甜菜根、红菜头（食用类型） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 苋科 | Beta | 全档 | 旧藜科并入
+257 | 第26辑·7 | 糖槭 | táng qì | Acer saccharum | 糖槭树、糖枫、硬枫、枫糖树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 无患子科 | Acer | 全档 | 旧槭树科并入；栾树／荔枝／红枫叶
+258 | 第26辑·8 | 罗汉果 | luó hàn guǒ | Siraitia grosvenorii | 神仙果、拉汉果、假苦瓜、光果木鳖（近缘俗称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 葫芦目 Cucurbitales | 葫芦科 | Siraitia | 全档 | 
+259 | 第26辑·9 | 糖棕 | táng zōng | Borassus flabellifer | 扇叶糖棕、棕榈糖树、扇葵（俗称）、Toddy Palm | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Borassus | 全档 | 
+260 | 第26辑·10 | 菊芋 | jú yù | Helianthus tuberosus | 洋姜、鬼子姜、五星草、番姜、耶路撒冷洋蓟（译名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Helianthus | 全档 | 菊类
+261 | 第27辑·1 | 板栗 | bǎn lì | Castanea mollissima | 栗、魁栗、毛栗、栗子（种仁） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 壳斗科 | Castanea | 全档 | 
+262 | 第27辑·2 | 榛 | zhēn | Corylus heterophylla（平榛；欧榛为 C. avellana） | 榛子、平榛、山板栗、尖栗、棰子 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 桦木科 | Corylus | 全档 | 
+263 | 第27辑·3 | 香榧 | xiāng fěi | Torreya grandis（栽培品种「细榧」cv. Merrillii） | 榧子、细榧、真香榧、枫桥香榧、玉山果 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 红豆杉科 | Torreya | 全档 | 旧作红豆杉目
+264 | 第27辑·4 | 腰果 | yāo guǒ | Anacardium occidentale | 鸡腰果、槚如果、介寿果、腰果梨（假果） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 漆树科 | Anacardium | 全档 | 
+265 | 第27辑·5 | 扁桃 | biǎn táo | Prunus dulcis（旧作 Amygdalus communis） | 巴旦木、巴旦杏、偏桃、美国大杏仁（商业旧称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Prunus | 全档 | 蔷薇类·豆类
+266 | 第27辑·6 | 阿月浑子 | ā yuè hún zǐ | Pistacia vera | 开心果、胡榛子（古称）、Pistachio | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 漆树科 | Pistacia | 全档 | 
+267 | 第27辑·7 | 澳洲坚果 | ào zhōu jiān guǒ | Macadamia integrifolia（旧作 M. ternifolia） | 夏威夷果、昆士兰栗、澳洲胡桃、光壳种澳洲坚果 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 山龙眼科 | Macadamia | 全档 | 
+268 | 第27辑·8 | 巴西栗 | bā xī lì | Bertholletia excelsa | 巴西坚果、鲍鱼果、巴西果（易与西番莲混）、cream nut | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 玉蕊科 | Bertholletia | 全档 | 巴西栗属
+269 | 第27辑·9 | 枣 | zǎo | Ziziphus jujuba（var. jujuba） | 红枣、大枣、枣子、枣核（内果皮）、酸枣（近缘） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 鼠李科 | Ziziphus | 全档 | 
+270 | 第27辑·10 | 柿 | shì | Diospyros kaki | 柿子、柿树、朱果、猴枣、柿饼（干制品） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 柿科 | Diospyros | 全档 | 
+271 | 第28辑·1 | 啤酒花 | pí jiǔ huā | Humulus lupulus | 蛇麻、忽布、野酒花、蛇麻草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 大麻科 | Humulus | 全档 | 旧桑科大麻亚科
+272 | 第28辑·2 | 菊苣 | jú jù | Cichorium intybus | 蓝花菊苣、咖啡萝卜、咖啡草、苦苣、苦菜 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Cichorium | 全档 | 菊类
+273 | 第28辑·3 | 巴拉圭冬青 | bā lā guī dōng qīng | Ilex paraguariensis | 马黛树、玛黛茶树、巴拉圭茶树、南美冬青 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 冬青目 Aquifoliales | 冬青科 | Ilex | 全档 | 
+274 | 第28辑·4 | 可乐果 | kě lè guǒ | Cola nitida（近缘 C. acuminata） | 红可拉、可拉、可乐树、kola nut | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Cola | 全档 | 旧梧桐科／木棉科并入
+275 | 第28辑·5 | 瓜拉纳 | guā lā nà | Paullinia cupana | 巴西香可可、瓜拿纳、Guaraná、巴西国饮（誉称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 无患子科 | Paullinia | 全档 | 旧槭树科并入；栾树／荔枝／红枫叶
+276 | 第28辑·6 | 绞股蓝 | jiǎo gǔ lán | Gynostemma pentaphyllum | 七叶胆、小苦药、遍地生根、南方人参（俗称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 葫芦目 Cucurbitales | 葫芦科 | Gynostemma | 全档 | 
+277 | 第28辑·7 | 罗望子 | luó wàng zǐ | Tamarindus indica | 酸角、酸豆、酸梅、酸饺、通血香 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Tamarindus | 全档 | 
+278 | 第28辑·8 | 桑 | sāng | Morus alba | 桑树、家桑、蚕桑、白桑、桑葚（聚花果） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 桑科 | Morus | 全档 | 
+279 | 第28辑·9 | 槟榔 | bīn láng | Areca catechu | 槟榔子、大腹槟榔、宾门、青仔、Betel-nut Palm | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Areca | 全档 | 
+280 | 第28辑·10 | 烟草 | yān cǎo | Nicotiana tabacum | 烟草叶、淡色烟草（品种类）、花烟草（观赏杂交种） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 茄目 Solanales | 茄科 | Nicotiana | 全档 | 
+281 | 第29辑·1 | 白萝卜 | bái luó bo | Raphanus sativus | 萝卜、莱菔、白萝卜缨（叶）、心里美（近缘品种） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 十字花目 Brassicales | 十字花科 | Raphanus | 全档 | 
+282 | 第29辑·2 | 结球甘蓝 | jié qiú gān lán | Brassica oleracea var. capitata | 卷心菜、包菜、圆白菜、洋白菜、莲花白、高丽菜 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 十字花目 Brassicales | 十字花科 | Brassica | 全档 | 
+283 | 第29辑·3 | 花椰菜 | huā yē cài | Brassica oleracea var. botrytis | 菜花、花菜、洋花菜、椰菜花、球花甘蓝 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 十字花目 Brassicales | 十字花科 | Brassica | 全档 | 
+284 | 第29辑·4 | 茄子 | qié zi | Solanum melongena | 茄、矮瓜、吊菜子、紫茄（品种类） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 茄目 Solanales | 茄科 | Solanum | 全档 | 
+285 | 第29辑·5 | 辣椒 | là jiāo | Capsicum annuum（含菜椒 var. grossum） | 牛角椒、长辣椒、青椒、甜椒、柿子椒、朝天椒（变种） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 茄目 Solanales | 茄科 | Capsicum | 全档 | 
+286 | 第29辑·6 | 南瓜 | nán guā | Cucurbita moschata | 倭瓜、番瓜、饭瓜、北瓜、金瓜 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 葫芦目 Cucurbitales | 葫芦科 | Cucurbita | 全档 | 
+287 | 第29辑·7 | 豇豆 | jiāng dòu | Vigna unguiculata | 豆角、长豆角、菜豆角、红豆、饭豆（种子） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Vigna | 全档 | 
+288 | 第29辑·8 | 莲藕 | lián ǒu | Nelumbo nucifera（藕为地下根状茎） | 藕、莲菜、荷藕、藕丝、莲蓬（花托）、莲子（小坚果） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 莲科 | Nelumbo | 全档 | 旧归睡莲科
+289 | 第29辑·9 | 洋葱 | yáng cōng | Allium cepa | 葱头、圆葱、球葱、玉葱、胡葱（古称） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 石蒜科 | Allium | 全档 | 
+290 | 第29辑·10 | 莴笋 | wō sǔn | Lactuca sativa var. angustata | 茎用莴苣、莴苣笋、青笋、莴菜、贡菜（干制品） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Lactuca | 全档 | 菊类
+291 | 第30辑·1 | 香菇 | xiāng gū | Lentinula edodes | 花蕈、香信、椎茸、冬菰、花菇（裂纹品） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 伞菌目 Agaricales | 类脐菇科 | Lentinula | 全档 | 旧归口蘑科
+292 | 第30辑·2 | 平菇 | píng gū | Pleurotus ostreatus | 侧耳、糙皮侧耳、北风菌、冻菌、天花（古称） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 伞菌目 Agaricales | 侧耳科 | Pleurotus | 全档 | 真菌界
+293 | 第30辑·3 | 灵芝 | líng zhī | Ganoderma lucidum（赤芝；紫芝为近缘种） | 赤芝、丹芝、灵芝草、木芝（紫芝）、瑞草 | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 多孔菌目 Polyporales | 多孔菌科 | Ganoderma | 全档 | 真菌界
+294 | 第30辑·4 | 木耳 | mù ěr | Auricularia auricula-judae（近缘毛木耳 A. polytricha） | 黑木耳、光木耳、云耳、木蛾、树鸡、木机（古称） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 木耳目 Auriculariales | 木耳科 | Auricularia | 全档 | 真菌界
+295 | 第30辑·5 | 竹荪 | zhú sūn | Phallus indusiatus（旧作 Dictyophora indusiata） | 长裙竹荪、竹笙、竹菌、雪裙仙子、竹荪蛋（菌蕾） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 鬼笔目 Phallales | 鬼笔科 | Phallus | 全档 | 真菌界
+296 | 第30辑·6 | 海带 | hǎi dài | Saccharina japonica（旧作 Laminaria japonica） | 昆布、江白菜、海带丝（制品）、海带芽（近缘） | 植物界 | 棕色藻门 Ochrophyta | 褐藻纲 Phaeophyceae | 海带目 Laminariales | 海带科 | Saccharina | 全档 | 非维管植物，褐藻类
+297 | 第30辑·7 | 紫菜 | zǐ cài | Pyropia / Porphyra（条斑紫菜、坛紫菜等） | 海苔（烤制品）、Laver、Nori、紫菜属（统称） | 植物界 | 红藻门 Rhodophyta | 红毛菜纲 Bangiophyceae | 红毛菜目 Bangiales | 红毛菜科 | Pyropia | 全档 | 红藻门
+298 | 第30辑·8 | 石花菜 | shí huā cài | Gelidium amansii | 鸡毛菜、牛毛菜、冻菜、洋菜、凤尾、红丝 | 植物界 | 红藻门 Rhodophyta | 真红藻纲 Florideophyceae | 石花菜目 Gelidiales | 石花菜科 | Gelidium | 全档 | 红藻门
+299 | 第30辑·9 | 螺旋藻 | luó xuán zǎo | Arthrospira platensis（钝顶螺旋藻；商品常称 Spirulina） | 钝顶螺旋藻、极大螺旋藻（近缘）、Spirulina、藻蓝蛋白（成分） | 细菌域 Bacteria | 蓝藻门 Cyanobacteriota | 蓝藻纲 Cyanophyceae | 颤藻目 Oscillatoriales | 颤藻科 | Arthrospira | 全档 | 蓝藻＝蓝细菌，原核
+300 | 第30辑·10 | 水绵 | shuǐ mián | Spirogyra（普通水绵 S. communis 等，约 300 余种） | 水青苔、水绵丝、青苔（俗误称）、梯形接合（生殖方式） | 植物界 | 绿藻门 Chlorophyta | 接合藻纲 Zygnematophyceae | 双星藻目 Zygnematales | 双星藻科 | Spirogyra | 全档 | 链型植物
+301 | 第31辑·1 | 松萝 | sōng luó | Usnea（长松萝 U. longissima、裂环松萝等） | 松上寄生、飞天蜈蚣、松毛胡须草、茶须、石须、女萝（节松萝） | 真菌界 | 子囊菌门 Ascomycota | 茶渍纲 Lecanoromycetes | 茶渍目 Lecanorales | 梅衣科 | Usnea | 全档 | 地衣＝真菌＋绿藻/蓝细菌共生体
+302 | 第31辑·2 | 石耳 | shí ěr | Umbilicaria esculenta | 美味石耳、岩耳、脐衣、石壁花、石木耳、庐山石耳 | 真菌界 | 子囊菌门 Ascomycota | 茶渍纲 Lecanoromycetes | 石耳目 Umbilicariales | 石耳科 | Umbilicaria | 全档 | 地衣型真菌
+303 | 第31辑·3 | 石蕊 | shí ruǐ | Cladonia（含驯鹿石蕊 C. rangiferina、雀石蕊 C. stellaris） | 杯状地衣、喇叭石蕊、驯鹿苔、红果石蕊（近缘）、石濡（古名） | 真菌界 | 子囊菌门 Ascomycota | 茶渍纲 Lecanoromycetes | 茶渍目 Lecanorales | 石蕊科 | Cladonia | 全档 | 地衣型真菌；驯鹿苔非苔藓
+304 | 第31辑·4 | 地卷 | dì juǎn | Peltigera（犬地卷 P. canina、绿皮地卷 P. aphthosa 等） | 犬地卷、绿皮地卷、狗苔藓、地卷属（约 20 种中国记录） | 真菌界 | 子囊菌门 Ascomycota | 茶渍纲 Lecanoromycetes | 地卷目 Peltigerales | 地卷科 | Peltigera | 全档 | 地衣型真菌
+305 | 第31辑·5 | 文字衣 | wén zì yī | Graphis scripta | 文字地衣、书带衣、script lichen、文字衣属（约 400 种） | 真菌界 | 子囊菌门 Ascomycota | 茶渍纲 Lecanoromycetes | 厚顶盘目 Ostropales | 文字衣科 | Graphis | 全档 | 地衣型真菌
+306 | 第31辑·6 | 地钱 | dì qián | Marchantia polymorpha | 巴骨龙、脓痂草、米海苔、地梭罗、龙眼草、地钱属 | 植物界 | 地钱门 Marchantiophyta | 地钱纲 Marchantiopsida | 地钱目 Marchantiales | 地钱科 | Marchantia | 全档 | 苔类
+307 | 第31辑·7 | 泥炭藓 | ní tàn xiǎn | Sphagnum palustre（泥炭藓属） | 水苔、海花草、泥炭苔、Sphagnum（属，曾被独立为泥炭藓门） | 植物界 | 藓门 Bryophyta | 泥炭藓纲 Sphagnopsida | 泥炭藓目 Sphagnales | 泥炭藓科 | Sphagnum | 全档 | 藓类
+308 | 第31辑·8 | 金发藓 | jīn fà xiǎn | Polytrichum commune | 土马鬃、大金发藓、金发藓属（含桧叶金发藓） | 植物界 | 藓门 Bryophyta | 金发藓纲 Polytrichopsida | 金发藓目 Polytrichales | 金发藓科 | Polytrichum | 全档 | 藓类
+309 | 第31辑·9 | 白发藓 | bái fà xiǎn | Leucobryum（白发藓 L. glaucum、桧叶白发藓 L. juniperoideum 等） | 桧叶白发藓、白发藓属、白藓、苔藓微景观用藓 | 植物界 | 藓门 Bryophyta | 藓纲 Bryopsida | 曲尾藓目 Dicranales | 白发藓科 | Leucobryum | 全档 | 藓类
+310 | 第31辑·10 | 角苔 | jiǎo tái | Anthoceros punctatus（角苔属） | 角藓、褐角苔（近缘）、hornwort、角苔纲（独立类群） | 植物界 | 角苔门 Anthocerotophyta | 角苔纲 Anthocerotopsida | 角苔目 Anthocerotales | 角苔科 | Anthoceros | 全档 | 角苔类
+311 | 第32辑·1 | 沉香 | chén xiāng | Aquilaria sinensis（白木香／土沉香） | 芫香、六麻树、女儿香、牙香树、莞香 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 瑞香科 | Aquilaria | 全档 | 沉香属
+312 | 第32辑·2 | 檀香 | tán xiāng | Santalum album | 白檀、真檀、旃檀、黄金之树、神圣之树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 檀香目 Santalales | 檀香科 | Santalum | 全档 | 半寄生
+313 | 第32辑·3 | 乳香 | rǔ xiāng | Boswellia carterii（乳香树） | 乳头香、塌香、天泽香、摩勒香、多伽罗香、浴香 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 橄榄科 | Boswellia | 全档 | 乳香／没药
+314 | 第32辑·4 | 没药 | mò yào | Commiphora myrrha（地丁树／哈地丁树） | 末药、明没药、索马里没药、胶质没药 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 橄榄科 | Commiphora | 全档 | 乳香／没药
+315 | 第32辑·5 | 安息香 | ān xī xiāng | Styrax tonkinensis（越南安息香；近缘 S. benzoin） | 拙贝罗香、越南安息香、安息香树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 安息香科 | Styrax | 全档 | 
+316 | 第32辑·6 | 龙脑香 | lóng nǎo xiāng | Dryobalanops aromatica（龙脑香树） | 冰片、龙脑冰片、梅片、天然冰片（近缘樟科制法） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 龙脑香科 | Dryobalanops | 全档 | 
+317 | 第32辑·7 | 苏合香 | sū hé xiāng | Liquidambar orientalis（苏合香树） | 苏合油、苏合香油、帝膏 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 金缕梅科 | Liquidambar | 全档 | 
+318 | 第32辑·8 | 血竭 | xuè jié | Daemonorops draco（麒麟竭） | 骐驎竭、麒麟血、海蜡、木血竭 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Daemonorops | 全档 | 
+319 | 第32辑·9 | 儿茶 | ér chá | Acacia catechu（Senegalia catechu，儿茶树） | 儿茶膏、孩儿茶、乌爹泥、黑儿茶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Acacia | 全档 | 
+320 | 第32辑·10 | 枫香 | fēng xiāng | Liquidambar formosana（枫香树） | 枫香脂、白胶香、枫脂、白胶、芸香、胶香 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 金缕梅科 | Liquidambar | 全档 | 
+321 | 第33辑·1 | 银耳 | yín ěr | Tremella fuciformis | 白木耳、雪耳、白耳子、菌中之冠 | 真菌界 | 担子菌门 Basidiomycota | 银耳纲 Tremellomycetes | 银耳目 Tremellales | 银耳科 | Tremella | 全档 | 
+322 | 第33辑·2 | 猴头菇 | hóu tóu gū | Hericium erinaceus | 猴头菌、猴蘑、刺猬菌、山珍猴头 | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 红菇目 Russulales | 齿菌科 | Hericium | 全档 | 猴头菇属
+323 | 第33辑·3 | 茯苓 | fú líng | Wolfiporia cocos（Poria cocos，茯苓） | 玉灵、茯灵、万灵桂、茯菟、云苓、白茯苓 | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 多孔菌目 Polyporales | 多孔菌科 | Wolfiporia | 全档 | 灵芝／茯苓／猪苓
+324 | 第33辑·4 | 猪苓 | zhū líng | Polyporus umbellatus | 野猪粪、地乌桃、粉猪苓、Polyporus（药材正名） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 多孔菌目 Polyporales | 多孔菌科 | Polyporus | 全档 | 灵芝／茯苓／猪苓
+325 | 第33辑·5 | 金针菇 | jīn zhēn gū | Flammulina velutipes | 冬菇、朴菇、构菌、毛柄金钱菌、金菇 | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 伞菌目 Agaricales | 口蘑科 | Flammulina | 全档 | 香菇按新系统归类脐菇科
+326 | 第33辑·6 | 杏鲍菇 | xìng bào gū | Pleurotus eryngii | 干贝菇、平菇王、刺芹侧耳、杏仁鲍鱼菇 | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 伞菌目 Agaricales | 侧耳科 | Pleurotus | 全档 | 平菇
+327 | 第33辑·7 | 茶树菇 | chá shù gū | Agrocybe aegerita | 柱状田头菇、杨树菇、茶薪菇、柳环菌、柱状环锈伞 | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 伞菌目 Agaricales | 粪锈伞科 | Agrocybe | 全档 | 茶树菇等
+328 | 第33辑·8 | 松茸 | sōng róng | Tricholoma matsutake | 松口蘑、松蘑、鸡丝菌（西藏）、蘑菇之王 | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 伞菌目 Agaricales | 口蘑科 | Tricholoma | 全档 | 香菇按新系统归类脐菇科
+329 | 第33辑·9 | 羊肚菌 | yáng dǔ jūn | Morchella esculenta | 羊肚菜、羊肚蘑、马鞍菌属（旧归） | 真菌界 | 子囊菌门 Ascomycota | 盘菌纲 Pezizomycetes | 盘菌目 Pezizales | 羊肚菌科 | Morchella | 全档 | 羊肚菌
+330 | 第33辑·10 | 松露 | sōng lù | Tuber spp.（块菌属） | 块菌、猪拱菌、黑金刚石、Truffles | 真菌界 | 子囊菌门 Ascomycota | 盘菌纲 Pezizomycetes | 盘菌目 Pezizales | 块菌科 | Tuber | 全档 | 松露
+331 | 第34辑·1 | 梭鱼草 | suō yú cǎo | Pontederia cordata | 北美梭鱼草、海寿花、蓝穗临水 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 鸭跖草目 Commelinales | 雨久花科 | Pontederia | 全档 | 
+332 | 第34辑·2 | 水葱 | shuǐ cōng | Schoenoplectus tabernaemontani | 葱蒲、莞草、蒲苹、水丈葱、冲天草、青绿玉竿 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 莎草科 | Schoenoplectus | 全档 | 
+333 | 第34辑·3 | 千屈菜 | qiān qū cài | Lythrum salicaria | 水枝柳、水柳、对叶莲、铁菱角、败毒草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 千屈菜科 | Lythrum | 全档 | 菱属（旧菱科）归菱亚科；石榴属旧石榴科并入
+334 | 第34辑·4 | 黄菖蒲 | huáng chāng pú | Iris pseudacorus | 黄鸢尾、水生鸢尾、信者之福 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 鸢尾科 | Iris | 全档 | 
+335 | 第34辑·5 | 萍蓬草 | píng péng cǎo | Nuphar pumilum（N. pumila） | 黄金莲、萍蓬莲、水粟、水面一盏灯、矮萍蓬 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 睡莲目 Nymphaeales | 睡莲科 | Nuphar | 全档 | 
+336 | 第34辑·6 | 芡实 | qiàn shí | Euryale ferox | 鸡头实、鸡头米、雁喙实、肇实、鸡头盘 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 睡莲目 Nymphaeales | 睡莲科 | Euryale | 全档 | 
+337 | 第34辑·7 | 莼菜 | chún cài | Brasenia schreberi | 茆（诗经）、水葵、露葵、马蹄菜、湖菜、蒪菜 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 睡莲目 Nymphaeales | 莼菜科 | Brasenia | 全档 | 旧归睡莲科
+338 | 第34辑·8 | 金鱼藻 | jīn yú zǎo | Ceratophyllum demersum | 细草、鱼草、软草、松藻、水下小松 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 金鱼藻目 Ceratophyllales | 金鱼藻科 | Ceratophyllum | 全档 | 
+339 | 第34辑·9 | 狐尾藻 | hú wěi zǎo | Myriophyllum aquaticum（粉绿狐尾藻；近缘 M. spicatum） | 大聚藻、羽毛草、粉绿狐尾藻、脱氮精灵 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 小二仙草科 | Myriophyllum | 全档 | 狐尾藻属
+340 | 第34辑·10 | 水杉 | shuǐ shān | Metasequoia glyptostroboides | 活化石、孑遗植物、水杉树、复活的化石植物 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 柏科 | Metasequoia | 全档 | 旧杉科并入柏科；落羽杉／水杉／巨杉／侧柏均在此
