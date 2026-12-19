@@ -209,8 +209,8 @@
 204 | 第21辑·4 | 丁香 | hú jiāo | Syzygium aromaticum（旧作 Eugenia caryophyllata） | 丁子香、公丁香、支解香、百里馨 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 胡椒科 | Syzygium | 全档 | 
 205 | 第21辑·5 | 小茴香 | dīng xiāng | Foeniculum vulgare | 茴香、怀香、茴香子、小茴、小茴香籽 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Foeniculum | 全档 | 
 206 | 第21辑·6 | 胡椒 | xiāng máo | Piper nigrum | 黑胡椒、白胡椒、黑川、古月（旧称） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Piper | 全档 | 
-207 | 第21辑·7 | 香茅 | mí dié xiāng | Cymbopogon citratus | 柠檬草、柠檬香茅、香茅草、风茅、茅草茶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Cymbopogon | 全档 | 
-208 | 第21辑·8 | 迷迭香 | xiǎo huí xiāng | Salvia rosmarinus（旧作 Rosmarinus officinalis） | 海之露、Rosemary、迷迭香茶（嫩叶制） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 伞形科 | Salvia | 全档 | 
+207 | 第21辑·7 | 香茅 | mí dié xiāng | Cymbopogon citratus | 柠檬草、柠檬香茅、香茅草、风茅、茅草茶 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Cymbopogon | 全档 | 原书科名线索：唇形科
+208 | 第21辑·8 | 迷迭香 | xiǎo huí xiāng | Salvia rosmarinus（旧作 Rosmarinus officinalis） | 海之露、Rosemary、迷迭香茶（嫩叶制） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Salvia | 全档 | 原书科名线索：伞形科
 209 | 第21辑·9 | 肉豆蔻 | ròu dòu kòu | Myristica fragrans | 玉果、肉果、Nutmeg、肉豆蔻衣（假种皮，Mace） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 肉豆蔻科 | Myristica | 全档 | 
 210 | 第21辑·10 | 香荚兰 | xiāng jiá lán | Vanilla planifolia | 香草荚、香荚兰豆荚、波旁香荚兰、Vanilla | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 兰科 | Vanilla | 全档 | 
 211 | 第22辑·1 | 人参 | rén shēn | Panax ginseng | 棒槌、地精、神草、人衔（古称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 五加科 | Panax | 全档 | 
@@ -423,3 +423,13 @@
 418 | 第42辑·8 | 荷包牡丹 | hé bāo mǔ dān | Lamprocapnos spectabilis（旧作 Dicentra spectabilis） | 鱼儿牡丹、荷包花、耳环花、活血草、土当归（古名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 罂粟科 | Lamprocapnos | 全档 | APG IV 含旧紫堇科／荷包牡丹科；第 42 辑新增科
 419 | 第42辑·9 | 蝙蝠葛 | biān fú gé | Menispermum dauricum | 山豆根（北豆根药材名，易混）、蝙蝠藤、狗葡萄秧（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 防己科 | Menispermum | 全档 | 第 42 辑新增科
 420 | 第42辑·10 | 木通 | mù tōng | Akebia quinata | 五叶木通、八月瓜（果实俗名）、野木瓜（易混）、通草（药材名、易混） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 木通科 | Akebia | 全档 | 第 42 辑新增科
+421 | 第43辑·1 | 夏枯草 | xià kū cǎo | Prunella vulgaris | 夏枯球（果穗药材名）、麦夏枯、铁线夏枯（俗）、夏枯草（原变种） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Prunella | 全档 | 
+422 | 第43辑·2 | 益母草 | yì mǔ cǎo | Leonurus japonicus | 坤草、益母蒿、野麻、灯笼草、红花艾、三角小胡麻（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Leonurus | 全档 | 
+423 | 第43辑·3 | 鼠尾草 | shǔ wěi cǎo | Salvia japonica | 鼠尾草（原变种）、秋丹参（俗）、Salvia（属名通称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Salvia | 全档 | 
+424 | 第43辑·4 | 黄芩 | huáng qín | Scutellaria baicalensis | 元芩、黄芩茶（俗）、黄金茶（俗）、Scutellaria（属名通称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Scutellaria | 全档 | 
+425 | 第43辑·5 | 活血丹 | huó xuè dān | Glechoma longituba | 连钱草、金钱草（易混）、透骨消、遍地香、铜钱草（易混俗名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Glechoma | 全档 | 
+426 | 第43辑·6 | 马鞭草 | mǎ biān cǎo | Verbena officinalis | 铁马鞭、马鞭梢、蜻蜓草（俗）、Verbena（属名通称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 马鞭草科 | Verbena | 全档 | 第 43 辑新增科
+427 | 第43辑·7 | 地黄 | dì huáng | Rehmannia glutinosa | 生地、怀庆地黄、鲜地黄（药材名）、婆婆丁奶（俗）、蜜蜜罐（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 列当科 | Rehmannia | 全档 | APG IV 含旧玄参科地黄属等；第 43 辑新增科
+428 | 第43辑·8 | 毛地黄 | máo dì huáng | Digitalis purpurea | 洋地黄、自由神、指顶花、狐狸手套（英俗）、吊钟花（易混俗名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 车前科 | Digitalis | 全档 | 婆婆纳属旧归玄参科
+429 | 第43辑·9 | 泡桐 | pāo tóng | Paulownia fortunei | 白花泡桐、白花桐、大果泡桐、华桐、通心条（俗）、火筒木（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 泡桐科 | Paulownia | 全档 | APG IV 自旧玄参科分出；第 43 辑新增科
+430 | 第43辑·10 | 玄参 | xuán shēn | Scrophularia ningpoensis | 元参、浙玄参、黑参、水萝卜、八秽麻（江西） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 玄参科 | Scrophularia | 全档 | APG IV 狭义玄参科；第 43 辑新增科
