@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–44 辑 · 440 种）
+《植物大世界》田字格标注对照表（1–45 辑 · 450 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -441,3 +441,13 @@
 第44辑 | 麦冬 | mài dōng | Ophiopogon japonicus | 麦门冬、沿阶草、书带草、养神草、小麦冬（俗）、寸冬（药材名）
 第44辑 | 番红花 | fān hóng huā | Crocus sativus | 西红花、藏红花（药材名）、撒馥兰（古名）、秋番红花（俗）
 第44辑 | 萱草 | xuān cǎo | Hemerocallis fulva | 忘忧草、川草花、鹿葱（古名）、宜男草（古名）、金针菜（易混俗名）
+第45辑 | 芭蕉 | bā jiāo | Musa basjoo | 甘蕉、天苴、板蕉、大叶芭蕉、芭蕉头、芭苴（古称）
+第45辑 | 鹤望兰 | hè wàng lán | Strelitzia reginae | 天堂鸟、极乐鸟花、射干天堂鸟（误称）、Strelitzia（属名通称）
+第45辑 | 美人蕉 | měi rén jiāo | Canna indica | 蕉芋（易混俗名）、红蕉（误称）、美人蕉花、Canna（属名通称）
+第45辑 | 兰花蕉 | lán huā jiāo | Orchidantha chinensis | 中国兰花蕉、兰花蕉（植物分类学报）、海南兰花蕉（近缘种）
+第45辑 | 竹芋 | zhú yù | Maranta arundinacea | 葛郁金、粉薯、粉薯蓣、太白粉薯（俗）、竹芋粉（其淀粉制品）
+第45辑 | 蝎尾蕉 | xiē wěi jiāo | Heliconia rostrata | 金鸟赫蕉（《深圳植物志》正名）、垂花蝎尾蕉、赫蕉、龙虾爪（英俗）
+第45辑 | 闭鞘姜 | bì qiào jiāng | Hellenia speciosa（旧作 Costus speciosus） | 宝塔姜、白石笋（俗）、绢毛闭鞘姜（旧称）、闭鞘姜（FOC 用名）
+第45辑 | 姜荷花 | jiāng hé huā | Curcuma alismatifolia | 暹罗郁金、泰国郁金香、热带郁金香（俗）、姜荷（俗）
+第45辑 | 艳山姜 | yàn shān jiāng | Alpinia zerumbet | 月桃（台湾俗）、玉桃、草豆蔻（易混）、大花山姜（误称）、花叶艳山姜（园艺品种）
+第45辑 | 砂仁 | shā rén | Amomum villosum | 春砂仁、阳春砂仁、缩砂蜜（药材名，易混）、砂仁（药材名）

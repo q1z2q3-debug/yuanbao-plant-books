@@ -443,3 +443,13 @@
 438 | 第44辑·8 | 麦冬 | mài dōng | Ophiopogon japonicus | 麦门冬、沿阶草、书带草、养神草、小麦冬（俗）、寸冬（药材名） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Ophiopogon | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
 439 | 第44辑·9 | 番红花 | fān hóng huā | Crocus sativus | 西红花、藏红花（药材名）、撒馥兰（古名）、秋番红花（俗） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 鸢尾科 | Crocus | 全档 | 
 440 | 第44辑·10 | 萱草 | xuān cǎo | Hemerocallis fulva | 忘忧草、川草花、鹿葱（古名）、宜男草（古名）、金针菜（易混俗名） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 阿福花科 | Hemerocallis | 全档 | 旧芦荟科／独尾草科
+441 | 第45辑·1 | 芭蕉 | bā jiāo | Musa basjoo | 甘蕉、天苴、板蕉、大叶芭蕉、芭蕉头、芭苴（古称） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 芭蕉科 | Musa | 全档 | 
+442 | 第45辑·2 | 鹤望兰 | hè wàng lán | Strelitzia reginae | 天堂鸟、极乐鸟花、射干天堂鸟（误称）、Strelitzia（属名通称） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 旅人蕉科 | Strelitzia | 全档 | 
+443 | 第45辑·3 | 美人蕉 | měi rén jiāo | Canna indica | 蕉芋（易混俗名）、红蕉（误称）、美人蕉花、Canna（属名通称） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 美人蕉科 | Canna | 全档 | 第 45 辑新增科
+444 | 第45辑·4 | 兰花蕉 | lán huā jiāo | Orchidantha chinensis | 中国兰花蕉、兰花蕉（植物分类学报）、海南兰花蕉（近缘种） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 兰花蕉科 | Orchidantha | 全档 | 《中国植物志》旧作芭蕉科兰花蕉亚科；第 45 辑新增科
+445 | 第45辑·5 | 竹芋 | zhú yù | Maranta arundinacea | 葛郁金、粉薯、粉薯蓣、太白粉薯（俗）、竹芋粉（其淀粉制品） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 竹芋科 | Maranta | 全档 | 
+446 | 第45辑·6 | 蝎尾蕉 | xiē wěi jiāo | Heliconia rostrata | 金鸟赫蕉（《深圳植物志》正名）、垂花蝎尾蕉、赫蕉、龙虾爪（英俗） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 蝎尾蕉科 | Heliconia | 全档 | 《中国植物志》旧作芭蕉科鹤望兰亚科蝎尾蕉属；第 45 辑新增科
+447 | 第45辑·7 | 闭鞘姜 | bì qiào jiāng | Hellenia speciosa（旧作 Costus speciosus） | 宝塔姜、白石笋（俗）、绢毛闭鞘姜（旧称）、闭鞘姜（FOC 用名） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 闭鞘姜科 | Hellenia | 全档 | FOC 归宝塔姜属 Costus；第 45 辑新增科
+448 | 第45辑·8 | 姜荷花 | jiāng hé huā | Curcuma alismatifolia | 暹罗郁金、泰国郁金香、热带郁金香（俗）、姜荷（俗） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 姜科 | Curcuma | 全档 | 
+449 | 第45辑·9 | 艳山姜 | yàn shān jiāng | Alpinia zerumbet | 月桃（台湾俗）、玉桃、草豆蔻（易混）、大花山姜（误称）、花叶艳山姜（园艺品种） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 姜科 | Alpinia | 全档 | 
+450 | 第45辑·10 | 砂仁 | shā rén | Amomum villosum | 春砂仁、阳春砂仁、缩砂蜜（药材名，易混）、砂仁（药材名） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 姜科 | Amomum | 全档 | 
