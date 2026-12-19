@@ -63,7 +63,9 @@ function openD(id){const x=DATA.find(a=>a.id===id),d=x.d;
  if(x.full){const ks=['住哪儿','认特征','小秘密','想一想'];h+='<div class="sec">大人也能学</div>';ks.forEach(k=>{if(d[k])h+=`<p><b>${k}：</b>${esc(d[k])}</p>`});if(d['ask'])h+=`<p><b>指一指：</b>${esc(d['ask'])}</p>`;if(d['mean_card'])h+=`<p><b>寓意卡：</b>${esc(d['mean_card'])}</p>`;if(d['play'])h+=`<div class="sec">一起玩／安全</div><p>${esc(d['play'])}</p>`}
  else{h+=`<div class="sec">图页「给大人的一行小字」</div><p>${esc(x.cue)||'—'}</p>`}
  h+='<div class="sec">边界</div><p>配图为写实仿真图（AI 生成）或注明的实拍资料图；档案文字沿用原册，不作物种鉴定、采食或药用依据。</p>';
- $('pn').innerHTML=h;$('ov').style.display='flex';}
+ $('pn').innerHTML=h;$('ov').style.display='flex';
+ setTimeout(()=>{const im=document.querySelector('#ov .hero');
+   if(im && (im.dataset.stage||'0')==='0' && im.naturalWidth===0){imgFallback(im);srcTag(im)}},8000);}
 function closeD(){$('ov').style.display='none'}
 $('ov').onclick=e=>{if(e.target===$('ov'))closeD()};
 $('raw').value=RAW();$('raw').addEventListener('input',e=>{try{localStorage.setItem('atlas_raw',e.target.value.trim()||RAW_DEFAULT)}catch(_){}});
