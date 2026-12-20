@@ -483,3 +483,13 @@
 478 | 第48辑·8 | 月见草 | yuè jiàn cǎo | Oenothera biennis | 待宵草（易混他种）、夜来香（易混他物）、山芝麻（俗，易混）、Evening primrose（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 柳叶菜科 | Oenothera | 全档 | 第 48 辑新增科
 479 | 第48辑·9 | 榄仁树 | lǎn rén shù | Terminalia catappa | 榄仁（植物智正名）、大叶榄仁、山枇杷树、台湾榄仁、Indian almond（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 使君子科 | Terminalia | 全档 | 
 480 | 第48辑·10 | 大花紫薇 | dà huā zǐ wēi | Lagerstroemia speciosa | 大叶紫薇、百日红（广东，易混）、洋紫薇（俗）、Queen's crape myrtle（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 千屈菜科 | Lagerstroemia | 全档 | 菱属（旧菱科）归菱亚科；石榴属旧石榴科并入
+481 | 第49辑·1 | 马醉木 | mǎ zuì mù | Pieris japonica | 日本马醉木、梫木、Andromeda japonica（旧名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 杜鹃花科 | Pieris | 全档 | 
+482 | 第49辑·2 | 越橘 | yuè jú | Vaccinium vitis-idaea | 越桔（《中国植物志》写法）、红豆越橘（俗）、Vaccinium jesoense（异名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 杜鹃花科 | Vaccinium | 全档 | 
+483 | 第49辑·3 | 吊钟花 | diào zhōng huā | Enkianthus quinqueflorus | 铃儿花（俗）、广州花市吊钟（俗）、Enkianthus dunnii（异名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 杜鹃花科 | Enkianthus | 全档 | 
+484 | 第49辑·4 | 珍珠花 | zhēn zhū huā | Lyonia ovalifolia | 南烛（近代书籍误用）、綟木（广州植物志）、狭叶珍珠花／小果珍珠花（变种）、米饭花（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 杜鹃花科 | Lyonia | 全档 | 
+485 | 第49辑·5 | 报春花 | bào chūn huā | Primula malacoides | 小种樱草（俗）、七重楼（俗）、Primula delicata（异名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 报春花科 | Primula | 全档 | 第 49 辑新增科；旧紫金牛科 Myrsinaceae 并入
+486 | 第49辑·6 | 仙客来 | xiān kè lái | Cyclamen persicum | 兔耳花、兔子花、一品冠、萝卜海棠（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 报春花科 | Cyclamen | 全档 | 第 49 辑新增科；旧紫金牛科 Myrsinaceae 并入
+487 | 第49辑·7 | 紫金牛 | zǐ jīn niú | Ardisia japonica | 矮地茶、矮茶、老勿大、凉伞盖珍珠、叶下红、地桔子（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 报春花科 | Ardisia | 全档 | 第 49 辑新增科；旧紫金牛科 Myrsinaceae 并入
+488 | 第49辑·8 | 山矾 | shān fán | Symplocos sumuntia | Symplocos caudata（异名）、山矾属模式近缘、白檀（易混他种） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山矾科 | Symplocos | 全档 | 第 49 辑新增科
+489 | 第49辑·9 | 人心果 | rén xīn guǒ | Manilkara zapota | 吴凤柿（俗）、Achras zapota（旧名）、Sapodilla（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山榄科 | Manilkara | 全档 | 第 49 辑新增科
+490 | 第49辑·10 | 瓶子草 | píng zǐ cǎo | Sarracenia purpurea | 紫瓶子草、Sarracenia purpurea subsp. venosa var. montana（异名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 瓶子草科 | Sarracenia | 全档 | 第 49 辑新增科；CITES 附录二
