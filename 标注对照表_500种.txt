@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–49 辑 · 490 种）
+《植物大世界》田字格标注对照表（1–50 辑 · 500 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -491,3 +491,13 @@
 第49辑 | 山矾 | shān fán | Symplocos sumuntia | Symplocos caudata（异名）、山矾属模式近缘、白檀（易混他种）
 第49辑 | 人心果 | rén xīn guǒ | Manilkara zapota | 吴凤柿（俗）、Achras zapota（旧名）、Sapodilla（英俗）
 第49辑 | 瓶子草 | píng zǐ cǎo | Sarracenia purpurea | 紫瓶子草、Sarracenia purpurea subsp. venosa var. montana（异名）
+第50辑 | 青冈 | qīng gāng | Cyclobalanopsis glauca（亦作 Quercus glauca） | 青冈栎（同物异名）、铁椆（俗）、青冈属模式近缘种
+第50辑 | 栓皮栎 | shuān pí lì | Quercus variabilis | 软木栎、粗皮青冈、白麻栎（俗）
+第50辑 | 水青冈 | shuǐ qīng gāng | Fagus longipetiolata | 山毛榉、长柄山毛榉（俗）、Fagus sinensis（异名）
+第50辑 | 苦槠 | kǔ zhū | Castanopsis sclerophylla | 槠树（俗）、苦槠栲（俗）、Quercus sclerophylla（旧名）
+第50辑 | 白桦 | bái huà | Betula platyphylla | 铁皮桦（俗）、Betula mandshurica（异名）、亚洲白桦（英俗）
+第50辑 | 桤木 | qī mù | Alnus cremastogyne | 四川桤木（俗）、Alnus ferdinandi-coburgii（近缘易混）
+第50辑 | 鹅耳枥 | é ěr lì | Carpinus turczaninowii | 小叶鹅耳枥（俗）、Carpinus paxii（异名）、原变种
+第50辑 | 枫杨 | fēng yáng | Pterocarya stenoptera | 麻柳、马尿骚、蜈蚣柳（俗）、Pterocarya chinensis（异名）
+第50辑 | 杨梅 | yáng méi | Myrica rubra（亦作 Morella rubra） | 山杨梅、朱红、珠蓉、树梅（俗）、Morella rubra（植物智写法）
+第50辑 | 木麻黄 | mù má huáng | Casuarina equisetifolia | 短枝木麻黄、驳骨树（广州）、马尾树（旧书误用）

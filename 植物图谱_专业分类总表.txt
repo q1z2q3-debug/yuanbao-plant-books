@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–49 辑 · 490 种）
+《植物大世界》植物图谱·专业分类总表（1–50 辑 · 500 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -493,3 +493,13 @@
 488 | 第49辑·8 | 山矾 | shān fán | Symplocos sumuntia | Symplocos caudata（异名）、山矾属模式近缘、白檀（易混他种） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山矾科 | Symplocos | 全档 | 第 49 辑新增科
 489 | 第49辑·9 | 人心果 | rén xīn guǒ | Manilkara zapota | 吴凤柿（俗）、Achras zapota（旧名）、Sapodilla（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山榄科 | Manilkara | 全档 | 第 49 辑新增科
 490 | 第49辑·10 | 瓶子草 | píng zǐ cǎo | Sarracenia purpurea | 紫瓶子草、Sarracenia purpurea subsp. venosa var. montana（异名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 瓶子草科 | Sarracenia | 全档 | 第 49 辑新增科；CITES 附录二
+491 | 第50辑·1 | 青冈 | qīng gāng | Cyclobalanopsis glauca（亦作 Quercus glauca） | 青冈栎（同物异名）、铁椆（俗）、青冈属模式近缘种 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 壳斗科 | Cyclobalanopsis | 全档 | 
+492 | 第50辑·2 | 栓皮栎 | shuān pí lì | Quercus variabilis | 软木栎、粗皮青冈、白麻栎（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 壳斗科 | Quercus | 全档 | 
+493 | 第50辑·3 | 水青冈 | shuǐ qīng gāng | Fagus longipetiolata | 山毛榉、长柄山毛榉（俗）、Fagus sinensis（异名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 壳斗科 | Fagus | 全档 | 
+494 | 第50辑·4 | 苦槠 | kǔ zhū | Castanopsis sclerophylla | 槠树（俗）、苦槠栲（俗）、Quercus sclerophylla（旧名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 壳斗科 | Castanopsis | 全档 | 
+495 | 第50辑·5 | 白桦 | bái huà | Betula platyphylla | 铁皮桦（俗）、Betula mandshurica（异名）、亚洲白桦（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 桦木科 | Betula | 全档 | 
+496 | 第50辑·6 | 桤木 | qī mù | Alnus cremastogyne | 四川桤木（俗）、Alnus ferdinandi-coburgii（近缘易混） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 桦木科 | Alnus | 全档 | 
+497 | 第50辑·7 | 鹅耳枥 | é ěr lì | Carpinus turczaninowii | 小叶鹅耳枥（俗）、Carpinus paxii（异名）、原变种 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 桦木科 | Carpinus | 全档 | 
+498 | 第50辑·8 | 枫杨 | fēng yáng | Pterocarya stenoptera | 麻柳、马尿骚、蜈蚣柳（俗）、Pterocarya chinensis（异名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 胡桃科 | Pterocarya | 全档 | 
+499 | 第50辑·9 | 杨梅 | yáng méi | Myrica rubra（亦作 Morella rubra） | 山杨梅、朱红、珠蓉、树梅（俗）、Morella rubra（植物智写法） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 杨梅科 | Myrica | 全档 | 第 50 辑新增科；中国植物志旧置杨梅目 Myricales
+500 | 第50辑·10 | 木麻黄 | mù má huáng | Casuarina equisetifolia | 短枝木麻黄、驳骨树（广州）、马尾树（旧书误用） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 木麻黄科 | Casuarina | 全档 | 第 50 辑新增科；能根瘤固氮
