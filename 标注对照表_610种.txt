@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–60 辑 · 600 种）
+《植物大世界》田字格标注对照表（1–61 辑 · 610 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -601,3 +601,13 @@
 第60辑 | 梅花草 | méi huā cǎo | Parnassia palustris | 梅花草属、俗名苍耳七、旧作梅花草科
 第60辑 | 五层龙 | wǔ céng lóng | Salacia reticulata | 五层龙属、英文 Kothala himbutu、旧作翅子藤科
 第60辑 | 鳞球穗 | lín qiú suì | Lepidobotrys staudtii | 鳞球穗属、别名节柄科／鳞穗木科
+第61辑 | 山茱萸 | shān zhū yú | Cornus officinalis | 山茱萸属、果肉称山萸肉／萸肉
+第61辑 | 四照花 | sì zhào huā | Cornus kousa var. chinensis | 山茱萸属、旧作四照花属 Dendrobenthamia
+第61辑 | 溲疏 | sōu shū | Deutzia scabra | 溲疏属、旧作虎耳草科
+第61辑 | 山梅花 | shān méi huā | Philadelphus incanus | 山梅花属
+第61辑 | 珙桐 | gǒng tóng | Davidia involucrata | 珙桐属、别名中国鸽子树／空桐、国家一级保护
+第61辑 | 八角枫 | bā jiǎo fēng | Alangium chinense | 八角枫属、别名华瓜木、旧作八角枫科
+第61辑 | 刺莲花 | cì lián huā | Loasa acanthifolia | 刺莲花属、科别称硬毛草科／门泽草
+第61辑 | 扇叶水穗草 | shàn yè shuǐ suì cǎo | Hydrostachys flabellifera | 水穗草属、2022 年发表新种
+第61辑 | 铩木 | shā mù | Curtisia dentata | 铩木属、英文 assegai／阿萨盖木、单属单种
+第61辑 | 愚人莓 | yú rén méi | Grubbia rosmarinifolia | 愚人莓属、科别名假石南科／毛盘花科、英文 Sillyberries
