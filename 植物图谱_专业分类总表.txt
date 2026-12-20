@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–54 辑 · 540 种）
+《植物大世界》植物图谱·专业分类总表（1–55 辑 · 550 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -543,3 +543,13 @@
 538 | 第54辑·8 | 海葡萄 | hǎi pú táo | Codium fragile | 松藻属、Codium fragile (Suringar) Hariot（正名刺松藻） | 植物界 | 绿藻门 Chlorophyta | 石莼纲 Ulvophyceae | 羽藻目 Bryopsidales | 松藻科 | Codium | 全档 | 正名刺松藻 Codium fragile；「海葡萄」为商品俗名；管状无隔多核单细胞
 539 | 第54辑·9 | 轮藻 | lún zǎo | Chara | 轮藻属、Chara（轮藻科代表属） | 植物界 | 轮藻门 Charophyta | 轮藻纲 Charophyceae | 轮藻目 Charales | 轮藻科 | Chara | 全档 | 本辑新增门、纲、目与科；旧作绿藻门轮藻纲、现代近链形植物 Streptophyta
 540 | 第54辑·10 | 大叶藻 | dà yè zǎo | Zostera marina | 大叶藻属、Zostera marina L.（同义词鳗草） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 大叶藻科 | Zostera | 全档 | 同义词鳗草；海草为被子植物、会开花结籽，不是藻类
+541 | 第55辑·1 | 牛肝菌 | niú gān jūn | Boletus edulis | 牛肝菌属、Boletus edulis Bull.: Fr., 1821（美味牛肝菌） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 牛肝菌目 Boletales | 牛肝菌科 | Boletus | 全档 | 主题库第 20 辑点名；本辑新增目与科；正名美味牛肝菌、别名大脚蘑；外生菌根真菌、盖底菌管孔口
+542 | 第55辑·2 | 红菇 | hóng gū | Russula | 红菇属、Russula（大红菇等，全世界约 750 种） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 红菇目 Russulales | 红菇科 | Russula | 全档 | 主题库第 20 辑点名；约 750 种；在册猴头菇为同目齿菌科；部分种类有毒
+543 | 第55辑·3 | 双孢蘑菇 | shuāng bāo mó gū | Agaricus bisporus | 蘑菇属、Agaricus bisporus（双孢菇） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 伞菌目 Agaricales | 蘑菇科 | Agaricus | 全档 | 别名双孢菇、口蘑、洋蘑菇、白蘑菇；世界栽培量最大食用菇；粪草腐生
+544 | 第55辑·4 | 鹅膏菌 | é gāo jūn | Amanita | 鹅膏属、Amanita（全世界报道 500 多种） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 伞菌目 Agaricales | 鹅膏科 | Amanita | 全档 | 全世界 500 多种；菌环＋杯状菌托＋盖面鳞片三件套；含剧毒种、误食毒菌死亡约 90% 由其所致
+545 | 第55辑·5 | 鸡油菌 | jī yóu jūn | Cantharellus cibarius | 鸡油菌属、Cantharellus cibarius Fr., 1821 | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 鸡油菌目 Cantharellales | 鸡油菌科 | Cantharellus | 全档 | 蛋黄色漏斗形、钝棱脊假菌褶；专性外生菌根；部分系统并入齿菌科 Hydnaceae
+546 | 第55辑·6 | 枝瑚菌 | zhī hú jūn | Ramaria | 枝瑚菌属、Ramaria（俗称珊瑚菌、扫帚菌） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 钉菇目 Gomphales | 钉菇科 | Ramaria | 全档 | 俗称珊瑚菌、扫帚菌；无典型菌盖菌褶、珊瑚状多分枝；部分系统作枝瑚菌科
+547 | 第55辑·7 | 马勃 | mǎ bó | Lycoperdon perlatum | 马勃属、Lycoperdon perlatum（网纹马勃） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 伞菌目 Agaricales | 蘑菇科 | Lycoperdon | 全档 | 正名网纹马勃 Lycoperdon perlatum；与双孢蘑菇同科不同属；白球顶孔喷孢子粉
+548 | 第55辑·8 | 云芝 | yún zhī | Trametes versicolor | 栓菌属、Trametes versicolor（彩绒革盖菌／变色栓菌） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 多孔菌目 Polyporales | 多孔菌科 | Trametes | 全档 | 别名彩绒革盖菌、变色栓菌；药典收载；无柄薄扇多色同心环纹、与在册灵芝同科不同属
+549 | 第55辑·9 | 冬虫夏草 | dōng chóng xià cǎo | Ophiocordyceps sinensis | 线虫草属、Ophiocordyceps sinensis (Berk.) G.H. Sung et al. | 真菌界 | 子囊菌门 Ascomycota | 粪壳菌纲 Sordariomycetes | 肉座菌目 Hypocreales | 线虫草科 | Ophiocordyceps | 全档 | 本辑新增纲目科；旧作 Cordyceps sinensis、麦角菌科；真菌寄生蝙蝠蛾幼虫的子座与虫体复合体
+550 | 第55辑·10 | 肺衣 | fèi yī | Lobaria | 肺衣属、Lobaria（中型至大型叶状地衣） | 真菌界 | 子囊菌门 Ascomycota | 茶渍纲 Lecanoromycetes | 地卷目 Peltigerales | 肺衣科 | Lobaria | 全档 | 中型至大型叶状地衣；地衣＝真菌＋绿藻或念珠蓝细菌共生体、按共生菌归类；与在册地卷同目不同科

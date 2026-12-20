@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–54 辑 · 540 种）
+《植物大世界》田字格标注对照表（1–55 辑 · 550 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -541,3 +541,13 @@
 第54辑 | 海葡萄 | hǎi pú táo | Codium fragile | 松藻属、Codium fragile (Suringar) Hariot（正名刺松藻）
 第54辑 | 轮藻 | lún zǎo | Chara | 轮藻属、Chara（轮藻科代表属）
 第54辑 | 大叶藻 | dà yè zǎo | Zostera marina | 大叶藻属、Zostera marina L.（同义词鳗草）
+第55辑 | 牛肝菌 | niú gān jūn | Boletus edulis | 牛肝菌属、Boletus edulis Bull.: Fr., 1821（美味牛肝菌）
+第55辑 | 红菇 | hóng gū | Russula | 红菇属、Russula（大红菇等，全世界约 750 种）
+第55辑 | 双孢蘑菇 | shuāng bāo mó gū | Agaricus bisporus | 蘑菇属、Agaricus bisporus（双孢菇）
+第55辑 | 鹅膏菌 | é gāo jūn | Amanita | 鹅膏属、Amanita（全世界报道 500 多种）
+第55辑 | 鸡油菌 | jī yóu jūn | Cantharellus cibarius | 鸡油菌属、Cantharellus cibarius Fr., 1821
+第55辑 | 枝瑚菌 | zhī hú jūn | Ramaria | 枝瑚菌属、Ramaria（俗称珊瑚菌、扫帚菌）
+第55辑 | 马勃 | mǎ bó | Lycoperdon perlatum | 马勃属、Lycoperdon perlatum（网纹马勃）
+第55辑 | 云芝 | yún zhī | Trametes versicolor | 栓菌属、Trametes versicolor（彩绒革盖菌／变色栓菌）
+第55辑 | 冬虫夏草 | dōng chóng xià cǎo | Ophiocordyceps sinensis | 线虫草属、Ophiocordyceps sinensis (Berk.) G.H. Sung et al.
+第55辑 | 肺衣 | fèi yī | Lobaria | 肺衣属、Lobaria（中型至大型叶状地衣）
