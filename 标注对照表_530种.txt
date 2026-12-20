@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–52 辑 · 520 种）
+《植物大世界》田字格标注对照表（1–53 辑 · 530 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -521,3 +521,13 @@
 第52辑 | 麻黄 | má huáng | Ephedra sinica | 草麻黄、麻黄草（药材俗）、Ephedra sinica Stapf
 第52辑 | 买麻藤 | mǎi má téng | Gnetum montanum | 买麻藤属、Gnetum montanum Markgr. f. montanum
 第52辑 | 百岁兰 | bǎi suì lán | Welwitschia mirabilis | 百岁叶（俗）、Welwitschia mirabilis Hook. f.
+第53辑 | 立碗藓 | lì wǎn xiǎn | Physcomitrium sphaericum | 立碗藓属、Physcomitrium sphaericum (C. Ludw.) Brid.
+第53辑 | 匍灯藓 | pú dēng xiǎn | Plagiomnium cuspidatum | 匐灯藓（正名）、Plagiomnium cuspidatum T. J. Kop.
+第53辑 | 真藓 | zhēn xiǎn | Bryum argenteum | 银叶真藓（别名）、Bryum argenteum Hedw.
+第53辑 | 砂藓 | shā xiǎn | Racomitrium canescens | 砂藓属、Racomitrium canescens (Hedw.) Brid.
+第53辑 | 灰藓 | huī xiǎn | Hypnum cupressiforme | 灰藓属、Hypnum cupressiforme L. ex Hedw.
+第53辑 | 水藓 | shuǐ xiǎn | Fontinalis antipyretica | 水藓属、Fontinalis antipyretica Hedw.
+第53辑 | 蛇苔 | shé tái | Conocephalum conicum | 蛇苔属、Conocephalum conicum (L.) Dumort.
+第53辑 | 叶苔 | yè tái | Jungermannia | 叶苔属、Jungermannia（叶苔科代表属）
+第53辑 | 黄角苔 | huáng jiǎo tái | Phaeoceros laevis | 黄角苔属、Phaeoceros laevis (L.) Prosk.
+第53辑 | 短角苔 | duǎn jiǎo tái | Notothylas | 短角苔属、Notothylas Sull.（东亚短角苔等）

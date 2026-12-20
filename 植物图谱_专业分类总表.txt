@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–52 辑 · 520 种）
+《植物大世界》植物图谱·专业分类总表（1–53 辑 · 530 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -52,7 +52,7 @@
 047 | 第05辑·7 | 香蒲 | xiāng pú | Typha orientalis | 水烛、蒲棒 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 香蒲科 | Typha | 全档 | 旧香蒲科独立目，APG IV 并入禾本目
 048 | 第05辑·8 | 紫花地丁 | zǐ huā dì dīng | Viola philippica | 野堇菜、地丁 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 堇菜科 | Viola | 全档 | 原书科名线索：堇菜科堇菜属
 049 | 第05辑·9 | 蕨 | jué | Pteridium aquilinum var. latiusculum | 蕨菜、拳头菜 | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 水龙骨目 Polypodiales | 碗蕨科 | Pteridium | 全档 | PPG I：蕨属归碗蕨科（旧蕨科／姬蕨科）
-050 | 第05辑·10 | 苔藓 | tái xiǎn | Funaria hygrometrica | 青苔、葫芦藓 | 植物界 | 藓门 Bryophyta | 藓纲 Bryopsida | 真藓目 Funariales | 葫芦藓科 | Funaria | 全档 | 第 5 辑泛指苔藓，学名为葫芦藓
+050 | 第05辑·10 | 苔藓 | tái xiǎn | Funaria hygrometrica | 青苔、葫芦藓 | 植物界 | 藓门 Bryophyta | 藓纲 Bryopsida | 葫芦藓目 Funariales | 葫芦藓科 | Funaria | 全档 | 第 5 辑泛指苔藓，学名为葫芦藓；第 53 辑按《中国生物物种名录 2026》正名，旧档作真藓目 Funariales（中文与拉丁错配）
 051 | 第06辑·1 | 香樟 | xiāng zhāng | Cinnamomum camphora | 樟树、乌樟 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 樟目 Laurales | 樟科 | Cinnamomum | 全档 | 原书科名线索：樟科樟属
 052 | 第06辑·2 | 悬铃木 | xuán líng mù | Platanus | 法国梧桐 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 悬铃木科 | Platanus | 全档 | 
 053 | 第06辑·3 | 落羽杉 | luò yǔ shān | Taxodium distichum | 落羽松 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 柏科 | Taxodium | 全档 | 旧杉科并入柏科；落羽杉／水杉／巨杉／侧柏均在此；原书科名线索：柏科落羽杉属
@@ -523,3 +523,13 @@
 518 | 第52辑·8 | 麻黄 | má huáng | Ephedra sinica | 草麻黄、麻黄草（药材俗）、Ephedra sinica Stapf | 植物界 | 买麻藤门 Gnetophyta | 买麻藤纲 Gnetopsida | 麻黄目 Ephedrales | 麻黄科 | Ephedra | 全档 | 《中国植物志》作草麻黄；我国提制麻黄碱的主要植物
 519 | 第52辑·9 | 买麻藤 | mǎi má téng | Gnetum montanum | 买麻藤属、Gnetum montanum Markgr. f. montanum | 植物界 | 买麻藤门 Gnetophyta | 买麻藤纲 Gnetopsida | 买麻藤目 Gnetales | 买麻藤科 | Gnetum | 全档 | 旧用名 G. scandens／G. indicum 不另收；2021 名录国产科中仅此科无种类列入
 520 | 第52辑·10 | 百岁兰 | bǎi suì lán | Welwitschia mirabilis | 百岁叶（俗）、Welwitschia mirabilis Hook. f. | 植物界 | 买麻藤门 Gnetophyta | 买麻藤纲 Gnetopsida | 百岁兰目 Welwitschiales | 百岁兰科 | Welwitschia | 全档 | CITES 附录 II；纳米比亚受保护本土植物
+521 | 第53辑·1 | 立碗藓 | lì wǎn xiǎn | Physcomitrium sphaericum | 立碗藓属、Physcomitrium sphaericum (C. Ludw.) Brid. | 植物界 | 藓门 Bryophyta | 藓纲 Bryopsida | 葫芦藓目 Funariales | 葫芦藓科 | Physcomitrium | 全档 | 主题库第 18 辑点名；在册科、本辑新增属；路边裸土常见
+522 | 第53辑·2 | 匍灯藓 | pú dēng xiǎn | Plagiomnium cuspidatum | 匐灯藓（正名）、Plagiomnium cuspidatum T. J. Kop. | 植物界 | 藓门 Bryophyta | 藓纲 Bryopsida | 真藓目 Bryales | 提灯藓科 | Plagiomnium | 全档 | 主题库第 18 辑点名；《中国高等植物》与植物智正名作匐灯藓；异名 Mnium cuspidatum
+523 | 第53辑·3 | 真藓 | zhēn xiǎn | Bryum argenteum | 银叶真藓（别名）、Bryum argenteum Hedw. | 植物界 | 藓门 Bryophyta | 藓纲 Bryopsida | 真藓目 Bryales | 真藓科 | Bryum | 全档 | 别名银叶真藓；《中国植物物种名录 2026》作真藓门／真藓纲
+524 | 第53辑·4 | 砂藓 | shā xiǎn | Racomitrium canescens | 砂藓属、Racomitrium canescens (Hedw.) Brid. | 植物界 | 藓门 Bryophyta | 藓纲 Bryopsida | 紫萼藓目 Grimmiales | 紫萼藓科 | Racomitrium | 全档 | 中肋突出叶尖成白色毛状刺；与真藓、白发藓的白来历不同
+525 | 第53辑·5 | 灰藓 | huī xiǎn | Hypnum cupressiforme | 灰藓属、Hypnum cupressiforme L. ex Hedw. | 植物界 | 藓门 Bryophyta | 藓纲 Bryopsida | 灰藓目 Hypnales | 灰藓科 | Hypnum | 全档 | 世界广布种；与大灰藓无孢蒴时极相似，按学名只收一次
+526 | 第53辑·6 | 水藓 | shuǐ xiǎn | Fontinalis antipyretica | 水藓属、Fontinalis antipyretica Hedw. | 植物界 | 藓门 Bryophyta | 藓纲 Bryopsida | 灰藓目 Hypnales | 水藓科 | Fontinalis | 全档 | 多年生沉水草本；旧作水藓目 Fontinalales，《名录 2026》归灰藓目
+527 | 第53辑·7 | 蛇苔 | shé tái | Conocephalum conicum | 蛇苔属、Conocephalum conicum (L.) Dumort. | 植物界 | 地钱门 Marchantiophyta | 地钱纲 Marchantiopsida | 地钱目 Marchantiales | 蛇苔科 | Conocephalum | 全档 | 常用药用苔藓之一、有强烈刺激气味；与在册地钱同目不同科
+528 | 第53辑·8 | 叶苔 | yè tái | Jungermannia | 叶苔属、Jungermannia（叶苔科代表属） | 植物界 | 地钱门 Marchantiophyta | 叶苔纲 Jungermanniopsida | 叶苔目 Jungermanniales | 叶苔科 | Jungermannia | 全档 | 本辑新增纲、目与科；茎叶体苔类，不是叶状体
+529 | 第53辑·9 | 黄角苔 | huáng jiǎo tái | Phaeoceros laevis | 黄角苔属、Phaeoceros laevis (L.) Prosk. | 植物界 | 角苔门 Anthocerotophyta | 角苔纲 Anthocerotopsida | 短角苔目 Notothyladales | 短角苔科 | Phaeoceros | 全档 | 《中国生物物种名录 2026》归短角苔科；旧作角苔科、异名 Anthoceros laevis
+530 | 第53辑·10 | 短角苔 | duǎn jiǎo tái | Notothylas | 短角苔属、Notothylas Sull.（东亚短角苔等） | 植物界 | 角苔门 Anthocerotophyta | 角苔纲 Anthocerotopsida | 短角苔目 Notothyladales | 短角苔科 | Notothylas | 全档 | 与黄角苔同目同科不同属；部分物种因稀有性受关注
