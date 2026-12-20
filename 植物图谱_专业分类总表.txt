@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–50 辑 · 500 种）
+《植物大世界》植物图谱·专业分类总表（1–51 辑 · 510 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -503,3 +503,13 @@
 498 | 第50辑·8 | 枫杨 | fēng yáng | Pterocarya stenoptera | 麻柳、马尿骚、蜈蚣柳（俗）、Pterocarya chinensis（异名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 胡桃科 | Pterocarya | 全档 | 
 499 | 第50辑·9 | 杨梅 | yáng méi | Myrica rubra（亦作 Morella rubra） | 山杨梅、朱红、珠蓉、树梅（俗）、Morella rubra（植物智写法） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 杨梅科 | Myrica | 全档 | 第 50 辑新增科；中国植物志旧置杨梅目 Myricales
 500 | 第50辑·10 | 木麻黄 | mù má huáng | Casuarina equisetifolia | 短枝木麻黄、驳骨树（广州）、马尾树（旧书误用） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 木麻黄科 | Casuarina | 全档 | 第 50 辑新增科；能根瘤固氮
+501 | 第51辑·1 | 石松 | shí sōng | Lycopodium japonicum | 伸筋草（药材俗名）、Lycopodium clavatum（旧误用名）、石松子（孢子俗） | 植物界 | 维管植物门 Tracheophyta | 石松纲 Lycopodiopsida | 石松目 Lycopodiales | 石松科 | Lycopodium | 全档 | 第 51 辑新增科；石松类
+502 | 第51辑·2 | 蛇足石杉 | shé zú shí shān | Huperzia serrata | 千层塔（药材俗）、蛇足石松（旧名）、Lycopodium serratum（旧组合） | 植物界 | 维管植物门 Tracheophyta | 石松纲 Lycopodiopsida | 石松目 Lycopodiales | 石杉科 | Huperzia | 全档 | 第 51 辑新增科；PPG I 并入石松科
+503 | 第51辑·3 | 问荆 | wèn jīng | Equisetum arvense | 接续草（俗）、Equisetum arvense L.（木贼科木贼属）、问荆茶（制品名） | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 木贼目 Equisetales | 木贼科 | Equisetum | 全档 | 第 51 辑新增科；楔叶蕨亚门
+504 | 第51辑·4 | 木贼 | mù zéi | Equisetum hyemale | Hippochaete hyemale（秦仁昌系统木贼属）、锉草（俗）、节节草（易混俗名） | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 木贼目 Equisetales | 木贼科 | Equisetum | 全档 | 第 51 辑新增科；楔叶蕨亚门
+505 | 第51辑·5 | 松叶蕨 | sōng yè jué | Psilotum nudum | 松叶兰（旧俗）、Lycopodium nudum L.（林奈原始组合） | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 松叶蕨目 Psilotales | 松叶蕨科 | Psilotum | 全档 | 第 51 辑新增科
+506 | 第51辑·6 | 瓶尔小草 | píng ěr xiǎo cǎo | Ophioglossum vulgatum | 一支枪（俗）、Ophioglossum vulgatum L.（瓶尔小草科瓶尔小草属） | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 瓶尔小草目 Ophioglossales | 瓶尔小草科 | Ophioglossum | 全档 | 第 51 辑新增科；厚囊蕨纲
+507 | 第51辑·7 | 福建观音座莲 | fú jiàn guān yīn zuò lián | Angiopteris fokiensis | 马蹄蕨、牛蹄劳（粤桂俗）、Angiopteris fokiensis Hieron. | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 观音座莲目 Marattiales | 观音座莲科 | Angiopteris | 全档 | 第 51 辑新增科；PPG I 并入合囊蕨科
+508 | 第51辑·8 | 紫萁 | zǐ qí | Osmunda japonica | 紫萁贯众（药材俗）、薇（古名）、Osmundastrum japonicum（异名组合） | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 紫萁目 Osmundales | 紫萁科 | Osmunda | 全档 | 第 51 辑新增科
+509 | 第51辑·9 | 海金沙 | hǎi jīn shā | Lygodium japonicum | 金沙藤（药材俗）、Lygodium japonicum (Thunb.) Sw. | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 莎草蕨目 Schizaeales | 海金沙科 | Lygodium | 全档 | 第 51 辑新增科；PPG I 归莎草蕨目
+510 | 第51辑·10 | 鹿角蕨 | lù jiǎo jué | Platycerium wallichii | 瓦氏鹿角蕨、重裂鹿角蕨（俗）、Platycerium wallichii Hook. | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 水龙骨目 Polypodiales | 水龙骨科 | Platycerium | 全档 | 石韦属
