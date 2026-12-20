@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–58 辑 · 580 种）
+《植物大世界》植物图谱·专业分类总表（1–59 辑 · 590 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -583,3 +583,13 @@
 578 | 第58辑·8 | 箭根薯 | jiàn gēn shǔ | Tacca chantrieri | 蒟蒻薯属、别名黑蝙蝠花、老虎须 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 薯蓣目 Dioscoreales | 薯蓣科 | Tacca | 全档 | 本辑新增属；APG IV 把旧蒟蒻薯科 Taccaceae 并入薯蓣科、旧作 Taccales 目；别名黑蝙蝠花／老虎须；4 枚暗紫总苞片、约 10 厘米下垂长须状小苞片、6 棱紫褐浆果
 579 | 第58辑·9 | 水玉簪 | shuǐ yù zān | Burmannia disticha | 水玉簪属、别名苍山贝母 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 薯蓣目 Dioscoreales | 水玉簪科 | Burmannia | 全档 | 本辑新增科与属；别名苍山贝母；《中国植物志》第 16(2) 卷、《云南植物志》收载；蓝色小花具 3 翅、翅由外轮花被片背部延至子房基部；全科菌异营、本种有绿叶
 580 | 第58辑·10 | 肺筋草 | fèi jīn cǎo | Aletris spicata | 肺筋草属、俗名粉条儿菜、金线吊白米 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 薯蓣目 Dioscoreales | 纳茜菜科 | Aletris | 全档 | 本辑新增科与属；旧归百合科、旧作 Nartheciales、纳茜菜科／沼金花科两译并列；俗名粉条儿菜／金线吊白米；线形密丛生叶、花葶细长、白色坛状小花密被短柔毛
+581 | 第59辑·1 | 锦熟黄杨 | jǐn shú huáng yáng | Buxus sempervirens | 黄杨属、别名欧洲黄杨、窄叶黄杨 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 黄杨目 Buxales | 黄杨科 | Buxus | 全档 | 在册属补种；别名欧洲黄杨／窄叶黄杨；《中国植物志》《云南植物志》第 1 卷收载；对生革质小叶、腋生密集无瓣淡黄绿花、球形 3 瓣裂蒴果与黑色光亮种子；常见绿篱、全株含生物碱对人与猫狗有毒
+582 | 第59辑·2 | 雀舌黄杨 | què shé huáng yáng | Buxus bodinieri | 黄杨属、别名匙叶黄杨类 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 黄杨目 Buxales | 黄杨科 | Buxus | 全档 | 在册属补种；异名 B. harlandii 部分、B. microphylla var. platyphylla／var. aemulans 并列、按学名只收一次；匙形小叶中部以上最宽顶端浅凹口、侧脉极多与中脉成 50–60 度角、蒴果宿存花柱直立；黄杨属有毒
+583 | 第59辑·3 | 野扇花 | yě shàn huā | Sarcococca ruscifolia | 野扇花属、别名清香桂 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 黄杨目 Buxales | 黄杨科 | Sarcococca | 全档 | 本辑新增属；《中国植物志》第 45(1) 卷收载、旧系统归无患子目黄杨亚目并列注明；互生革质全缘叶、叶腋白色芳香无瓣小花、球形猩红至暗红核果宿存花柱 3 或 2；红果不可食
+584 | 第59辑·4 | 顶花板凳果 | dǐng huā bǎn dèng guǒ | Pachysandra terminalis | 板凳果属、俗名粉蕊黄杨、顶蕊三角咪 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 黄杨目 Buxales | 黄杨科 | Pachysandra | 全档 | 本辑新增属；《中国植物志》第 45(1) 卷、《云南植物志》作「板凳果」；俗名粉蕊黄杨／顶蕊三角咪；簇生菱状倒卵形齿牙叶、顶生白色粉蕊穗状花序（15 朵以上雄花伸出的花丝）、果宿存花柱粗而反曲；林下阴湿地被
+585 | 第59辑·5 | 双蕊花 | shuāng ruǐ huā | Didymeles integrifolia | 双颊果属／双蕊花属、旧作双蕊花科 Didymelaceae | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 黄杨目 Buxales | 黄杨科 | Didymeles | 全档 | 本辑新增属；旧作双蕊花科 Didymelaceae 独立成目、APG III／IV 并入黄杨科、部分来源仍保留独立科并列注明；异名 D. excelsa、D. madagascarensis 按学名只收一次；马达加斯加与科摩罗特有常绿乔木、雌雄异株、花无明显花被每朵基本只由 2 枚雄蕊组成、肉质小核果柱头宿存
+586 | 第59辑·6 | 清风藤 | qīng fēng téng | Sabia japonica | 清风藤属、主题库第 24 辑点名 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 清风藤科 | Sabia | 全档 | 本辑新增科与属、主题库第 24 辑点名；APG IV 归 Proteales、清风藤目 Sabiales 旧目并列；花先叶开放单生叶腋、花瓣 5 淡黄绿具脉纹、雄蕊 5 花药外向、花盘杯状 5 裂齿、分果爿肾形核具蜂窝状凹穴；含清风藤碱甲等生物碱供药用、不可凭图入药
+587 | 第59辑·7 | 泡花树 | pào huā shù | Meliosma cuneifolia | 泡花树属、主题库第 24 辑点名 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 清风藤科 | Meliosma | 全档 | 本辑新增属、主题库第 24 辑点名；《中国植物志》第 47(1) 卷收载；单叶倒卵状楔形、侧脉每边 16–20 条劲直达齿尖、脉腋具髯毛、顶生直立白色大圆锥花序、外面 3 片花瓣近圆形内面 2 片微小 2 裂、黑色扁球形核果；根皮药用、叶提单宁、树皮取纤维
+588 | 第59辑·8 | 红柴枝 | hóng chái zhī | Meliosma oldhamii | 泡花树属、别名南京珂楠树类 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 清风藤科 | Meliosma | 全档 | 本辑新属补种；异名 M. sinensis、Rhus bofillii（曾归漆树属）与 M. pinnata subsp. arnortiana var. oldhamii 处理并列、按学名只收一次；落叶乔木高可达 20 米、褐色柔毛羽状复叶有小叶 7–15 片、顶生被褐毛 3 次分枝圆锥花序；泡花树属叶形两样
+589 | 第59辑·9 | 四川清风藤 | sì chuān qīng fēng téng | Sabia schumanniana | 清风藤属、别名女儿藤、青木香 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 清风藤科 | Sabia | 全档 | 本辑新属补种；《中国植物志》第 47(1) 卷收载；别名女儿藤／青木香（不是马兜铃科青木香）；异名 var. longipes 与并入 S. campanulata 的处理并列；聚伞花序 1–3 朵淡绿色小花、花瓣有 7–9 条脉纹、雄蕊花药内向开裂、花盘肿胀圆柱状边缘波状、叶两面无毛
+590 | 第59辑·10 | 蛇子果 | shé zǐ guǒ | Ophiocaryon paradoxum | 蛇子果属、英文 Snake Nut、旧归无患子科 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 清风藤科 | Ophiocaryon | 全档 | 本辑新增属、清风藤科 3 属齐收官；Kew POWO 列接受属、旧文献归无患子科并列注明；英文 Snake Nut、圭亚那与亚马孙河岸乔木；圆球形木质果大如黑核桃、剖开可见胚螺旋盘绕一端加厚似盘着小蛇、幼树单叶成树羽状复叶的异形叶性；旧民俗形象学说「解蛇毒」无已知药性、不作功效陈述、硬核有误吞与崩牙风险

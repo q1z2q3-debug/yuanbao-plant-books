@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–58 辑 · 580 种）
+《植物大世界》田字格标注对照表（1–59 辑 · 590 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -581,3 +581,13 @@
 第58辑 | 箭根薯 | jiàn gēn shǔ | Tacca chantrieri | 蒟蒻薯属、别名黑蝙蝠花、老虎须
 第58辑 | 水玉簪 | shuǐ yù zān | Burmannia disticha | 水玉簪属、别名苍山贝母
 第58辑 | 肺筋草 | fèi jīn cǎo | Aletris spicata | 肺筋草属、俗名粉条儿菜、金线吊白米
+第59辑 | 锦熟黄杨 | jǐn shú huáng yáng | Buxus sempervirens | 黄杨属、别名欧洲黄杨、窄叶黄杨
+第59辑 | 雀舌黄杨 | què shé huáng yáng | Buxus bodinieri | 黄杨属、别名匙叶黄杨类
+第59辑 | 野扇花 | yě shàn huā | Sarcococca ruscifolia | 野扇花属、别名清香桂
+第59辑 | 顶花板凳果 | dǐng huā bǎn dèng guǒ | Pachysandra terminalis | 板凳果属、俗名粉蕊黄杨、顶蕊三角咪
+第59辑 | 双蕊花 | shuāng ruǐ huā | Didymeles integrifolia | 双颊果属／双蕊花属、旧作双蕊花科 Didymelaceae
+第59辑 | 清风藤 | qīng fēng téng | Sabia japonica | 清风藤属、主题库第 24 辑点名
+第59辑 | 泡花树 | pào huā shù | Meliosma cuneifolia | 泡花树属、主题库第 24 辑点名
+第59辑 | 红柴枝 | hóng chái zhī | Meliosma oldhamii | 泡花树属、别名南京珂楠树类
+第59辑 | 四川清风藤 | sì chuān qīng fēng téng | Sabia schumanniana | 清风藤属、别名女儿藤、青木香
+第59辑 | 蛇子果 | shé zǐ guǒ | Ophiocaryon paradoxum | 蛇子果属、英文 Snake Nut、旧归无患子科
