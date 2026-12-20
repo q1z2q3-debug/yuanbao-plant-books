@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–51 辑 · 510 种）
+《植物大世界》植物图谱·专业分类总表（1–52 辑 · 520 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -513,3 +513,13 @@
 508 | 第51辑·8 | 紫萁 | zǐ qí | Osmunda japonica | 紫萁贯众（药材俗）、薇（古名）、Osmundastrum japonicum（异名组合） | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 紫萁目 Osmundales | 紫萁科 | Osmunda | 全档 | 第 51 辑新增科
 509 | 第51辑·9 | 海金沙 | hǎi jīn shā | Lygodium japonicum | 金沙藤（药材俗）、Lygodium japonicum (Thunb.) Sw. | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 莎草蕨目 Schizaeales | 海金沙科 | Lygodium | 全档 | 第 51 辑新增科；PPG I 归莎草蕨目
 510 | 第51辑·10 | 鹿角蕨 | lù jiǎo jué | Platycerium wallichii | 瓦氏鹿角蕨、重裂鹿角蕨（俗）、Platycerium wallichii Hook. | 植物界 | 维管植物门 Tracheophyta | 真蕨纲 Polypodiopsida | 水龙骨目 Polypodiales | 水龙骨科 | Platycerium | 全档 | 石韦属
+511 | 第52辑·1 | 苏铁 | sū tiě | Cycas revoluta | 铁树、凤尾蕉（俗）、Cycas revoluta Thunb. | 植物界 | 苏铁门 Cycadophyta | 苏铁纲 Cycadopsida | 苏铁目 Cycadales | 苏铁科 | Cycas | 全档 | 俗称铁树；苏铁科 31 种全部国家一级保护
+512 | 第52辑·2 | 鳞秕泽米铁 | lín bǐ zé mǐ tiě | Zamia furfuracea | 鳞秕泽米（深圳植物志）、泽米铁（属名俗）、Zamia furfuracea L. f. | 植物界 | 苏铁门 Cycadophyta | 苏铁纲 Cycadopsida | 苏铁目 Cycadales | 泽米铁科 | Zamia | 全档 | 《深圳植物志》作鳞秕泽米；泽米铁属列入 CITES 附录
+513 | 第52辑·3 | 南洋杉 | nán yáng shān | Araucaria cunninghamii | 肯氏南洋杉（深圳植物志）、Araucaria cunninghamii Aiton ex D. Don | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 南洋杉目 Araucariales | 南洋杉科 | Araucaria | 全档 | 《深圳植物志》作肯氏南洋杉；与异叶南洋杉不是一物
+514 | 第52辑·4 | 罗汉松 | luó hàn sōng | Podocarpus macrophyllus | 罗汉杉（俗）、土杉（俗）、Podocarpus macrophyllus (Thunb.) D. Don | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 南洋杉目 Araucariales | 罗汉松科 | Podocarpus | 全档 | 郑万钧系统作罗汉松目；植物智分类树作南洋杉目
+515 | 第52辑·5 | 金松 | jīn sōng | Sciadopitys verticillata | 日本伞松（英译俗）、Sciadopitys verticillata (Thunb.) Sieb. et Zucc. | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 柏目 Cupressales | 金松科 | Sciadopitys | 全档 | 《中国植物物种名录 2025》作金松目 Sciadopityales
+516 | 第52辑·6 | 雪松 | xuě sōng | Cedrus deodara | 喜马拉雅雪松（俗）、Cedrus deodara (Roxb.) G. Don | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 松科 | Cedrus | 全档 | 克氏系统作松目 Pinales；在册沿用郑万钧系统广义松柏目
+517 | 第52辑·7 | 三尖杉 | sān jiān shān | Cephalotaxus fortunei | 三尖杉（通用名）、Cephalotaxus fortunei Hook. var. fortunei | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 红豆杉科 | Cephalotaxus | 全档 | 《中国植物志》第 7 卷作三尖杉科；克氏系统与 2021 名录并入红豆杉科、归柏目 Cupressales
+518 | 第52辑·8 | 麻黄 | má huáng | Ephedra sinica | 草麻黄、麻黄草（药材俗）、Ephedra sinica Stapf | 植物界 | 买麻藤门 Gnetophyta | 买麻藤纲 Gnetopsida | 麻黄目 Ephedrales | 麻黄科 | Ephedra | 全档 | 《中国植物志》作草麻黄；我国提制麻黄碱的主要植物
+519 | 第52辑·9 | 买麻藤 | mǎi má téng | Gnetum montanum | 买麻藤属、Gnetum montanum Markgr. f. montanum | 植物界 | 买麻藤门 Gnetophyta | 买麻藤纲 Gnetopsida | 买麻藤目 Gnetales | 买麻藤科 | Gnetum | 全档 | 旧用名 G. scandens／G. indicum 不另收；2021 名录国产科中仅此科无种类列入
+520 | 第52辑·10 | 百岁兰 | bǎi suì lán | Welwitschia mirabilis | 百岁叶（俗）、Welwitschia mirabilis Hook. f. | 植物界 | 买麻藤门 Gnetophyta | 买麻藤纲 Gnetopsida | 百岁兰目 Welwitschiales | 百岁兰科 | Welwitschia | 全档 | CITES 附录 II；纳米比亚受保护本土植物

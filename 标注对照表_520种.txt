@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–51 辑 · 510 种）
+《植物大世界》田字格标注对照表（1–52 辑 · 520 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -511,3 +511,13 @@
 第51辑 | 紫萁 | zǐ qí | Osmunda japonica | 紫萁贯众（药材俗）、薇（古名）、Osmundastrum japonicum（异名组合）
 第51辑 | 海金沙 | hǎi jīn shā | Lygodium japonicum | 金沙藤（药材俗）、Lygodium japonicum (Thunb.) Sw.
 第51辑 | 鹿角蕨 | lù jiǎo jué | Platycerium wallichii | 瓦氏鹿角蕨、重裂鹿角蕨（俗）、Platycerium wallichii Hook.
+第52辑 | 苏铁 | sū tiě | Cycas revoluta | 铁树、凤尾蕉（俗）、Cycas revoluta Thunb.
+第52辑 | 鳞秕泽米铁 | lín bǐ zé mǐ tiě | Zamia furfuracea | 鳞秕泽米（深圳植物志）、泽米铁（属名俗）、Zamia furfuracea L. f.
+第52辑 | 南洋杉 | nán yáng shān | Araucaria cunninghamii | 肯氏南洋杉（深圳植物志）、Araucaria cunninghamii Aiton ex D. Don
+第52辑 | 罗汉松 | luó hàn sōng | Podocarpus macrophyllus | 罗汉杉（俗）、土杉（俗）、Podocarpus macrophyllus (Thunb.) D. Don
+第52辑 | 金松 | jīn sōng | Sciadopitys verticillata | 日本伞松（英译俗）、Sciadopitys verticillata (Thunb.) Sieb. et Zucc.
+第52辑 | 雪松 | xuě sōng | Cedrus deodara | 喜马拉雅雪松（俗）、Cedrus deodara (Roxb.) G. Don
+第52辑 | 三尖杉 | sān jiān shān | Cephalotaxus fortunei | 三尖杉（通用名）、Cephalotaxus fortunei Hook. var. fortunei
+第52辑 | 麻黄 | má huáng | Ephedra sinica | 草麻黄、麻黄草（药材俗）、Ephedra sinica Stapf
+第52辑 | 买麻藤 | mǎi má téng | Gnetum montanum | 买麻藤属、Gnetum montanum Markgr. f. montanum
+第52辑 | 百岁兰 | bǎi suì lán | Welwitschia mirabilis | 百岁叶（俗）、Welwitschia mirabilis Hook. f.
