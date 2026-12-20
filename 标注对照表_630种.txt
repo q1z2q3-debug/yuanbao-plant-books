@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–62 辑 · 620 种）
+《植物大世界》田字格标注对照表（1–63 辑 · 630 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -621,3 +621,13 @@
 第62辑 | 人面子 | rén miàn zǐ | Dracontomelon duperreanum | 人面子属、旧误定 Dracontomelon dao
 第62辑 | 橄榄 | gǎn lǎn | Canarium album | 橄榄属、别名青果／白榄、与乳香没药同科
 第62辑 | 黄皮 | huáng pí | Clausena lansium | 黄皮属、别名黄弹、与橘子花椒同科
+第63辑 | 白芷 | bái zhǐ | Angelica dahurica | 当归属、与在册当归同属、别名兴安白芷／香白芷
+第63辑 | 柴胡 | chái hú | Bupleurum chinense | 柴胡属、别名北柴胡／竹叶柴胡、药典基原
+第63辑 | 芹菜 | qín cài | Apium graveolens | 芹属、正名旱芹、与胡萝卜同科
+第63辑 | 川芎 | chuān xiōng | Ligusticum chuanxiong | 藁本属、《神农本草经》始载、药典基原
+第63辑 | 刺五加 | cì wǔ jiā | Eleutherococcus senticosus | 五加属、旧属名 Acanthopanax、与人参同科
+第63辑 | 鹅掌柴 | é zhǎng chái | Heptapleurum heptaphyllum | 鹅掌柴属、旧属名 Schefflera、别名鸭脚木／大叶伞
+第63辑 | 八角金盘 | bā jiǎo jīn pán | Fatsia japonica | 八角金盘属、别名手树、与在册八角撞名
+第63辑 | 通脱木 | tōng tuō mù | Tetrapanax papyrifer | 通脱木属、茎髓称通草、与在册木通撞名
+第63辑 | 海桐 | hǎi tóng | Pittosporum tobira | 海桐花属、APG IV 归伞形目、与在册油桐撞名
+第63辑 | 鞘柄木 | qiào bǐng mù | Torricellia tiliifolia | 鞘柄木属、APG IV 归伞形目、别名叧里木／大接骨
