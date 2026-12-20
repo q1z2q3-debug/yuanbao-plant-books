@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–57 辑 · 570 种）
+《植物大世界》田字格标注对照表（1–58 辑 · 580 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -571,3 +571,13 @@
 第57辑 | 蛔形兰 | huí xíng lán | Ascarina lucida | 蛔形兰属、Ascarina lucida Hook. f.
 第57辑 | 及己 | jí jǐ | Chloranthus serratus | 金粟兰属、Chloranthus serratus (Thunb.) Roem. & Schult.
 第57辑 | 鱼子兰 | yú zǐ lán | Chloranthus erectus | 金粟兰属、Chloranthus erectus (Buch.-Ham.) Verdc.
+第58辑 | 巴拿马草 | bā ná mǎ cǎo | Carludovica palmata | 巴拿马草属、别名巴拿马帽草、Panama-hat Plant
+第58辑 | 百部 | bǎi bù | Stemona japonica | 百部属、别名蔓生百部、婆妇草
+第58辑 | 芒苞草 | máng bāo cǎo | Acanthochlamys bracteata | 芒苞草属、Acanthochlamys bracteata P. C. Kao
+第58辑 | 大柱霉草 | dà zhù méi cǎo | Sciaphila secundiflora | 霉草属、旧名 Sciaphila megastyla、别名大柱霉草
+第58辑 | 黄独 | huáng dú | Dioscorea bulbifera | 薯蓣属、别名黄药子、零余薯、山慈姑
+第58辑 | 穿龙薯蓣 | chuān lóng shǔ yù | Dioscorea nipponica | 薯蓣属、药名穿山龙、别名穿地龙、山常山
+第58辑 | 薯蓣 | shǔ yù | Dioscorea polystachya | 薯蓣属、别名山药、怀山药、零余子
+第58辑 | 箭根薯 | jiàn gēn shǔ | Tacca chantrieri | 蒟蒻薯属、别名黑蝙蝠花、老虎须
+第58辑 | 水玉簪 | shuǐ yù zān | Burmannia disticha | 水玉簪属、别名苍山贝母
+第58辑 | 肺筋草 | fèi jīn cǎo | Aletris spicata | 肺筋草属、俗名粉条儿菜、金线吊白米

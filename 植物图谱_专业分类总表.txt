@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–57 辑 · 570 种）
+《植物大世界》植物图谱·专业分类总表（1–58 辑 · 580 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -573,3 +573,13 @@
 568 | 第57辑·8 | 蛔形兰 | huí xíng lán | Ascarina lucida | 蛔形兰属、Ascarina lucida Hook. f. | 植物界 | 被子植物门 Angiospermae | 位置未定分支（Chloranthales） | 金粟兰目 Chloranthales | 金粟兰科 | Ascarina | 全档 | 金粟兰科 4 属齐第四属；属名源于花药像蛔虫；枝节有关节且节间基部膨大、交互对生革质钝锯齿叶、无花被复穗、紫灰转黑小核果
 569 | 第57辑·9 | 及己 | jí jǐ | Chloranthus serratus | 金粟兰属、Chloranthus serratus (Thunb.) Roem. & Schult. | 植物界 | 被子植物门 Angiospermae | 位置未定分支（Chloranthales） | 金粟兰目 Chloranthales | 金粟兰科 | Chloranthus | 全档 | 在册属补种；别名四叶细辛／四块瓦；茎顶 4 片叶假轮生＋顶生白色小穗、雄蕊 3 枚药隔合生 3 裂、果黄白；全草有毒、本册绝不凭图采食
 570 | 第57辑·10 | 鱼子兰 | yú zǐ lán | Chloranthus erectus | 金粟兰属、Chloranthus erectus (Buch.-Ham.) Verdc. | 植物界 | 被子植物门 Angiospermae | 位置未定分支（Chloranthales） | 金粟兰目 Chloranthales | 金粟兰科 | Chloranthus | 全档 | 在册属补种；旧作 C. elatior／C. officinalis 并列注明；半灌木 2 米、对生宽椭圆大叶、圆锥花序式白穗极芳香、果幼绿熟白；别名节节茶／九节风
+571 | 第58辑·1 | 巴拿马草 | bā ná mǎ cǎo | Carludovica palmata | 巴拿马草属、别名巴拿马帽草、Panama-hat Plant | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 露兜树目 Pandanales | 巴拿马草科 | Carludovica | 全档 | 本辑新增科与属；别名巴拿马帽草；扇形掌状深裂叶、佛焰苞状苞片与紧密肉穗花序；叶纤维制巴拿马草帽；像棕榈不是棕榈
+572 | 第58辑·2 | 百部 | bǎi bù | Stemona japonica | 百部属、别名蔓生百部、婆妇草 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 露兜树目 Pandanales | 百部科 | Stemona | 全档 | 本辑新增科与属；《名医别录》收载；花序柄贴生于叶片中脉上、花被片 4 枚淡绿反卷、叶 2–4 枚轮生具 5–9 主脉；块根入药、不可凭图采
+573 | 第58辑·3 | 芒苞草 | máng bāo cǎo | Acanthochlamys bracteata | 芒苞草属、Acanthochlamys bracteata P. C. Kao | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 露兜树目 Pandanales | 翡若翠科 | Acanthochlamys | 全档 | 本辑新增科与属；旧作芒苞草科现代并入翡若翠科；我国特有单型属、国家二级保护、易危 VU；苞片背面有约 1 厘米长芒；只看不采
+574 | 第58辑·4 | 大柱霉草 | dà zhù méi cǎo | Sciaphila secundiflora | 霉草属、旧名 Sciaphila megastyla、别名大柱霉草 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 露兜树目 Pandanales | 霉草科 | Sciaphila | 全档 | 本辑新增科与属；《中国植物志》旧名 S. megastyla、接受名 S. secundiflora 并列；菌根营养腐生草本、无叶绿素、花被裂片先端延长为髯毛状
+575 | 第58辑·5 | 黄独 | huáng dú | Dioscorea bulbifera | 薯蓣属、别名黄药子、零余薯、山慈姑 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 薯蓣目 Dioscoreales | 薯蓣科 | Dioscorea | 全档 | 在册属补种、主题库第 23 辑点名；别名黄药子／零余薯／山慈姑；叶腋紫棕色珠芽、茎左旋、宽卵状心形叶、紫色花被、紫斑反折蒴果；块茎入药有小毒
+576 | 第58辑·6 | 穿龙薯蓣 | chuān lóng shǔ yù | Dioscorea nipponica | 薯蓣属、药名穿山龙、别名穿地龙、山常山 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 薯蓣目 Dioscoreales | 薯蓣科 | Dioscorea | 全档 | 在册属补种、主题库第 23 辑点名；药名穿山龙；掌状浅裂叶、横生木质根状茎栓皮层显著剥离、三棱翅状蒴果串状；含薯蓣皂苷元
+577 | 第58辑·7 | 薯蓣 | shǔ yù | Dioscorea polystachya | 薯蓣属、别名山药、怀山药、零余子 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 薯蓣目 Dioscoreales | 薯蓣科 | Dioscorea | 全档 | 在册属补种；别名山药／怀山药／零余子；异名 D. doryphora、D. swinhoei 与旧作 D. opposita／D. batatas 并列；茎右旋、块茎长圆柱形垂直生长断面白色、之字状花序轴；市售山药须由家长确认来源
+578 | 第58辑·8 | 箭根薯 | jiàn gēn shǔ | Tacca chantrieri | 蒟蒻薯属、别名黑蝙蝠花、老虎须 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 薯蓣目 Dioscoreales | 薯蓣科 | Tacca | 全档 | 本辑新增属；APG IV 把旧蒟蒻薯科 Taccaceae 并入薯蓣科、旧作 Taccales 目；别名黑蝙蝠花／老虎须；4 枚暗紫总苞片、约 10 厘米下垂长须状小苞片、6 棱紫褐浆果
+579 | 第58辑·9 | 水玉簪 | shuǐ yù zān | Burmannia disticha | 水玉簪属、别名苍山贝母 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 薯蓣目 Dioscoreales | 水玉簪科 | Burmannia | 全档 | 本辑新增科与属；别名苍山贝母；《中国植物志》第 16(2) 卷、《云南植物志》收载；蓝色小花具 3 翅、翅由外轮花被片背部延至子房基部；全科菌异营、本种有绿叶
+580 | 第58辑·10 | 肺筋草 | fèi jīn cǎo | Aletris spicata | 肺筋草属、俗名粉条儿菜、金线吊白米 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 薯蓣目 Dioscoreales | 纳茜菜科 | Aletris | 全档 | 本辑新增科与属；旧归百合科、旧作 Nartheciales、纳茜菜科／沼金花科两译并列；俗名粉条儿菜／金线吊白米；线形密丛生叶、花葶细长、白色坛状小花密被短柔毛
