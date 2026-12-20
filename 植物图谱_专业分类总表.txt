@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–56 辑 · 560 种）
+《植物大世界》植物图谱·专业分类总表（1–57 辑 · 570 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -563,3 +563,13 @@
 558 | 第56辑·8 | 三白草 | sān bái cǎo | Saururus chinensis | 三白草属、Saururus chinensis (Lour.) Baill. | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 三白草科 | Saururus | 全档 | 《中国植物志》《唐本草》收载；「三白」＝花序下部 2–3 片叶变白、长总状花序；药典 2020 版三白草科中药
 559 | 第56辑·9 | 蕺菜 | jí cài | Houttuynia cordata | 蕺菜属、Houttuynia cordata Thunb.（药典正名鱼腥草） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 三白草科 | Houttuynia | 全档 | 药典正名鱼腥草、别名折耳根；4 枚白色花瓣状苞片＋黄绿短穗＋心形叶；与三白草同科不同属、按学名只收一次
 560 | 第56辑·10 | 马兜铃 | mǎ dōu líng | Aristolochia debilis | 马兜铃属、Aristolochia debilis Sieb. & Zucc. | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 马兜铃科 | Aristolochia | 全档 | 《中国植物志》收载；弯管烟斗状花被带紫斑、6 棱蒴果；含马兜铃酸有肾毒性致癌风险、本册绝不凭图采食
+561 | 第57辑·1 | 白樟 | bái zhāng | Canella winterana | 白樟属、Canella winterana (L.) Gaertn. | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 白樟目 Canellales | 白樟科 | Canella | 全档 | 本辑新增目与科；主题库第 22 辑点名；旧名 Canella alba 同物异名；5 枚鲜红花瓣基部黄色、约 20 枚雄蕊合生成红色雄蕊管；灰白鳞状树皮芳香；木兰类 4 目全齐
+562 | 第57辑·2 | 林仙 | lín xiān | Drimys winteri | 林仙属、Drimys winteri J.R. Forst. & G. Forst. | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 白樟目 Canellales | 林仙科 | Drimys | 全档 | 单轮心皮、象牙白星形花 5–7 瓣红萼片成簇；叶背粉白被霜；木材只有管胞无导管；温特树皮曾防坏血病
+563 | 第57辑·3 | 塔斯马尼亚林仙 | tǎ sī mǎ ní yà lín xiān | Tasmannia lanceolata | Tasmannia 属、Tasmannia lanceolata (Poir.) A.C. Sm. | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 白樟目 Canellales | 林仙科 | Tasmannia | 全档 | 原 Drimys 属澳洲种经花部与 DNA 证据分出 Tasmannia；绯红茎枝、披针亮绿叶、淡黄小花、紫黑有沟浆果；雌雄异株、辛辣香料
+564 | 第57辑·4 | 假林仙 | jiǎ lín xiān | Pseudowintera colorata | Pseudowintera 属、Pseudowintera colorata (Raoul) Dandy | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 白樟目 Canellales | 林仙科 | Pseudowintera | 全档 | 旧作 Drimys colorata 后独立成 Pseudowintera；毛利名霍罗皮托；暗绿叶带红色斑驳、绿黄线形小花瓣；新西兰特有、冈瓦纳孑遗、叶极辛辣
+565 | 第57辑·5 | 万巴树 | wàn bā shù | Warburgia salutaris | Warburgia 属、Warburgia salutaris (Bertol. f.) Chiov. | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 白樟目 Canellales | 白樟科 | Warburgia | 全档 | 别名胡椒皮树／东非绿心木；花绿色 3 萼片 10 花瓣、花丝合生成雄蕊管；内树皮红色辛辣为非洲传统药材且被过度采剥需保育
+566 | 第57辑·6 | 白桂皮 | bái guì pí | Cinnamosma fragrans | Cinnamosma 属、Cinnamosma fragrans Baill. | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 白樟目 Canellales | 白樟科 | Cinnamosma | 全档 | 白桂皮科＝白樟科、白桂皮目＝白樟目两译并列；4–12 枚花瓣螺旋或轮生、6–40 枚雄蕊合生成管状雄蕊柱；产马达加斯加
+567 | 第57辑·7 | 雪香兰 | xuě xiāng lán | Hedyosmum orientale | 雪香兰属、Hedyosmum orientale Merr. & Chun | 植物界 | 被子植物门 Angiospermae | 位置未定分支（Chloranthales） | 金粟兰目 Chloranthales | 金粟兰科 | Hedyosmum | 全档 | 金粟兰科 4 属齐；狭披针长尾尖叶、叶柄基部合成膜质杯状鞘、3–5 个密穗聚生枝顶；雌花具 3 齿裂萼管为全科唯一萼痕
+568 | 第57辑·8 | 蛔形兰 | huí xíng lán | Ascarina lucida | 蛔形兰属、Ascarina lucida Hook. f. | 植物界 | 被子植物门 Angiospermae | 位置未定分支（Chloranthales） | 金粟兰目 Chloranthales | 金粟兰科 | Ascarina | 全档 | 金粟兰科 4 属齐第四属；属名源于花药像蛔虫；枝节有关节且节间基部膨大、交互对生革质钝锯齿叶、无花被复穗、紫灰转黑小核果
+569 | 第57辑·9 | 及己 | jí jǐ | Chloranthus serratus | 金粟兰属、Chloranthus serratus (Thunb.) Roem. & Schult. | 植物界 | 被子植物门 Angiospermae | 位置未定分支（Chloranthales） | 金粟兰目 Chloranthales | 金粟兰科 | Chloranthus | 全档 | 在册属补种；别名四叶细辛／四块瓦；茎顶 4 片叶假轮生＋顶生白色小穗、雄蕊 3 枚药隔合生 3 裂、果黄白；全草有毒、本册绝不凭图采食
+570 | 第57辑·10 | 鱼子兰 | yú zǐ lán | Chloranthus erectus | 金粟兰属、Chloranthus erectus (Buch.-Ham.) Verdc. | 植物界 | 被子植物门 Angiospermae | 位置未定分支（Chloranthales） | 金粟兰目 Chloranthales | 金粟兰科 | Chloranthus | 全档 | 在册属补种；旧作 C. elatior／C. officinalis 并列注明；半灌木 2 米、对生宽椭圆大叶、圆锥花序式白穗极芳香、果幼绿熟白；别名节节茶／九节风

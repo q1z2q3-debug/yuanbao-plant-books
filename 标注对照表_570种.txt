@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–56 辑 · 560 种）
+《植物大世界》田字格标注对照表（1–57 辑 · 570 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -561,3 +561,13 @@
 第56辑 | 三白草 | sān bái cǎo | Saururus chinensis | 三白草属、Saururus chinensis (Lour.) Baill.
 第56辑 | 蕺菜 | jí cài | Houttuynia cordata | 蕺菜属、Houttuynia cordata Thunb.（药典正名鱼腥草）
 第56辑 | 马兜铃 | mǎ dōu líng | Aristolochia debilis | 马兜铃属、Aristolochia debilis Sieb. & Zucc.
+第57辑 | 白樟 | bái zhāng | Canella winterana | 白樟属、Canella winterana (L.) Gaertn.
+第57辑 | 林仙 | lín xiān | Drimys winteri | 林仙属、Drimys winteri J.R. Forst. & G. Forst.
+第57辑 | 塔斯马尼亚林仙 | tǎ sī mǎ ní yà lín xiān | Tasmannia lanceolata | Tasmannia 属、Tasmannia lanceolata (Poir.) A.C. Sm.
+第57辑 | 假林仙 | jiǎ lín xiān | Pseudowintera colorata | Pseudowintera 属、Pseudowintera colorata (Raoul) Dandy
+第57辑 | 万巴树 | wàn bā shù | Warburgia salutaris | Warburgia 属、Warburgia salutaris (Bertol. f.) Chiov.
+第57辑 | 白桂皮 | bái guì pí | Cinnamosma fragrans | Cinnamosma 属、Cinnamosma fragrans Baill.
+第57辑 | 雪香兰 | xuě xiāng lán | Hedyosmum orientale | 雪香兰属、Hedyosmum orientale Merr. & Chun
+第57辑 | 蛔形兰 | huí xíng lán | Ascarina lucida | 蛔形兰属、Ascarina lucida Hook. f.
+第57辑 | 及己 | jí jǐ | Chloranthus serratus | 金粟兰属、Chloranthus serratus (Thunb.) Roem. & Schult.
+第57辑 | 鱼子兰 | yú zǐ lán | Chloranthus erectus | 金粟兰属、Chloranthus erectus (Buch.-Ham.) Verdc.
