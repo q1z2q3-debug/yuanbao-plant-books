@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–55 辑 · 550 种）
+《植物大世界》植物图谱·专业分类总表（1–56 辑 · 560 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -553,3 +553,13 @@
 548 | 第55辑·8 | 云芝 | yún zhī | Trametes versicolor | 栓菌属、Trametes versicolor（彩绒革盖菌／变色栓菌） | 真菌界 | 担子菌门 Basidiomycota | 伞菌纲 Agaricomycetes | 多孔菌目 Polyporales | 多孔菌科 | Trametes | 全档 | 别名彩绒革盖菌、变色栓菌；药典收载；无柄薄扇多色同心环纹、与在册灵芝同科不同属
 549 | 第55辑·9 | 冬虫夏草 | dōng chóng xià cǎo | Ophiocordyceps sinensis | 线虫草属、Ophiocordyceps sinensis (Berk.) G.H. Sung et al. | 真菌界 | 子囊菌门 Ascomycota | 粪壳菌纲 Sordariomycetes | 肉座菌目 Hypocreales | 线虫草科 | Ophiocordyceps | 全档 | 本辑新增纲目科；旧作 Cordyceps sinensis、麦角菌科；真菌寄生蝙蝠蛾幼虫的子座与虫体复合体
 550 | 第55辑·10 | 肺衣 | fèi yī | Lobaria | 肺衣属、Lobaria（中型至大型叶状地衣） | 真菌界 | 子囊菌门 Ascomycota | 茶渍纲 Lecanoromycetes | 地卷目 Peltigerales | 肺衣科 | Lobaria | 全档 | 中型至大型叶状地衣；地衣＝真菌＋绿藻或念珠蓝细菌共生体、按共生菌归类；与在册地卷同目不同科
+551 | 第56辑·1 | 无油樟 | wú yóu zhāng | Amborella trichopoda | 无油樟属、Amborella trichopoda Baill.（又名互叶梅） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 无油樟目 Amborellales | 无油樟科 | Amborella | 全档 | 本辑新增目与科；1 目 1 科 1 属 1 种；别名互叶梅；无导管只有管胞、无精油；植物界鸭嘴兽、达尔文之谜
+552 | 第56辑·2 | 南五味子 | nán wǔ wèi zǐ | Kadsura longipedunculata | 南五味子属、Kadsura longipedunculata Finet & Gagn. | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰藤目 Austrobaileyales | 五味子科 | Kadsura | 全档 | 主题库第 21 辑点名；别名长梗南五味子；球形红色聚合果团；APG IV 原八角科并入五味子科、3 属齐
+553 | 第56辑·3 | 腺齿木 | xiàn chǐ mù | Trimenia | 腺齿木属、Trimenia Seem.（腺齿木科／苞被木科 Trimeniaceae） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰藤目 Austrobaileyales | 腺齿木科 | Trimenia | 全档 | 主题库第 21 辑点名；腺齿木科／苞被木科同物异名；叶对生、半透明腺点、圆锥花序
+554 | 第56辑·4 | 木兰藤 | mù lán téng | Austrobaileya scandens | 木兰藤属、Austrobaileya scandens C.T. White | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰藤目 Austrobaileyales | 木兰藤科 | Austrobaileya | 全档 | 单型科；浅绿螺旋花被约 12 枚、紫斑片状雄蕊；仅昆士兰东北部热带雨林；像木兰不是木兰科
+555 | 第56辑·5 | 独蕊草 | dú ruǐ cǎo | Trithuria | 独蕊草属、Trithuria（独蕊草科／排水草科 Hydatellaceae） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 睡莲目 Nymphaeales | 独蕊草科 | Trithuria | 全档 | 独蕊草科／排水草科同物异名；微小莲座状水生草本、曾被误认单子叶植物；APG IV Hydatellales 并入 Nymphaeales
+556 | 第56辑·6 | 水盾草 | shuǐ dùn cǎo | Cabomba caroliniana | 水盾草属、Cabomba caroliniana A. Gray | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 睡莲目 Nymphaeales | 莼菜科 | Cabomba | 全档 | 俗名竹节水松、绿菊花草；叶二型、沉水叶圆扇形掌状细裂；归化入侵植物、不可随意遗弃
+557 | 第56辑·7 | 合瓣莲 | hé bàn lián | Barclaya longifolia | 合瓣莲属、Barclaya longifolia Wall. | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 睡莲目 Nymphaeales | 睡莲科 | Barclaya | 全档 | 别名海带草、长叶睡莲；长披针形波状沉水叶、花瓣 5 基部合生成筒；旧作毛茛目、部分作 Barclayaceae、并列注明
+558 | 第56辑·8 | 三白草 | sān bái cǎo | Saururus chinensis | 三白草属、Saururus chinensis (Lour.) Baill. | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 三白草科 | Saururus | 全档 | 《中国植物志》《唐本草》收载；「三白」＝花序下部 2–3 片叶变白、长总状花序；药典 2020 版三白草科中药
+559 | 第56辑·9 | 蕺菜 | jí cài | Houttuynia cordata | 蕺菜属、Houttuynia cordata Thunb.（药典正名鱼腥草） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 三白草科 | Houttuynia | 全档 | 药典正名鱼腥草、别名折耳根；4 枚白色花瓣状苞片＋黄绿短穗＋心形叶；与三白草同科不同属、按学名只收一次
+560 | 第56辑·10 | 马兜铃 | mǎ dōu líng | Aristolochia debilis | 马兜铃属、Aristolochia debilis Sieb. & Zucc. | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 马兜铃科 | Aristolochia | 全档 | 《中国植物志》收载；弯管烟斗状花被带紫斑、6 棱蒴果；含马兜铃酸有肾毒性致癌风险、本册绝不凭图采食
