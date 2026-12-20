@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–53 辑 · 530 种）
+《植物大世界》植物图谱·专业分类总表（1–54 辑 · 540 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -533,3 +533,13 @@
 528 | 第53辑·8 | 叶苔 | yè tái | Jungermannia | 叶苔属、Jungermannia（叶苔科代表属） | 植物界 | 地钱门 Marchantiophyta | 叶苔纲 Jungermanniopsida | 叶苔目 Jungermanniales | 叶苔科 | Jungermannia | 全档 | 本辑新增纲、目与科；茎叶体苔类，不是叶状体
 529 | 第53辑·9 | 黄角苔 | huáng jiǎo tái | Phaeoceros laevis | 黄角苔属、Phaeoceros laevis (L.) Prosk. | 植物界 | 角苔门 Anthocerotophyta | 角苔纲 Anthocerotopsida | 短角苔目 Notothyladales | 短角苔科 | Phaeoceros | 全档 | 《中国生物物种名录 2026》归短角苔科；旧作角苔科、异名 Anthoceros laevis
 530 | 第53辑·10 | 短角苔 | duǎn jiǎo tái | Notothylas | 短角苔属、Notothylas Sull.（东亚短角苔等） | 植物界 | 角苔门 Anthocerotophyta | 角苔纲 Anthocerotopsida | 短角苔目 Notothyladales | 短角苔科 | Notothylas | 全档 | 与黄角苔同目同科不同属；部分物种因稀有性受关注
+531 | 第54辑·1 | 裙带菜 | qún dài cài | Undaria pinnatifida | 裙带菜属、Undaria pinnatifida (Harv.) Suringar | 植物界 | 棕色藻门 Ochrophyta | 褐藻纲 Phaeophyceae | 海带目 Laminariales | 翅藻科 | Undaria | 全档 | 主题库第 19 辑点名；本辑新增科；别名和布、若布、海白菜；一年生温带大型褐藻
+532 | 第54辑·2 | 石莼 | shí chún | Ulva lactuca | 石莼属、Ulva lactuca Linnaeus, 1753 | 植物界 | 绿藻门 Chlorophyta | 绿藻纲 Chlorophyceae | 石莼目 Ulvales | 石莼科 | Ulva | 全档 | 主题库第 19 辑点名；《名录 2026》归绿藻纲、现代多作石莼纲 Ulvophyceae
+533 | 第54辑·3 | 马尾藻 | mǎ wěi zǎo | Sargassum | 马尾藻属、Sargassum C. Ag.（海蒿子、羊栖菜、鼠尾藻等） | 植物界 | 棕色藻门 Ochrophyta | 褐藻纲 Phaeophyceae | 墨角藻目 Fucales | 马尾藻科 | Sargassum | 全档 | 主题库第 19 辑点名；海蒿子、羊栖菜、鼠尾藻、匍枝马尾藻等
+534 | 第54辑·4 | 巨藻 | jù zǎo | Macrocystis pyrifera | 巨藻属、Macrocystis pyrifera (L.) C. Ag. | 植物界 | 棕色藻门 Ochrophyta | 褐藻纲 Phaeophyceae | 海带目 Laminariales | 海带科 | Macrocystis | 全档 | 在册科、本辑新增属；现代有作巨藻科 Macrocystaceae；1978 年从墨西哥引进
+535 | 第54辑·5 | 墨角藻 | mò jiǎo zǎo | Fucus vesiculosus | 墨角藻属、Fucus vesiculosus Linnaeus | 植物界 | 棕色藻门 Ochrophyta | 褐藻纲 Phaeophyceae | 墨角藻目 Fucales | 墨角藻科 | Fucus | 全档 | 别名泡叶藻、囊墨角藻、Bladder wrack；中肋两侧成对气囊
+536 | 第54辑·6 | 江蓠 | jiāng lí | Gracilaria | 江蓠属、Gracilaria（真江蓠 G. asiatica、脆江蓠 G. bursa-pastoris 等） | 植物界 | 红藻门 Rhodophyta | 真红藻纲 Florideophyceae | 杉藻目 Gigartinales | 江蓠科 | Gracilaria | 全档 | 含琼脂；《中国海岸带生物资源数据库》归杉藻目、现代多作江蓠目
+537 | 第54辑·7 | 麒麟菜 | qí lín cài | Eucheuma | 麒麟菜属、Eucheuma（常见种琼枝） | 植物界 | 红藻门 Rhodophyta | 真红藻纲 Florideophyceae | 杉藻目 Gigartinales | 红翎菜科 | Eucheuma | 全档 | 常见种琼枝、卡拉胶工业原料；热带潮下带碎珊瑚上
+538 | 第54辑·8 | 海葡萄 | hǎi pú táo | Codium fragile | 松藻属、Codium fragile (Suringar) Hariot（正名刺松藻） | 植物界 | 绿藻门 Chlorophyta | 石莼纲 Ulvophyceae | 羽藻目 Bryopsidales | 松藻科 | Codium | 全档 | 正名刺松藻 Codium fragile；「海葡萄」为商品俗名；管状无隔多核单细胞
+539 | 第54辑·9 | 轮藻 | lún zǎo | Chara | 轮藻属、Chara（轮藻科代表属） | 植物界 | 轮藻门 Charophyta | 轮藻纲 Charophyceae | 轮藻目 Charales | 轮藻科 | Chara | 全档 | 本辑新增门、纲、目与科；旧作绿藻门轮藻纲、现代近链形植物 Streptophyta
+540 | 第54辑·10 | 大叶藻 | dà yè zǎo | Zostera marina | 大叶藻属、Zostera marina L.（同义词鳗草） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 大叶藻科 | Zostera | 全档 | 同义词鳗草；海草为被子植物、会开花结籽，不是藻类

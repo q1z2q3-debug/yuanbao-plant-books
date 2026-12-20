@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–53 辑 · 530 种）
+《植物大世界》田字格标注对照表（1–54 辑 · 540 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -531,3 +531,13 @@
 第53辑 | 叶苔 | yè tái | Jungermannia | 叶苔属、Jungermannia（叶苔科代表属）
 第53辑 | 黄角苔 | huáng jiǎo tái | Phaeoceros laevis | 黄角苔属、Phaeoceros laevis (L.) Prosk.
 第53辑 | 短角苔 | duǎn jiǎo tái | Notothylas | 短角苔属、Notothylas Sull.（东亚短角苔等）
+第54辑 | 裙带菜 | qún dài cài | Undaria pinnatifida | 裙带菜属、Undaria pinnatifida (Harv.) Suringar
+第54辑 | 石莼 | shí chún | Ulva lactuca | 石莼属、Ulva lactuca Linnaeus, 1753
+第54辑 | 马尾藻 | mǎ wěi zǎo | Sargassum | 马尾藻属、Sargassum C. Ag.（海蒿子、羊栖菜、鼠尾藻等）
+第54辑 | 巨藻 | jù zǎo | Macrocystis pyrifera | 巨藻属、Macrocystis pyrifera (L.) C. Ag.
+第54辑 | 墨角藻 | mò jiǎo zǎo | Fucus vesiculosus | 墨角藻属、Fucus vesiculosus Linnaeus
+第54辑 | 江蓠 | jiāng lí | Gracilaria | 江蓠属、Gracilaria（真江蓠 G. asiatica、脆江蓠 G. bursa-pastoris 等）
+第54辑 | 麒麟菜 | qí lín cài | Eucheuma | 麒麟菜属、Eucheuma（常见种琼枝）
+第54辑 | 海葡萄 | hǎi pú táo | Codium fragile | 松藻属、Codium fragile (Suringar) Hariot（正名刺松藻）
+第54辑 | 轮藻 | lún zǎo | Chara | 轮藻属、Chara（轮藻科代表属）
+第54辑 | 大叶藻 | dà yè zǎo | Zostera marina | 大叶藻属、Zostera marina L.（同义词鳗草）
