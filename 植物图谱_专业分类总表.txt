@@ -206,11 +206,11 @@
 201 | 第21辑·1 | 肉桂 | ròu guì | Cinnamomum cassia | 桂皮、玉桂、牡桂、紫桂、中国肉桂 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 樟目 Laurales | 樟科 | Cinnamomum | 全档 | 
 202 | 第21辑·2 | 八角 | bā jiǎo | Illicium verum | 大料、八角茴香、大茴香 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰藤目 Austrobaileyales | 五味子科 | Illicium | 全档 | 八角属按 APG IV 并入五味子科
 203 | 第21辑·3 | 花椒 | huā jiāo | Zanthoxylum bungeanum | 秦椒、蜀椒、大椒、巴椒、椒目（种子） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 芸香科 | Zanthoxylum | 全档 | 
-204 | 第21辑·4 | 丁香 | hú jiāo | Syzygium aromaticum（旧作 Eugenia caryophyllata） | 丁子香、公丁香、支解香、百里馨 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 胡椒科 | Syzygium | 全档 | 
-205 | 第21辑·5 | 小茴香 | dīng xiāng | Foeniculum vulgare | 茴香、怀香、茴香子、小茴、小茴香籽 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Foeniculum | 全档 | 
-206 | 第21辑·6 | 胡椒 | xiāng máo | Piper nigrum | 黑胡椒、白胡椒、黑川、古月（旧称） | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Piper | 全档 | 
-207 | 第21辑·7 | 香茅 | mí dié xiāng | Cymbopogon citratus | 柠檬草、柠檬香茅、香茅草、风茅、茅草茶 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Cymbopogon | 全档 | 原书科名线索：唇形科
-208 | 第21辑·8 | 迷迭香 | xiǎo huí xiāng | Salvia rosmarinus（旧作 Rosmarinus officinalis） | 海之露、Rosemary、迷迭香茶（嫩叶制） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Salvia | 全档 | 原书科名线索：伞形科
+204 | 第21辑·4 | 丁香 | dīng xiāng | Syzygium aromaticum（旧作 Eugenia caryophyllata） | 丁子香、公丁香、支解香、百里馨 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Syzygium | 全档 | 
+205 | 第21辑·5 | 小茴香 | xiǎo huí xiāng | Foeniculum vulgare | 茴香、怀香、茴香子、小茴、小茴香籽 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 伞形科 | Foeniculum | 全档 | 
+206 | 第21辑·6 | 胡椒 | hú jiāo | Piper nigrum | 黑胡椒、白胡椒、黑川、古月（旧称） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 胡椒科 | Piper | 全档 | 
+207 | 第21辑·7 | 香茅 | xiāng máo | Cymbopogon citratus | 柠檬草、柠檬香茅、香茅草、风茅、茅草茶 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Cymbopogon | 全档 | 
+208 | 第21辑·8 | 迷迭香 | mí dié xiāng | Salvia rosmarinus（旧作 Rosmarinus officinalis） | 海之露、Rosemary、迷迭香茶（嫩叶制） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Salvia | 全档 | 
 209 | 第21辑·9 | 肉豆蔻 | ròu dòu kòu | Myristica fragrans | 玉果、肉果、Nutmeg、肉豆蔻衣（假种皮，Mace） | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 木兰目 Magnoliales | 肉豆蔻科 | Myristica | 全档 | 
 210 | 第21辑·10 | 香荚兰 | xiāng jiá lán | Vanilla planifolia | 香草荚、香荚兰豆荚、波旁香荚兰、Vanilla | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 兰科 | Vanilla | 全档 | 
 211 | 第22辑·1 | 人参 | rén shēn | Panax ginseng | 棒槌、地精、神草、人衔（古称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 五加科 | Panax | 全档 | 
@@ -473,3 +473,13 @@
 468 | 第47辑·8 | 龙船花 | lóng chuán huā | Ixora chinensis | 仙丹花（俗）、百日红（易混）、山丹（易混）、买子木（古名）、英丹花（俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 茜草科 | Ixora | 全档 | 
 469 | 第47辑·9 | 钩藤 | gōu téng | Uncaria rhynchophylla | 双钩藤（俗）、吊藤（俗）、钩丁（药材名）、金钩藤（易混） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 茜草科 | Uncaria | 全档 | 
 470 | 第47辑·10 | 金鸡纳树 | jīn jī nà shù | Cinchona ledgeriana | 金鸡纳（通称）、奎宁树（俗）、规那树（旧译）、鸡纳树（旧称） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 茜草科 | Cinchona | 全档 | 
+471 | 第48辑·1 | 蒲桃 | pú táo | Syzygium jambos | 广东葡桃、水蒲桃、香果、风鼓（俗）、Jambosa vulgaris（旧名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Syzygium | 全档 | 
+472 | 第48辑·2 | 番石榴 | fān shí liú | Psidium guajava | 芭乐（台俗）、鸡屎果（俗）、拔仔（台俗）、那拔（俗）、Guava（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Psidium | 全档 | 
+473 | 第48辑·3 | 红千层 | hóng qiān céng | Callistemon rigidus（FOC 并入 Melaleuca） | 瓶刷子树（俗）、红瓶刷（英俗）、串钱柳（易混他种）、Callistemon linearis（异名） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Callistemon | 全档 | 
+474 | 第48辑·4 | 白千层 | bái qiān céng | Melaleuca leucadendron（植物智正名 M. cajuputi subsp. cumingiana） | 玉树（俗，易混）、千层皮（俗）、白千层皮（药材名）、茶树互叶白千层（近缘易混） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Melaleuca | 全档 | 
+475 | 第48辑·5 | 野牡丹 | yě mǔ dān | Melastoma candidum | 山石榴（俗，易混）、野石榴（俗）、豹牙兰（俗）、活血丹（药材名，易混） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 野牡丹科 | Melastoma | 全档 | 第 48 辑新增科
+476 | 第48辑·6 | 毛稔 | máo rěn | Melastoma sanguineum | 毛菍（植物智正名）、甜娘、开口枣、雉头叶（广东）、枝毛野牡丹（俗）、红狗杆木（广西） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 野牡丹科 | Melastoma | 全档 | 第 48 辑新增科
+477 | 第48辑·7 | 倒挂金钟 | dào guà jīn zhōng | Fuchsia hybrida | 灯笼花（昆明）、吊钟海棠（浙江江西）、铃儿花、吊钟花（易混他物） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 柳叶菜科 | Fuchsia | 全档 | 第 48 辑新增科
+478 | 第48辑·8 | 月见草 | yuè jiàn cǎo | Oenothera biennis | 待宵草（易混他种）、夜来香（易混他物）、山芝麻（俗，易混）、Evening primrose（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 柳叶菜科 | Oenothera | 全档 | 第 48 辑新增科
+479 | 第48辑·9 | 榄仁树 | lǎn rén shù | Terminalia catappa | 榄仁（植物智正名）、大叶榄仁、山枇杷树、台湾榄仁、Indian almond（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 使君子科 | Terminalia | 全档 | 
+480 | 第48辑·10 | 大花紫薇 | dà huā zǐ wēi | Lagerstroemia speciosa | 大叶紫薇、百日红（广东，易混）、洋紫薇（俗）、Queen's crape myrtle（英俗） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 千屈菜科 | Lagerstroemia | 全档 | 菱属（旧菱科）归菱亚科；石榴属旧石榴科并入

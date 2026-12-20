@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–47 辑 · 470 种）
+《植物大世界》田字格标注对照表（1–48 辑 · 480 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -471,3 +471,13 @@
 第47辑 | 龙船花 | lóng chuán huā | Ixora chinensis | 仙丹花（俗）、百日红（易混）、山丹（易混）、买子木（古名）、英丹花（俗）
 第47辑 | 钩藤 | gōu téng | Uncaria rhynchophylla | 双钩藤（俗）、吊藤（俗）、钩丁（药材名）、金钩藤（易混）
 第47辑 | 金鸡纳树 | jīn jī nà shù | Cinchona ledgeriana | 金鸡纳（通称）、奎宁树（俗）、规那树（旧译）、鸡纳树（旧称）
+第48辑 | 蒲桃 | pú táo | Syzygium jambos | 广东葡桃、水蒲桃、香果、风鼓（俗）、Jambosa vulgaris（旧名）
+第48辑 | 番石榴 | fān shí liú | Psidium guajava | 芭乐（台俗）、鸡屎果（俗）、拔仔（台俗）、那拔（俗）、Guava（英俗）
+第48辑 | 红千层 | hóng qiān céng | Callistemon rigidus（FOC 并入 Melaleuca） | 瓶刷子树（俗）、红瓶刷（英俗）、串钱柳（易混他种）、Callistemon linearis（异名）
+第48辑 | 白千层 | bái qiān céng | Melaleuca leucadendron（植物智正名 M. cajuputi subsp. cumingiana） | 玉树（俗，易混）、千层皮（俗）、白千层皮（药材名）、茶树互叶白千层（近缘易混）
+第48辑 | 野牡丹 | yě mǔ dān | Melastoma candidum | 山石榴（俗，易混）、野石榴（俗）、豹牙兰（俗）、活血丹（药材名，易混）
+第48辑 | 毛稔 | máo rěn | Melastoma sanguineum | 毛菍（植物智正名）、甜娘、开口枣、雉头叶（广东）、枝毛野牡丹（俗）、红狗杆木（广西）
+第48辑 | 倒挂金钟 | dào guà jīn zhōng | Fuchsia hybrida | 灯笼花（昆明）、吊钟海棠（浙江江西）、铃儿花、吊钟花（易混他物）
+第48辑 | 月见草 | yuè jiàn cǎo | Oenothera biennis | 待宵草（易混他种）、夜来香（易混他物）、山芝麻（俗，易混）、Evening primrose（英俗）
+第48辑 | 榄仁树 | lǎn rén shù | Terminalia catappa | 榄仁（植物智正名）、大叶榄仁、山枇杷树、台湾榄仁、Indian almond（英俗）
+第48辑 | 大花紫薇 | dà huā zǐ wēi | Lagerstroemia speciosa | 大叶紫薇、百日红（广东，易混）、洋紫薇（俗）、Queen's crape myrtle（英俗）
