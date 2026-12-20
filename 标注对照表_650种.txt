@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–64 辑 · 640 种）
+《植物大世界》田字格标注对照表（1–65 辑 · 650 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -641,3 +641,13 @@
 第64辑 | 田基麻 | tián jī má | Hydrolea zeylanica | 田基麻属、APG IV 归茄目、别名假芹菜
 第64辑 | 楔瓣花 | xiē bàn huā | Sphenoclea zeylanica | 楔瓣花属、又名尖瓣花、APG IV 归茄目
 第64辑 | 瓶头梅 | píng tóu méi | Montinia caryophyllacea | 瓶头梅属、南非特有、APG IV 归茄目
+第65辑 | 栝楼 | guā lóu | Trichosanthes kirilowii | 栝楼属、别名瓜蒌／天花粉、主题库对照本辑落位
+第65辑 | 佛手瓜 | fó shǒu guā | Sechium edule | 佛手瓜属、别名洋丝瓜／合手瓜、主题库误记补位
+第65辑 | 赤瓟 | chì báo | Thladiantha dubia | 赤瓟属、主题库候选本辑落位、全株黄白长硬毛
+第65辑 | 丝瓜 | sī guā | Luffa aegyptiaca | 丝瓜属、旧名 Luffa cylindrica、别名水瓜／丝瓜络
+第65辑 | 苦瓜 | kǔ guā | Momordica charantia | 苦瓜属、别名凉瓜／癞葡萄、红色假种皮
+第65辑 | 冬瓜 | dōng guā | Benincasa hispida | 冬瓜属、别名白瓜／枕瓜、白霜大瓠果
+第65辑 | 甜瓜 | tián guā | Cucumis melo | 黄瓜属补种、别名香瓜、《诗经》与《齐民要术》留痕
+第65辑 | 喷瓜 | pēn guā | Ecballium elaterium | 喷瓜属、新疆产、成熟喷射种子与果液
+第65辑 | 秋海棠 | qiū hǎi táng | Begonia grandis | 秋海棠属、APG IV 归葫芦目、不对称叶与 3 翅蒴果
+第65辑 | 四数木 | sì shù mù | Tetrameles nudiflora | 四数木属、单科单属单种、国家二级保护易危
