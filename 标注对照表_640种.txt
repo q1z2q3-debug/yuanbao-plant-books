@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–63 辑 · 630 种）
+《植物大世界》田字格标注对照表（1–64 辑 · 640 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -631,3 +631,13 @@
 第63辑 | 通脱木 | tōng tuō mù | Tetrapanax papyrifer | 通脱木属、茎髓称通草、与在册木通撞名
 第63辑 | 海桐 | hǎi tóng | Pittosporum tobira | 海桐花属、APG IV 归伞形目、与在册油桐撞名
 第63辑 | 鞘柄木 | qiào bǐng mù | Torricellia tiliifolia | 鞘柄木属、APG IV 归伞形目、别名叧里木／大接骨
+第64辑 | 曼陀罗 | màn tuó luó | Datura stramonium | 曼陀罗属、别名枫茄花／闹羊花、全株剧毒
+第64辑 | 矮牵牛 | ǎi qiān niú | Petunia hybrida | 碧冬茄属、中文正名碧冬茄、杂交种、主题库误记补位
+第64辑 | 酸浆 | suān jiāng | Physalis alkekengi | 酸浆属、正名 Alkekengi officinarum、主题库候选本辑落位
+第64辑 | 颠茄 | diān qié | Atropa belladonna | 颠茄属、原产欧洲、全株剧毒含阿托品
+第64辑 | 打碗花 | dǎ wǎn huā | Calystegia hederacea | 打碗花属、别名小旋花／喇叭花、全国常见杂草
+第64辑 | 菟丝子 | tù sī zǐ | Cuscuta chinensis | 菟丝子属、旧菟丝子科并入旋花科、寄生草本
+第64辑 | 月光花 | yuè guāng huā | Ipomoea alba | 番薯属补种、旧属 Calonyction、夜间开大白花
+第64辑 | 田基麻 | tián jī má | Hydrolea zeylanica | 田基麻属、APG IV 归茄目、别名假芹菜
+第64辑 | 楔瓣花 | xiē bàn huā | Sphenoclea zeylanica | 楔瓣花属、又名尖瓣花、APG IV 归茄目
+第64辑 | 瓶头梅 | píng tóu méi | Montinia caryophyllacea | 瓶头梅属、南非特有、APG IV 归茄目
