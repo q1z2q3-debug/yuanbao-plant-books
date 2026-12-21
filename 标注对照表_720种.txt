@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–71 辑 · 710 种）
+《植物大世界》田字格标注对照表（1–72 辑 · 720 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -711,3 +711,13 @@
 第71辑 | 冷蒿 | lěng hāo | Artemisia frigida | 蒿属在册属补种、与第 22 辑艾草同属不同种、典型草原小半灌木与退化指示种
 第71辑 | 小叶锦鸡儿 | xiǎo yè jǐn jī ér | Caragana microphylla | 锦鸡儿属、新增 1 属、豆科灌木层、固沙与草原灌丛化
 第71辑 | 山丹 | shān dān | Lilium pumilum | 百合属在册属补种、别名细叶百合与山丹花、草甸草原杂类草、鲜红反卷花被片
+第72辑 | 北极柳 | běi jí liǔ | Salix arctica | 柳属在册属补种、主题库第 37 辑点名落位、旧作杨柳目 Salicales、高山冻原小灌木
+第72辑 | 仙女木 | xiān nǚ mù | Dryas octopetala | 仙女木属、新增 1 属、主题库第 37 辑点名落位、8 瓣白花与羽状绢毛宿存花柱
+第72辑 | 岩高兰 | yán gāo lán | Empetrum nigrum | 岩高兰属、新增 1 属、主题库第 37 辑候选落位、FRPS 岩高兰科归无患子目、APG IV 并杜鹃花科
+第72辑 | 矮桦 | ǎi huá | Betula nana | 桦木属在册属补种、与第 50 辑白桦同属不同种、北极矮桦、FNA 与 eFloras 收载
+第72辑 | 北极罂粟 | běi jí yīng sù | Papaver radicatum | 罂粟属在册属补种、与第 42 辑虞美人同属不同种、北极罂粟组 Meconella、黄碗形花
+第72辑 | 对叶虎耳草 | duì yè hǔ ěr cǎo | Saxifraga oppositifolia | 虎耳草属、新增 1 属、新增 1 科（虎耳草科）、《中国植物志》正名挪威虎耳草、主题库候选之外按垫状补位
+第72辑 | 发草 | fā cǎo | Deschampsia cespitosa | 发草属、新增 1 属、旧作 Deschampsia caespitosa、名称已修订、全世界温寒地区
+第72辑 | 笃斯越橘 | dǔ sī yuè jú | Vaccinium uliginosum | 越桔属在册属补种、与第 49 辑越橘同属不同种、湿生越桔组、大兴安岭与长白山
+第72辑 | 四棱岩须 | sì léng yán xū | Cassiope tetragona | 岩须属、新增 1 属、Arctic white heather、4 列覆瓦叶、北极苔原标志矮灌
+第72辑 | 羊胡子草 | yáng hú zi cǎo | Eriophorum | 羊胡子草属、新增 1 属、莎草科在册科补种、FRPS 莎草目 Cyperales、APG IV 禾本目 Poales、白色绵絮状下位刚毛
