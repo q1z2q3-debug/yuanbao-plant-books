@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–69 辑 · 690 种）
+《植物大世界》田字格标注对照表（1–70 辑 · 700 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -691,3 +691,13 @@
 第69辑 | 千果榄仁 | qiān guǒ lǎn rén | Terminalia myriocarpa | 榄仁属、与在册第 48 辑榄仁树同属不同种、大板根一课
 第69辑 | 团花 | tuán huā | Neolamarckia cadamba | 团花属、茜草科新增属、著名速生树种、头状花序一课
 第69辑 | 番龙眼 | fān lóng yǎn | Pometia pinnata | 番龙眼属、无患子科新增属、偶数羽状复叶与假种皮一课
+第70辑 | 红树 | hóng shù | Rhizophora apiculata | 红树属、别名鸡笼答与五足驴、主题库第 35 辑点名落位、红树科开科
+第70辑 | 秋茄树 | qiū qié shù | Kandelia obovata | 秋茄树属、别名秋茄与水笔仔、主题库第 35 辑点名落位、旧作 Kandelia candel
+第70辑 | 木榄 | mù lǎn | Bruguiera gymnorrhiza | 木榄属、主题库第 35 辑点名落位、木榄属模式种、膝状呼吸根
+第70辑 | 红海兰 | hóng hǎi lán | Rhizophora stylosa | 红树属在册属补种、别名红海榄与鸡爪榄与厚皮、伞骨网状支柱根
+第70辑 | 海桑 | hǎi sāng | Sonneratia caseolaris | 海桑属、FRPS 独立海桑科今并千屈菜科、IUCN 近危 NT、笋状呼吸根
+第70辑 | 白骨壤 | bái gǔ rǎng | Avicennia marina | 海榄雌属、《中国植物志》正名海榄雌、FRPS 马鞭草科今归爵床科、指状气生根
+第70辑 | 桐花树 | tóng huā shù | Aegiceras corniculatum | 蜡烛果属、《中国植物志》正名蜡烛果、FRPS 紫金牛科今归并报春花科、弯角蒴果
+第70辑 | 老鼠簕 | lǎo shǔ lè | Acanthus ilicifolius | 老鼠簕属、爵床科在册科新增属、叶缘硬刺与白色下唇花冠
+第70辑 | 榄李 | lǎn lǐ | Lumnitzera racemosa | 榄李属、使君子科新增属、与在册榄仁树与千果榄仁同科不同属
+第70辑 | 厚藤 | hòu téng | Ipomoea pes-caprae | 番薯属在册属补种、别名马鞍藤与鲎藤、海岸沙地固沙
