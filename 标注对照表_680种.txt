@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–67 辑 · 670 种）
+《植物大世界》田字格标注对照表（1–68 辑 · 680 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -671,3 +671,13 @@
 第67辑 | 巨人柱 | jù rén zhù | Carnegiea gigantea | 巨人柱属、仙人掌科扩至 5 位、Saguaro、索诺兰沙漠
 第67辑 | 沙漠玫瑰 | shā mò méi guī | Adenium obesum | 天宝花属、夹竹桃科扩至 6 位、CAM 代谢、乳汁有毒
 第67辑 | 约书亚树 | yuē shū yà shù | Yucca brevifolia | 丝兰属、中文学名短叶丝兰、天门冬科扩至 14 位、莫哈韦沙漠
+第68辑 | 雪莲 | xuě lián | Saussurea involucrata | 风毛菊属、别名雪莲花与天山雪莲、主题库第 33 辑点名落位
+第68辑 | 红花绿绒蒿 | hóng huā lǜ róng hāo | Meconopsis punicea | 绿绒蒿属、国家二级保护、主题库第 33 辑「绿绒蒿」以本种落位
+第68辑 | 大花红景天 | dà huā hóng jǐng tiān | Rhodiola crenulata | 红景天属、国家二级保护濒危 EN、主题库第 33 辑「红景天」以本种落位
+第68辑 | 塔黄 | tǎ huáng | Rheum nobile | 大黄属、俗名高山大黄、温室植物、一生只开一次花
+第68辑 | 囊种草 | náng zhǒng cǎo | Thylacospermum caespitosum | 囊种草属、石竹科新增属、垫状植物一课
+第68辑 | 垫状点地梅 | diàn zhuàng diǎn dì méi | Androsace tapete | 点地梅属、报春花科新增属、垫状植物一课
+第68辑 | 梭砂贝母 | suō shā bèi mǔ | Fritillaria delavayi | 贝母属、国家二级保护易危 VU、本辑唯一单子叶、伪装色一课
+第68辑 | 水母雪兔子 | shuǐ mǔ xuě tù zǐ | Saussurea medusa | 风毛菊属雪兔子亚属、国家二级保护、与雪莲同属不同亚属
+第68辑 | 藏波罗花 | zàng bō luó huā | Incarvillea younghusbandii | 角蒿属、紫葳科新增属、无茎贴地开花
+第68辑 | 垫紫草 | diàn zǐ cǎo | Chionocharis hookeri | 垫紫草属、紫草科扩至 3 位、垫状植物一课
