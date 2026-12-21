@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–77 辑 · 770 种）
+《植物大世界》田字格标注对照表（1–78 辑 · 780 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -771,3 +771,13 @@
 第77辑 | 二色补血草 | èr sè bǔ xuè cǎo | Limonium bicolor | 补血草属在册属补种、与第 14 辑星辰花同属不同种、白花丹科在册科补种、石竹目、萼檐粉白花冠黄两色
 第77辑 | 碱菀 | jiǎn wǎn | Tripolium pannonicum | 碱菀属、新增 1 属、菊科在册科补种、单种属、旧作 Aster tripolium 曾列入紫菀属、海边湖滨沼泽盐碱地
 第77辑 | 大米草 | dà mǐ cǎo | Spartina anglica | 米草属、新增 1 属、禾本科在册科补种、《中国植物志》第 10(1) 卷图版 29、植物智正名 Sporobolus anglicus、海滨先锋植物
+第78辑 | 空气凤梨 | kōng qì fèng lí | Tillandsia | 铁兰属、新增 1 属、主题库第 43 辑点名落位、凤梨科在册科补种、与第 9 辑菠萝同科不同属、气生附生无土
+第78辑 | 松萝凤梨 | sōng luó fèng lí | Tillandsia usneoides | 铁兰属在册属补种、与本辑空气凤梨同属不同种、线叶松萝与老人须与西班牙苔藓、与第 31 辑松萝地衣同名异物
+第78辑 | 崖姜 | yá jiāng | Drynaria coronans | 槲蕨属、新增 1 属、水龙骨科在册科补种、旧作崖姜属 Pseudodrynaria coronans、鸟巢状高冠与腐殖质收集叶、俗名大碎补与肉碎补
+第78辑 | 骨碎补 | gǔ suì bǔ | Davallia trichomanoides | 骨碎补属、新增 1 属 1 科、骨碎补科 Davalliaceae 为 PPG I 水龙骨目独立科、植物智《中国植物志》收载、与药材骨碎补同名异物
+第78辑 | 抱石莲 | bào shí lián | Lemmaphyllum drymoglossoides | 伏石蕨属、新增 1 属、水龙骨科在册科补种、《中国植物志》第 6(2) 卷作骨牌蕨属 Lepidogrammitis、二型叶与圆形孢子囊群
+第78辑 | 石豆兰 | shí dòu lán | Bulbophyllum | 石豆兰属、新增 1 属、兰科在册科补种、《中国植物志》第 19 卷、假鳞茎如小豆、我国 98 种 3 变种
+第78辑 | 万代兰 | wàn dài lán | Vanda | 万代兰属、新增 1 属、兰科在册科补种、《中国植物志》第 19 卷指甲兰亚族、气生根与二列 V 形带状叶、方格斑纹花
+第78辑 | 昙花 | tán huā | Epiphyllum oxypetalum | 昙花属、新增 1 属、仙人掌科在册科补种、《中国植物志》第 52(1) 卷、叶状枝与夜间大白漏斗花、附生肉质灌木
+第78辑 | 球兰 | qiú lán | Hoya carnosa | 球兰属、新增 1 属、夹竹桃科在册科补种、《中国植物志》第 63 卷作萝藦科 Asclepiadaceae、APG IV 并入广义夹竹桃科、伞形星状花球
+第78辑 | 芒毛苣苔 | máng máo jù tái | Aeschynanthus | 芒毛苣苔属、新增 1 属、苦苣苔科在册科补种、《中国植物志》第 69 卷、与第 76 辑牛耳朵同科不同属、红色筒状花与二强雄蕊
