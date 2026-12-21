@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–65 辑 · 650 种）
+《植物大世界》田字格标注对照表（1–66 辑 · 660 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -651,3 +651,13 @@
 第65辑 | 喷瓜 | pēn guā | Ecballium elaterium | 喷瓜属、新疆产、成熟喷射种子与果液
 第65辑 | 秋海棠 | qiū hǎi táng | Begonia grandis | 秋海棠属、APG IV 归葫芦目、不对称叶与 3 翅蒴果
 第65辑 | 四数木 | sì shù mù | Tetrameles nudiflora | 四数木属、单科单属单种、国家二级保护易危
+第66辑 | 球根秋海棠 | qiú gēn qiū hǎi táng | Begonia × tuberhybrida | 秋海棠属补种、别名球根海棠／茶花海棠、主题库第 31 辑候选落位
+第66辑 | 堇菜 | jǐn cài | Viola verecunda | 堇菜属补种、主题库第 31 辑候选落位、堇菜属扩至 3 位
+第66辑 | 野麻 | yě má | Datisca cannabina | 野麻属、别名剃刀草／假大麻、APG IV 葫芦目第 4 科
+第66辑 | 马桑 | mǎ sāng | Coriaria nepalensis | 马桑属、全株含马桑内酯有毒、APG IV 葫芦目第 5 科
+第66辑 | 棒果木 | bàng guǒ mù | Corynocarpus laevigatus | 棒果木属、Karaka、种子含 karakin 极毒、APG IV 葫芦目第 6 科
+第66辑 | 异叶木 | yì yè mù | Anisophyllea laurina | 异叶木属、异叶木科又称四柱木科、APG IV 葫芦目第 7 科
+第66辑 | 豆生花 | dòu shēng huā | Pilostyles thurberi | 豆生花属、离花科又称无柄花科、全寄生内寄生、APG IV 葫芦目第 8 科
+第66辑 | 柽柳 | chēng liǔ | Tamarix chinensis | 柽柳属、别名红柳／三春柳、APG IV 归石竹目、旧堇菜目
+第66辑 | 金丝桃 | jīn sī táo | Hypericum monogynum | 金丝桃属、旧归藤黄科、APG IV 归金虎尾目、雄蕊 5 束
+第66辑 | 时钟花 | shí zhōng huā | Turnera ulmifolia | 时钟花属、旧时钟花科并入西番莲科、与在册西番莲同科
