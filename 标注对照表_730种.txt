@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–72 辑 · 720 种）
+《植物大世界》田字格标注对照表（1–73 辑 · 730 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -721,3 +721,13 @@
 第72辑 | 笃斯越橘 | dǔ sī yuè jú | Vaccinium uliginosum | 越桔属在册属补种、与第 49 辑越橘同属不同种、湿生越桔组、大兴安岭与长白山
 第72辑 | 四棱岩须 | sì léng yán xū | Cassiope tetragona | 岩须属、新增 1 属、Arctic white heather、4 列覆瓦叶、北极苔原标志矮灌
 第72辑 | 羊胡子草 | yáng hú zi cǎo | Eriophorum | 羊胡子草属、新增 1 属、莎草科在册科补种、FRPS 莎草目 Cyperales、APG IV 禾本目 Poales、白色绵絮状下位刚毛
+第73辑 | 箭竹 | jiàn zhú | Fargesia spathacea | 箭竹属、新增 1 属、主题库第 38 辑点名落位、竹亚科灌木状竹、模式种
+第73辑 | 方竹 | fāng zhú | Chimonobambusa quadrangularis | 寒竹属（方竹属）、新增 1 属、主题库第 38 辑点名落位、钝圆四棱形竿、笋期 10–12 月
+第73辑 | 佛肚竹 | fó dù zhú | Bambusa ventricosa | 簕竹属、新增 1 属、主题库第 38 辑点名落位、竿二型、畸形竿瓶状肿胀
+第73辑 | 紫竹 | zǐ zhú | Phyllostachys nigra | 刚竹属在册属补种、与在册第 1 辑竹子同属不同种、竿渐变为紫黑色、笋期 4 月下旬
+第73辑 | 孝顺竹 | xiào shùn zhú | Bambusa multiplex | 簕竹属本辑同属补种、与佛肚竹同属不同种、凤尾竹为其栽培型、笋期 6–9 月
+第73辑 | 箬竹 | ruò zhú | Indocalamus tessellatus | 箬竹属、新增 1 属、宽大叶片与方格状小横脉、灌木状竹、笋期 4–5 月
+第73辑 | 慈竹 | cí zhú | Neosinocalamus affinis | 慈竹属、新增 1 属、旧作 Sinocalamus affinis 与 Lingnania affinis、梢端下垂如钓丝、山字形鞘口
+第73辑 | 麻竹 | má zhú | Dendrocalamus latiflorus | 牡竹属在册属补种、与第 69 辑版纳甜龙竹同属不同种、旧作 Sinocalamus latiflorus、直径 15–30 厘米
+第73辑 | 泰竹 | tài zhú | Thyrsostachys siamensis | 泰竹属、新增 1 属、竿直丛密枝柔叶细、白色假小穗圆锥花序、模式标本采自泰国
+第73辑 | 苦竹 | kǔ zhú | Pleioblastus amarus | 大明竹属（苦竹属）、新增 1 属、紫红色叶舌、复轴混生、笋期 6 月
