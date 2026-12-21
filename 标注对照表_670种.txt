@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–66 辑 · 660 种）
+《植物大世界》田字格标注对照表（1–67 辑 · 670 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -661,3 +661,13 @@
 第66辑 | 柽柳 | chēng liǔ | Tamarix chinensis | 柽柳属、别名红柳／三春柳、APG IV 归石竹目、旧堇菜目
 第66辑 | 金丝桃 | jīn sī táo | Hypericum monogynum | 金丝桃属、旧归藤黄科、APG IV 归金虎尾目、雄蕊 5 束
 第66辑 | 时钟花 | shí zhōng huā | Turnera ulmifolia | 时钟花属、旧时钟花科并入西番莲科、与在册西番莲同科
+第67辑 | 骆驼刺 | luò tuó cì | Alhagi camelorum | 骆驼刺属、别名骆驼草、主题库第 32 辑点名落位
+第67辑 | 梭梭 | suō suō | Haloxylon ammodendron | 梭梭属、旧归藜科、国家二级保护、主题库第 32 辑点名落位
+第67辑 | 肉苁蓉 | ròu cōng róng | Cistanche deserticola | 肉苁蓉属、国家二级保护、寄生梭梭根、别名大芸
+第67辑 | 沙冬青 | shā dōng qīng | Ammopiptanthus mongolicus | 沙冬青属、国家二级保护易危 VU、荒漠唯一阔叶常绿灌木
+第67辑 | 胡杨 | hú yáng | Populus euphratica | 杨属、杨柳科扩至 2 位、异形叶与胡杨泪、荒漠河岸林
+第67辑 | 白刺 | bái cì | Nitraria tangutorum | 白刺属、白刺科新增科、FRPS 旧归蒺藜科、别名酸胖
+第67辑 | 生石花 | shēng shí huā | Lithops | 生石花属、番杏科新增科、约 40 种全属总称、活着的石头
+第67辑 | 巨人柱 | jù rén zhù | Carnegiea gigantea | 巨人柱属、仙人掌科扩至 5 位、Saguaro、索诺兰沙漠
+第67辑 | 沙漠玫瑰 | shā mò méi guī | Adenium obesum | 天宝花属、夹竹桃科扩至 6 位、CAM 代谢、乳汁有毒
+第67辑 | 约书亚树 | yuē shū yà shù | Yucca brevifolia | 丝兰属、中文学名短叶丝兰、天门冬科扩至 14 位、莫哈韦沙漠
