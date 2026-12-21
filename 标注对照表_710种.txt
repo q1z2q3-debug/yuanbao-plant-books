@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–70 辑 · 700 种）
+《植物大世界》田字格标注对照表（1–71 辑 · 710 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -701,3 +701,13 @@
 第70辑 | 老鼠簕 | lǎo shǔ lè | Acanthus ilicifolius | 老鼠簕属、爵床科在册科新增属、叶缘硬刺与白色下唇花冠
 第70辑 | 榄李 | lǎn lǐ | Lumnitzera racemosa | 榄李属、使君子科新增属、与在册榄仁树与千果榄仁同科不同属
 第70辑 | 厚藤 | hòu téng | Ipomoea pes-caprae | 番薯属在册属补种、别名马鞍藤与鲎藤、海岸沙地固沙
+第71辑 | 针茅 | zhēn máo | Stipa capillata | 针茅属、主题库第 36 辑点名落位、新增 1 属、两回膝曲长芒
+第71辑 | 克氏针茅 | kè shì zhēn máo | Stipa krylovii | 针茅属同属补种、又名西北针茅、亦作 Stipa sareptana var. krylovii、主题库第 36 辑点名落位
+第71辑 | 羊草 | yáng cǎo | Leymus chinensis | 赖草属、主题库第 36 辑点名落位、新增 1 属、旧作 Aneurolepidium chinense、根茎型克隆植物
+第71辑 | 冰草 | bīng cǎo | Agropyron cristatum | 冰草属、主题库第 36 辑候选落位、新增 1 属、篦齿状穗状花序
+第71辑 | 披碱草 | pī jiǎn cǎo | Elymus dahuricus | 披碱草属、主题库第 36 辑候选落位、新增 1 属、异名 Clinelymus dahuricus
+第71辑 | 芨芨草 | jī jī cǎo | Achnatherum splendens | 羽茅属、新增 1 属、旧作 Stipa splendens、今正名亦作 Neotrinia splendens、盐化草甸大密丛
+第71辑 | 无芒雀麦 | wú máng què mài | Bromus inermis | 雀麦属在册属补种、与第 37 辑雀麦同属不同种、异名 Bromopsis inermis、林缘草甸优势种
+第71辑 | 冷蒿 | lěng hāo | Artemisia frigida | 蒿属在册属补种、与第 22 辑艾草同属不同种、典型草原小半灌木与退化指示种
+第71辑 | 小叶锦鸡儿 | xiǎo yè jǐn jī ér | Caragana microphylla | 锦鸡儿属、新增 1 属、豆科灌木层、固沙与草原灌丛化
+第71辑 | 山丹 | shān dān | Lilium pumilum | 百合属在册属补种、别名细叶百合与山丹花、草甸草原杂类草、鲜红反卷花被片
