@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–85 辑 · 850 种）
+《植物大世界》植物图谱·专业分类总表（1–86 辑 · 860 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -853,3 +853,13 @@
 848 | 第85辑·8 | 酒椰 | jiǔ yē | Raphia vinifera | 酒椰属、新增 1 属、棕榈科在册科内新属、羽片两列与覆瓦状鳞片果、非在册槟榔与油棕 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Raphia | 全档 | 
 849 | 第85辑·9 | 香桃木 | xiāng táo mù | Myrtus communis | 香桃木属、新增 1 属、桃金娘科在册科内新属、果顶 5 齿宿萼、油点叶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Myrtus | 全档 | 
 850 | 第85辑·10 | 多香果 | duō xiāng guǒ | Pimenta dioica | 多香果属、新增 1 属、桃金娘科在册科内新属、白 4 瓣花与 4 齿宿萼、别名众香子与牙买加胡椒 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Pimenta | 全档 | 
+851 | 第86辑·1 | 漆树 | qī shù | Toxicodendron vernicifluum | 漆树属、新增 1 属、漆树科在册科内新属、正名漆树、俗名生漆树与山漆与大木漆、旧作 Rhus verniciflua | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 漆树科 | Toxicodendron | 全档 | 
+852 | 第86辑·2 | 野漆 | yě qī | Toxicodendron succedaneum | 漆树属在册属补种、与漆树同属不同种、别名野漆树与日本漆树、果外果皮含蜡 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 漆树科 | Toxicodendron | 全档 | 
+853 | 第86辑·3 | 黄栌 | huáng lú | Cotinus coggygria | 黄栌属、新增 1 属、漆树科在册科内新属、花后不育花花梗伸长成羽毛状细丝 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 漆树科 | Cotinus | 全档 | 
+854 | 第86辑·4 | 黄檗 | huáng bò | Phellodendron amurense | 黄檗属、新增 1 属、芸香科在册科内新属、别名黄柏与关黄柏、木栓层发达内皮鲜黄 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 芸香科 | Phellodendron | 全档 | 
+855 | 第86辑·5 | 巴西棕榈 | bā xī zōng lǘ | Copernicia prunifera | 蜡棕属、新增 1 属、棕榈科在册科内新属、别名蜡棕榈与卡那巴棕、叶面蜡被 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Copernicia | 全档 | 
+856 | 第86辑·6 | 小烛树 | xiǎo zhú shù | Euphorbia antisyphilitica | 大戟属在册属补种、与在册一品红／续随子／泽漆／虎刺梅／光棍树同属不同种、茎表硬质蜡被 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 大戟科 | Euphorbia | 全档 | 
+857 | 第86辑·7 | 紫铆 | zǐ mǎo | Butea monosperma | 紫铆属、新增 1 属、豆科在册科内新属、别名紫矿与胶虫树、紫胶虫主要寄主之一 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Butea | 全档 | 
+858 | 第86辑·8 | 阿拉伯金合欢 | ā lā bó jīn hé huān | Vachellia nilotica | 金合欢属、新增 1 属、豆科在册科内新属、旧作 Acacia nilotica、托叶刺与念珠状荚果 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Vachellia | 全档 | 
+859 | 第86辑·9 | 羯布罗香 | jié bù luó xiāng | Dipterocarpus turbinatus | 龙脑香属、新增 1 属、龙脑香科在册科内新属、果具 2 枚长翅状宿存萼裂片 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 龙脑香科 | Dipterocarpus | 全档 | 
+860 | 第86辑·10 | 娑罗双 | suō luó shuāng | Shorea robusta | 娑罗双属、新增 1 属、龙脑香科在册科内新属、别名娑罗树与柳安、果具 5 枚不等长匙形翅状宿萼 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 龙脑香科 | Shorea | 全档 | 
