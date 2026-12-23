@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–84 辑 · 840 种）
+《植物大世界》植物图谱·专业分类总表（1–85 辑 · 850 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -843,3 +843,13 @@
 838 | 第84辑·8 | 广藿香 | guǎng huò xiāng | Pogostemon cablin | 刺蕊草属、新增 1 属、唇形科在册科内新属、别名藿香与枝香、叶皱被毛 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Pogostemon | 全档 | 
 839 | 第84辑·9 | 岩兰草 | yán lán cǎo | Chrysopogon zizanioides | 金须茅属、新增 1 属、禾本科在册科内新属、别名香根草与岩兰、根有香气但不挖根 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Chrysopogon | 全档 | 
 840 | 第84辑·10 | 玫瑰草 | méi guī cǎo | Cymbopogon martini | 香茅属在册属补种、与在册香茅 C. citratus 同属不同种、别名掌玫草与棕榈玫瑰草 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Cymbopogon | 全档 | 
+841 | 第85辑·1 | 龙舌兰 | lóng shé lán | Agave tequilana | 蓝色龙舌兰、龙舌兰属在册属补种、与在册剑麻 A. sisalana 同属不同种、主题库第 50 辑点名落位 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Agave | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+842 | 第85辑·2 | 杜松 | dù sōng | Juniperus communis | 刺柏属、新增 1 属、柏科在册科内新属、球果浆果状俗称杜松子、非松科 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 柏科 | Juniperus | 全档 | 旧杉科并入柏科；落羽杉／水杉／巨杉／侧柏均在此
+843 | 第85辑·3 | 西洋接骨木 | xī yáng jiē gǔ mù | Sambucus nigra | 接骨木属、新增 1 属、忍冬科在册科内新属、川续断目、旧五福花科口径并列 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 川续断目 Dipsacales | 忍冬科 | Sambucus | 全档 | 
+844 | 第85辑·4 | 苦艾 | kǔ ài | Artemisia absinthium | 蒿属在册属补种、与在册艾草 A. argyi 同属不同种、别名洋艾与苦蒿 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Artemisia | 全档 | 菊类
+845 | 第85辑·5 | 茴芹 | huí qín | Pimpinella anisum | 茴芹属、新增 1 属、伞形科在册科内新属、非在册小茴香（茴香属）、双悬果 5 棱 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 伞形目 Apiales | 伞形科 | Pimpinella | 全档 | 
+846 | 第85辑·6 | 黑茶藨子 | hēi chá biāo zǐ | Ribes nigrum | 茶藨子属、新增 1 属、虎耳草科在册科内新属、别名黑加仑与黑穗醋栗、旧茶藨子科口径并列 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 虎耳草目 Saxifragales | 虎耳草科 | Ribes | 全档 | APG IV 将旧茶藨子科 Grossulariaceae 并入广义虎耳草科，两种口径并列注明；第 85 辑新增属，与在册第 76 辑虎耳草、独根草同目同科不同属
+847 | 第85辑·7 | 覆盆子 | fù pén zǐ | Rubus idaeus | 悬钩子属、新增 1 属、蔷薇科在册科内新属、聚合果采后留中空果托、别名树莓 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Rubus | 全档 | 蔷薇类·豆类
+848 | 第85辑·8 | 酒椰 | jiǔ yē | Raphia vinifera | 酒椰属、新增 1 属、棕榈科在册科内新属、羽片两列与覆瓦状鳞片果、非在册槟榔与油棕 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Raphia | 全档 | 
+849 | 第85辑·9 | 香桃木 | xiāng táo mù | Myrtus communis | 香桃木属、新增 1 属、桃金娘科在册科内新属、果顶 5 齿宿萼、油点叶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Myrtus | 全档 | 
+850 | 第85辑·10 | 多香果 | duō xiāng guǒ | Pimenta dioica | 多香果属、新增 1 属、桃金娘科在册科内新属、白 4 瓣花与 4 齿宿萼、别名众香子与牙买加胡椒 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 桃金娘目 Myrtales | 桃金娘科 | Pimenta | 全档 | 
