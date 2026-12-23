@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–87 辑 · 870 种）
+《植物大世界》植物图谱·专业分类总表（1–88 辑 · 880 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -873,3 +873,13 @@
 868 | 第87辑·8 | 星苹果 | xīng píng guǒ | Chrysophyllum cainito | 金叶树属、新增 1 属、山榄科在册科内新属、别名牛奶果与星状果、叶背金褐绢毛 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山榄科 | Chrysophyllum | 全档 | 第 49 辑新增科
 869 | 第87辑·9 | 无花果 | wú huā guǒ | Ficus carica | 榕属在册属补种、与印度榕及在册榕树／高山榕同属不同种、隐头花序梨形具果目 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 桑科 | Ficus | 全档 | 
 870 | 第87辑·10 | 牛角瓜 | niú jiǎo guā | Calotropis gigantea | 牛角瓜属、新增 1 属、夹竹桃科在册科内新属、旧萝藦科并入夹竹桃科、副花冠与合蕊柱、白色绢质种毛 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 夹竹桃科 | Calotropis | 全档 | 
+871 | 第88辑·1 | 蔺草 | lìn cǎo | Juncus effusus | 灯心草属、新增 1 属、灯心草科为第 88 辑新增科、别名灯心草与席草与蔺、主题库第 53 辑点名落位 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 灯心草科 | Juncus | 全档 | 第 88 辑新增科；旧作灯心草目 Juncales 或归百合目，APG IV 并入禾本目
+872 | 第88辑·2 | 水烛 | shuǐ zhú | Typha angustifolia | 香蒲属在册属补种、与在册第 84 辑香蒲 Typha orientalis 同属不同种、别名蒲草与水蜡烛与狭叶香蒲、主题库「蒲草」同属替换落位 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 香蒲科 | Typha | 全档 | 旧香蒲科独立目，APG IV 并入禾本目
+873 | 第88辑·3 | 水葱 | shuǐ cōng | Schoenoplectus tabernaemontani | 水葱属、新增 1 属、莎草科在册科内新属、旧作 Scirpus tabernaemontani 或 Scirpus validus、秆内海绵状横隔 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 莎草科 | Schoenoplectus | 全档 | 
+874 | 第88辑·4 | 荻 | dí | Miscanthus sacchariflorus | 芒属在册属补种、与在册芒 Miscanthus sinensis 同属不同种、具横走根状茎、孪生小穗均无芒或极短芒 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Miscanthus | 全档 | 
+875 | 第88辑·5 | 龙须草 | lóng xū cǎo | Eulaliopsis binata | 拟金茅属、新增 1 属、禾本科在册科内新属、别名拟金茅与蓑草与羊草（异物同名）、基部宿存叶鞘 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Eulaliopsis | 全档 | 
+876 | 第88辑·6 | 白藤 | bái téng | Calamus tetradactylus | 省藤属在册属补种、与在册第 69 辑单叶省藤 Calamus simplicifolius 同属不同种、主题库「藤条」泛称同属替换落位 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Calamus | 全档 | 
+877 | 第88辑·7 | 黄藤 | huáng téng | Daemonorops margaritae | 黄藤属在册属补种、与在册血竭 Daemonorops draco（麒麟竭）同属不同种、叶鞘环状红褐硬刺带 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Daemonorops | 全档 | 
+878 | 第88辑·8 | 蒲葵 | pú kuí | Livistona chinensis | 蒲葵属、新增 1 属、棕榈科在册科内新属、叶柄两侧黑褐短刺、裂片先端明显下垂 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Livistona | 全档 | 
+879 | 第88辑·9 | 棕榈 | zōng lǘ | Trachycarpus fortunei | 棕榈属、新增 1 属、棕榈科在册科内新属、别名棕树与唐棕、茎被黑褐网状棕皮纤维 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Trachycarpus | 全档 | 
+880 | 第88辑·10 | 杞柳 | qǐ liǔ | Salix integra | 柳属在册属补种、与在册垂柳 Salix babylonica 和北极柳 Salix arctica 同属不同种、枝条细长柔韧、柔荑花序先叶开放 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 杨柳科 | Salix | 全档 | 

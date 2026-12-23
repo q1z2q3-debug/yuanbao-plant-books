@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–87 辑 · 870 种）
+《植物大世界》田字格标注对照表（1–88 辑 · 880 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -871,3 +871,13 @@
 第87辑 | 星苹果 | xīng píng guǒ | Chrysophyllum cainito | 金叶树属、新增 1 属、山榄科在册科内新属、别名牛奶果与星状果、叶背金褐绢毛
 第87辑 | 无花果 | wú huā guǒ | Ficus carica | 榕属在册属补种、与印度榕及在册榕树／高山榕同属不同种、隐头花序梨形具果目
 第87辑 | 牛角瓜 | niú jiǎo guā | Calotropis gigantea | 牛角瓜属、新增 1 属、夹竹桃科在册科内新属、旧萝藦科并入夹竹桃科、副花冠与合蕊柱、白色绢质种毛
+第88辑 | 蔺草 | lìn cǎo | Juncus effusus | 灯心草属、新增 1 属、灯心草科为第 88 辑新增科、别名灯心草与席草与蔺、主题库第 53 辑点名落位
+第88辑 | 水烛 | shuǐ zhú | Typha angustifolia | 香蒲属在册属补种、与在册第 84 辑香蒲 Typha orientalis 同属不同种、别名蒲草与水蜡烛与狭叶香蒲、主题库「蒲草」同属替换落位
+第88辑 | 水葱 | shuǐ cōng | Schoenoplectus tabernaemontani | 水葱属、新增 1 属、莎草科在册科内新属、旧作 Scirpus tabernaemontani 或 Scirpus validus、秆内海绵状横隔
+第88辑 | 荻 | dí | Miscanthus sacchariflorus | 芒属在册属补种、与在册芒 Miscanthus sinensis 同属不同种、具横走根状茎、孪生小穗均无芒或极短芒
+第88辑 | 龙须草 | lóng xū cǎo | Eulaliopsis binata | 拟金茅属、新增 1 属、禾本科在册科内新属、别名拟金茅与蓑草与羊草（异物同名）、基部宿存叶鞘
+第88辑 | 白藤 | bái téng | Calamus tetradactylus | 省藤属在册属补种、与在册第 69 辑单叶省藤 Calamus simplicifolius 同属不同种、主题库「藤条」泛称同属替换落位
+第88辑 | 黄藤 | huáng téng | Daemonorops margaritae | 黄藤属在册属补种、与在册血竭 Daemonorops draco（麒麟竭）同属不同种、叶鞘环状红褐硬刺带
+第88辑 | 蒲葵 | pú kuí | Livistona chinensis | 蒲葵属、新增 1 属、棕榈科在册科内新属、叶柄两侧黑褐短刺、裂片先端明显下垂
+第88辑 | 棕榈 | zōng lǘ | Trachycarpus fortunei | 棕榈属、新增 1 属、棕榈科在册科内新属、别名棕树与唐棕、茎被黑褐网状棕皮纤维
+第88辑 | 杞柳 | qǐ liǔ | Salix integra | 柳属在册属补种、与在册垂柳 Salix babylonica 和北极柳 Salix arctica 同属不同种、枝条细长柔韧、柔荑花序先叶开放
