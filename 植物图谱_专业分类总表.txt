@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–86 辑 · 860 种）
+《植物大世界》植物图谱·专业分类总表（1–87 辑 · 870 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -863,3 +863,13 @@
 858 | 第86辑·8 | 阿拉伯金合欢 | ā lā bó jīn hé huān | Vachellia nilotica | 金合欢属、新增 1 属、豆科在册科内新属、旧作 Acacia nilotica、托叶刺与念珠状荚果 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Vachellia | 全档 | 
 859 | 第86辑·9 | 羯布罗香 | jié bù luó xiāng | Dipterocarpus turbinatus | 龙脑香属、新增 1 属、龙脑香科在册科内新属、果具 2 枚长翅状宿存萼裂片 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 龙脑香科 | Dipterocarpus | 全档 | 
 860 | 第86辑·10 | 娑罗双 | suō luó shuāng | Shorea robusta | 娑罗双属、新增 1 属、龙脑香科在册科内新属、别名娑罗树与柳安、果具 5 枚不等长匙形翅状宿萼 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 龙脑香科 | Shorea | 全档 | 
+861 | 第87辑·1 | 印度榕 | yìn dù róng | Ficus elastica | 榕属在册属补种、与在册榕树 F. microcarpa 和高山榕 F. altissima 同属不同种、别名橡皮树与印度橡皮树、主题库第 52 辑候选落位 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 桑科 | Ficus | 全档 | 
+862 | 第87辑·2 | 银胶菊 | yín jiāo jú | Parthenium argentatum | 银胶菊属、新增 1 属、菊科在册科内新属、别名银叶菊（易与园艺银叶菊混淆）、guayule 橡胶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Parthenium | 全档 | 菊类
+863 | 第87辑·3 | 橡胶草 | xiàng jiāo cǎo | Taraxacum kok-saghyz | 蒲公英属在册属补种、与在册蒲公英 Taraxacum 同属不同种、别名俄罗斯蒲公英与哈萨克蒲公英、根部产胶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Taraxacum | 全档 | 菊类
+864 | 第87辑·4 | 古塔波胶树 | gǔ tǎ bō jiāo shù | Palaquium gutta | 胶木属、新增 1 属、山榄科在册科内新属、别名古塔胶树与胶木、gutta-percha 反式聚异戊二烯 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山榄科 | Palaquium | 全档 | 第 49 辑新增科
+865 | 第87辑·5 | 糖胶树 | táng jiāo shù | Alstonia scholaris | 鸡骨常山属、新增 1 属、夹竹桃科在册科内新属、别名灯架树与面条树与黑板树、名带「胶」却不产商品胶 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 夹竹桃科 | Alstonia | 全档 | 
+866 | 第87辑·6 | 花皮胶藤 | huā pí jiāo téng | Ecdysanthera utilis | 花皮胶藤属、新增 1 属、夹竹桃科在册科内新属、别名乳藤与杜仲藤（易与另属杜仲藤混淆）、木质藤本产橡胶乳汁 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 夹竹桃科 | Ecdysanthera | 全档 | 
+867 | 第87辑·7 | 白屈菜 | bái qū cài | Chelidonium majus | 白屈菜属、新增 1 属、罂粟科在册科内新属、别名山黄连与断肠草（多物同名）、黄色乳汁 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 罂粟科 | Chelidonium | 全档 | APG IV 含旧紫堇科／荷包牡丹科；第 42 辑新增科
+868 | 第87辑·8 | 星苹果 | xīng píng guǒ | Chrysophyllum cainito | 金叶树属、新增 1 属、山榄科在册科内新属、别名牛奶果与星状果、叶背金褐绢毛 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 山榄科 | Chrysophyllum | 全档 | 第 49 辑新增科
+869 | 第87辑·9 | 无花果 | wú huā guǒ | Ficus carica | 榕属在册属补种、与印度榕及在册榕树／高山榕同属不同种、隐头花序梨形具果目 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 桑科 | Ficus | 全档 | 
+870 | 第87辑·10 | 牛角瓜 | niú jiǎo guā | Calotropis gigantea | 牛角瓜属、新增 1 属、夹竹桃科在册科内新属、旧萝藦科并入夹竹桃科、副花冠与合蕊柱、白色绢质种毛 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 夹竹桃科 | Calotropis | 全档 | 

@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–86 辑 · 860 种）
+《植物大世界》田字格标注对照表（1–87 辑 · 870 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -861,3 +861,13 @@
 第86辑 | 阿拉伯金合欢 | ā lā bó jīn hé huān | Vachellia nilotica | 金合欢属、新增 1 属、豆科在册科内新属、旧作 Acacia nilotica、托叶刺与念珠状荚果
 第86辑 | 羯布罗香 | jié bù luó xiāng | Dipterocarpus turbinatus | 龙脑香属、新增 1 属、龙脑香科在册科内新属、果具 2 枚长翅状宿存萼裂片
 第86辑 | 娑罗双 | suō luó shuāng | Shorea robusta | 娑罗双属、新增 1 属、龙脑香科在册科内新属、别名娑罗树与柳安、果具 5 枚不等长匙形翅状宿萼
+第87辑 | 印度榕 | yìn dù róng | Ficus elastica | 榕属在册属补种、与在册榕树 F. microcarpa 和高山榕 F. altissima 同属不同种、别名橡皮树与印度橡皮树、主题库第 52 辑候选落位
+第87辑 | 银胶菊 | yín jiāo jú | Parthenium argentatum | 银胶菊属、新增 1 属、菊科在册科内新属、别名银叶菊（易与园艺银叶菊混淆）、guayule 橡胶
+第87辑 | 橡胶草 | xiàng jiāo cǎo | Taraxacum kok-saghyz | 蒲公英属在册属补种、与在册蒲公英 Taraxacum 同属不同种、别名俄罗斯蒲公英与哈萨克蒲公英、根部产胶
+第87辑 | 古塔波胶树 | gǔ tǎ bō jiāo shù | Palaquium gutta | 胶木属、新增 1 属、山榄科在册科内新属、别名古塔胶树与胶木、gutta-percha 反式聚异戊二烯
+第87辑 | 糖胶树 | táng jiāo shù | Alstonia scholaris | 鸡骨常山属、新增 1 属、夹竹桃科在册科内新属、别名灯架树与面条树与黑板树、名带「胶」却不产商品胶
+第87辑 | 花皮胶藤 | huā pí jiāo téng | Ecdysanthera utilis | 花皮胶藤属、新增 1 属、夹竹桃科在册科内新属、别名乳藤与杜仲藤（易与另属杜仲藤混淆）、木质藤本产橡胶乳汁
+第87辑 | 白屈菜 | bái qū cài | Chelidonium majus | 白屈菜属、新增 1 属、罂粟科在册科内新属、别名山黄连与断肠草（多物同名）、黄色乳汁
+第87辑 | 星苹果 | xīng píng guǒ | Chrysophyllum cainito | 金叶树属、新增 1 属、山榄科在册科内新属、别名牛奶果与星状果、叶背金褐绢毛
+第87辑 | 无花果 | wú huā guǒ | Ficus carica | 榕属在册属补种、与印度榕及在册榕树／高山榕同属不同种、隐头花序梨形具果目
+第87辑 | 牛角瓜 | niú jiǎo guā | Calotropis gigantea | 牛角瓜属、新增 1 属、夹竹桃科在册科内新属、旧萝藦科并入夹竹桃科、副花冠与合蕊柱、白色绢质种毛
