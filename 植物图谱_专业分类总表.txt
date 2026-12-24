@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–90 辑 · 900 种）
+《植物大世界》植物图谱·专业分类总表（1–91 辑 · 910 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -903,3 +903,13 @@
 898 | 第90辑·8 | 对节白蜡 | duì jié bái là | Fraxinus hupehensis（湖北梣） | 梣属在册属补种、与在册白蜡树 Fraxinus chinensis 同属不同种、别名湖北梣与对节树、对生节与单翅果 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 木犀科 | Fraxinus | 全档 | 亦写木樨科
 899 | 第90辑·9 | 平枝栒子 | píng zhī xún zǐ | Cotoneaster horizontalis | 栒子属、新增 1 属、蔷薇科在册科内新属、别名铺地蜈蚣与矮红子、鱼骨状二列小枝 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Cotoneaster | 全档 | 蔷薇类·豆类
 900 | 第90辑·10 | 老鸦柿 | lǎo yā shì | Diospyros rhombifolia | 柿属在册属补种、与在册柿及本辑金弹子同属不同种、别名野柿子与山柿、菱形叶与十字宿萼 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 柿科 | Diospyros | 全档 | 
+901 | 第91辑·1 | 银柳 | yín liǔ | Salix argyracea（银芽柳／棉花柳口径并列） | 柳属在册属补种、与在册垂柳、北极柳、杞柳及第 88 辑杞柳同属不同种、主题库第 56 辑候选落位 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 杨柳科 | Salix | 全档 | 
+902 | 第91辑·2 | 蟹爪兰 | xiè zhǎo lán | Schlumbergera × buckleyi（S. truncata 近缘口径并列） | 蟹爪兰属、新增 1 属、仙人掌科在册科内新属、主题库「已在册」误记补收、不计点名落位 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 仙人掌科 | Schlumbergera | 全档 | 
+903 | 第91辑·3 | 金橘 | jīn jú | Citrus japonica（旧 Fortunella margarita 金柑口径并列） | 柑橘属在册属补种、与在册橘子 Citrus reticulata 及佛手柑 Citrus bergamia 同属不同种、旧金柑属并入柑橘属口径并列注明 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 芸香科 | Citrus | 全档 | 
+904 | 第91辑·4 | 佛手 | fó shǒu | Citrus medica var. sarcodactylis（香橼变种） | 柑橘属在册属补种、与在册佛手柑 Citrus bergamia 同属不同种、别名佛手柑与五指橘（名物两口径并列） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 无患子目 Sapindales | 芸香科 | Citrus | 全档 | 
+905 | 第91辑·5 | 朱砂根 | zhū shā gēn | Ardisia crenata（旧紫金牛科 Myrsinaceae 口径并列） | 紫金牛属在册属补种、与在册紫金牛 Ardisia japonica 同属不同种、别名富贵籽与黄金万两、叶缘黑色腺点 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 报春花科 | Ardisia | 全档 | 第 49 辑新增科；旧紫金牛科 Myrsinaceae 并入
+906 | 第91辑·6 | 珊瑚樱 | shān hú yīng | Solanum pseudocapsicum（冬珊瑚／珊瑚豆口径并列） | 茄属在册属补种、与在册番茄、马铃薯、茄子同属不同种、别名冬珊瑚与珊瑚豆、聚药雄蕊 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 茄目 Solanales | 茄科 | Solanum | 全档 | 
+907 | 第91辑·7 | 大花蕙兰 | dà huā huì lán | Cymbidium 杂交品种群（虎头兰等亲本口径并列） | 兰属在册属补种、与在册春兰、蕙兰、建兰、墨兰同属不同种级群、杂交品种群不占种级 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 兰科 | Cymbidium | 全档 | 
+908 | 第91辑·8 | 果子蔓 | guǒ zǐ màn | Guzmania lingulata（火炬凤梨／果子蔓属园艺杂交群口径并列） | 果子蔓属、新增 1 属、凤梨科在册科内新属、别名火炬凤梨与擎天凤梨、莲座蓄水筒与红色苞片 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 凤梨科 | Guzmania | 全档 | 
+909 | 第91辑·9 | 金钱树 | jīn qián shù | Zamioculcas zamiifolia（雪铁芋口径并列） | 雪铁芋属、新增 1 属、天南星科在册科内新属、别名雪铁芋与泽米叶天南星、奇数羽状复叶与肉质叶柄 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Zamioculcas | 全档 | 浮萍亚科（旧浮萍科）并入
+910 | 第91辑·10 | 瑞香 | ruì xiāng | Daphne odora（金边瑞香栽培型口径并列） | 瑞香属、新增 1 属、瑞香科在册科内新属、别名睡香与风流树、无花瓣筒状 4 裂花被与 8 枚内藏雄蕊 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 瑞香科 | Daphne | 全档 | 沉香属
