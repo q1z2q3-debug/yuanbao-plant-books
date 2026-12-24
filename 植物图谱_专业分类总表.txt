@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–89 辑 · 890 种）
+《植物大世界》植物图谱·专业分类总表（1–90 辑 · 900 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -893,3 +893,13 @@
 888 | 第89辑·8 | 嘉兰 | jiā lán | Gloriosa superba | 嘉兰属、新增 1 属、百合科在册科内新属、别名火焰百合与蔓生百合、叶尖卷须攀援与反卷花被 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 百合目 Liliales | 百合科 | Gloriosa | 全档 | 
 889 | 第89辑·9 | 大岩桐 | dà yán tóng | Sinningia speciosa（旧作 Gloxinia speciosa） | 大岩桐属、新增 1 属、苦苣苔科在册科内新属、别名落雪泥、扁圆块茎与天鹅绒钟状花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 苦苣苔科 | Sinningia | 全档 | 在册科；牛耳朵、芒毛苣苔已按 SPECIES 条目落位，此条补齐科级映射
 890 | 第89辑·10 | 五彩芋 | wǔ cǎi yù | Caladium bicolor | 五彩芋属、新增 1 属、天南星科在册科内新属、别名花叶芋与彩叶芋、盾状叶柄与彩色斑块 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Caladium | 全档 | 浮萍亚科（旧浮萍科）并入
+891 | 第90辑·1 | 榔榆 | láng yú | Ulmus parvifolia | 榆属在册属补种、与在册榆树 Ulmus pumila 同属不同种、别名小叶榆与秋榆、主题库第 55 辑点名落位 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 榆科 | Ulmus | 全档 | 
+892 | 第90辑·2 | 雀梅 | què méi | Sageretia theezans | 雀梅藤属、新增 1 属、鼠李科在册科内新属、别名雀梅藤与酸色子、主题库第 55 辑点名落位 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 鼠李科 | Sageretia | 全档 | 
+893 | 第90辑·3 | 黑松 | hēi sōng | Pinus thunbergii | 松属在册属补种、与在册松树 Pinus 属级条目及马尾松、雪松同科不同属、冬芽灰白与 2 针一束 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 松科 | Pinus | 全档 | 
+894 | 第90辑·4 | 真柏 | zhēn bǎi | Juniperus chinensis var. sargentii（旧 Sabina chinensis var. sargentii 口径并列） | 刺柏属在册属补种、与在册杜松 Juniperus communis 同属不同种、别名偃柏与铺地柏近似型、二型叶 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 柏科 | Juniperus | 全档 | 旧杉科并入柏科；落羽杉／水杉／巨杉／侧柏均在此
+895 | 第90辑·5 | 福建茶 | fú jiàn chá | Carmona microphylla（旧 Ehretia microphylla 口径并列） | 基及树属、新增 1 属、紫草科在册科内新属、别名基及树与猫仔树、小叶集生短枝 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 紫草目 Boraginales | 紫草科 | Carmona | 全档 | APG IV 未定目，常用 Boraginales
+896 | 第90辑·6 | 三角梅 | sān jiǎo méi | Bougainvillea glabra（亦作 B. spectabilis 近缘种口径并列） | 叶子花属、新增 1 属、紫茉莉科为第 90 辑新增科、别名叶子花与贺春红、3 枚紫红苞片 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 紫茉莉科 | Bougainvillea | 全档 | 第 90 辑新增科；旧紫茉莉目 Nyctaginales 并入石竹目；苞片 3 枚呈三角状常误作花瓣
+897 | 第90辑·7 | 金弹子 | jīn dàn zǐ | Diospyros armata（D. cathayensis 近缘口径并列） | 柿属在册属补种、与在册柿 Diospyros kaki 同属不同种、别名乌柿与瓶兰花、宿存 4 裂大萼 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 柿科 | Diospyros | 全档 | 
+898 | 第90辑·8 | 对节白蜡 | duì jié bái là | Fraxinus hupehensis（湖北梣） | 梣属在册属补种、与在册白蜡树 Fraxinus chinensis 同属不同种、别名湖北梣与对节树、对生节与单翅果 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 木犀科 | Fraxinus | 全档 | 亦写木樨科
+899 | 第90辑·9 | 平枝栒子 | píng zhī xún zǐ | Cotoneaster horizontalis | 栒子属、新增 1 属、蔷薇科在册科内新属、别名铺地蜈蚣与矮红子、鱼骨状二列小枝 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Cotoneaster | 全档 | 蔷薇类·豆类
+900 | 第90辑·10 | 老鸦柿 | lǎo yā shì | Diospyros rhombifolia | 柿属在册属补种、与在册柿及本辑金弹子同属不同种、别名野柿子与山柿、菱形叶与十字宿萼 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 柿科 | Diospyros | 全档 | 
