@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–88 辑 · 880 种）
+《植物大世界》田字格标注对照表（1–89 辑 · 890 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -881,3 +881,13 @@
 第88辑 | 蒲葵 | pú kuí | Livistona chinensis | 蒲葵属、新增 1 属、棕榈科在册科内新属、叶柄两侧黑褐短刺、裂片先端明显下垂
 第88辑 | 棕榈 | zōng lǘ | Trachycarpus fortunei | 棕榈属、新增 1 属、棕榈科在册科内新属、别名棕树与唐棕、茎被黑褐网状棕皮纤维
 第88辑 | 杞柳 | qǐ liǔ | Salix integra | 柳属在册属补种、与在册垂柳 Salix babylonica 和北极柳 Salix arctica 同属不同种、枝条细长柔韧、柔荑花序先叶开放
+第89辑 | 大丽花 | dà lì huā | Dahlia pinnata（D. × hortensis 栽培杂交群并列） | 大丽花属、新增 1 属、菊科在册科内新属、别名大理花与天竺牡丹与地瓜花、主题库第 54 辑点名落位
+第89辑 | 花朱顶红 | huā zhū dǐng hóng | Hippeastrum vittatum | 朱顶红属在册属补种、与在册第 44 辑朱顶红 Hippeastrum striatum 同属不同种、别名朱顶兰与百枝莲、红底白条纹
+第89辑 | 文殊兰 | wén shū lán | Crinum asiaticum var. sinicum | 文殊兰属、新增 1 属、石蒜科在册科内新属、别名中国文殊兰与文珠兰、粗大长颈鳞茎
+第89辑 | 夏雪片莲 | xià xuě piàn lián | Leucojum aestivum | 雪片莲属、新增 1 属、石蒜科在册科内新属、别名雪片莲与夏雪滴花、花被片先端绿斑无副冠
+第89辑 | 小苍兰 | xiǎo cāng lán | Freesia refracta（F. × hybrida 园艺杂交群并列） | 香雪兰属、新增 1 属、鸢尾科在册科内新属、别名香雪兰与洋晚香玉、球茎与折弯花葶
+第89辑 | 雄黄兰 | xióng huáng lán | Crocosmia × crocosmiiflora（亦作 C. crocosmiiflora） | 雄黄兰属、新增 1 属、鸢尾科在册科内新属、别名观音兰与火星花、杂交起源、球茎＋短根状茎
+第89辑 | 花菖蒲 | huā chāng pú | Iris ensata var. hortensis（I. kaempferi 口径并列） | 鸢尾属在册属补种、与在册黄菖蒲 Iris pseudacorus 同属不同种、玉蝉花园艺变种、粗壮横走根状茎
+第89辑 | 嘉兰 | jiā lán | Gloriosa superba | 嘉兰属、新增 1 属、百合科在册科内新属、别名火焰百合与蔓生百合、叶尖卷须攀援与反卷花被
+第89辑 | 大岩桐 | dà yán tóng | Sinningia speciosa（旧作 Gloxinia speciosa） | 大岩桐属、新增 1 属、苦苣苔科在册科内新属、别名落雪泥、扁圆块茎与天鹅绒钟状花
+第89辑 | 五彩芋 | wǔ cǎi yù | Caladium bicolor | 五彩芋属、新增 1 属、天南星科在册科内新属、别名花叶芋与彩叶芋、盾状叶柄与彩色斑块

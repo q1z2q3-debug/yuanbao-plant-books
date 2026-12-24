@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–88 辑 · 880 种）
+《植物大世界》植物图谱·专业分类总表（1–89 辑 · 890 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -883,3 +883,13 @@
 878 | 第88辑·8 | 蒲葵 | pú kuí | Livistona chinensis | 蒲葵属、新增 1 属、棕榈科在册科内新属、叶柄两侧黑褐短刺、裂片先端明显下垂 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Livistona | 全档 | 
 879 | 第88辑·9 | 棕榈 | zōng lǘ | Trachycarpus fortunei | 棕榈属、新增 1 属、棕榈科在册科内新属、别名棕树与唐棕、茎被黑褐网状棕皮纤维 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Trachycarpus | 全档 | 
 880 | 第88辑·10 | 杞柳 | qǐ liǔ | Salix integra | 柳属在册属补种、与在册垂柳 Salix babylonica 和北极柳 Salix arctica 同属不同种、枝条细长柔韧、柔荑花序先叶开放 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 金虎尾目 Malpighiales | 杨柳科 | Salix | 全档 | 
+881 | 第89辑·1 | 大丽花 | dà lì huā | Dahlia pinnata（D. × hortensis 栽培杂交群并列） | 大丽花属、新增 1 属、菊科在册科内新属、别名大理花与天竺牡丹与地瓜花、主题库第 54 辑点名落位 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Dahlia | 全档 | 菊类
+882 | 第89辑·2 | 花朱顶红 | huā zhū dǐng hóng | Hippeastrum vittatum | 朱顶红属在册属补种、与在册第 44 辑朱顶红 Hippeastrum striatum 同属不同种、别名朱顶兰与百枝莲、红底白条纹 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 石蒜科 | Hippeastrum | 全档 | 
+883 | 第89辑·3 | 文殊兰 | wén shū lán | Crinum asiaticum var. sinicum | 文殊兰属、新增 1 属、石蒜科在册科内新属、别名中国文殊兰与文珠兰、粗大长颈鳞茎 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 石蒜科 | Crinum | 全档 | 
+884 | 第89辑·4 | 夏雪片莲 | xià xuě piàn lián | Leucojum aestivum | 雪片莲属、新增 1 属、石蒜科在册科内新属、别名雪片莲与夏雪滴花、花被片先端绿斑无副冠 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 石蒜科 | Leucojum | 全档 | 
+885 | 第89辑·5 | 小苍兰 | xiǎo cāng lán | Freesia refracta（F. × hybrida 园艺杂交群并列） | 香雪兰属、新增 1 属、鸢尾科在册科内新属、别名香雪兰与洋晚香玉、球茎与折弯花葶 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 鸢尾科 | Freesia | 全档 | 
+886 | 第89辑·6 | 雄黄兰 | xióng huáng lán | Crocosmia × crocosmiiflora（亦作 C. crocosmiiflora） | 雄黄兰属、新增 1 属、鸢尾科在册科内新属、别名观音兰与火星花、杂交起源、球茎＋短根状茎 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 鸢尾科 | Crocosmia | 全档 | 
+887 | 第89辑·7 | 花菖蒲 | huā chāng pú | Iris ensata var. hortensis（I. kaempferi 口径并列） | 鸢尾属在册属补种、与在册黄菖蒲 Iris pseudacorus 同属不同种、玉蝉花园艺变种、粗壮横走根状茎 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 鸢尾科 | Iris | 全档 | 
+888 | 第89辑·8 | 嘉兰 | jiā lán | Gloriosa superba | 嘉兰属、新增 1 属、百合科在册科内新属、别名火焰百合与蔓生百合、叶尖卷须攀援与反卷花被 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 百合目 Liliales | 百合科 | Gloriosa | 全档 | 
+889 | 第89辑·9 | 大岩桐 | dà yán tóng | Sinningia speciosa（旧作 Gloxinia speciosa） | 大岩桐属、新增 1 属、苦苣苔科在册科内新属、别名落雪泥、扁圆块茎与天鹅绒钟状花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 苦苣苔科 | Sinningia | 全档 | 在册科；牛耳朵、芒毛苣苔已按 SPECIES 条目落位，此条补齐科级映射
+890 | 第89辑·10 | 五彩芋 | wǔ cǎi yù | Caladium bicolor | 五彩芋属、新增 1 属、天南星科在册科内新属、别名花叶芋与彩叶芋、盾状叶柄与彩色斑块 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Caladium | 全档 | 浮萍亚科（旧浮萍科）并入
