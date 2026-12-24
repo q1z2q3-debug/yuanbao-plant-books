@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–91 辑 · 910 种）
+《植物大世界》田字格标注对照表（1–92 辑 · 920 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -911,3 +911,13 @@
 第91辑 | 果子蔓 | guǒ zǐ màn | Guzmania lingulata（火炬凤梨／果子蔓属园艺杂交群口径并列） | 果子蔓属、新增 1 属、凤梨科在册科内新属、别名火炬凤梨与擎天凤梨、莲座蓄水筒与红色苞片
 第91辑 | 金钱树 | jīn qián shù | Zamioculcas zamiifolia（雪铁芋口径并列） | 雪铁芋属、新增 1 属、天南星科在册科内新属、别名雪铁芋与泽米叶天南星、奇数羽状复叶与肉质叶柄
 第91辑 | 瑞香 | ruì xiāng | Daphne odora（金边瑞香栽培型口径并列） | 瑞香属、新增 1 属、瑞香科在册科内新属、别名睡香与风流树、无花瓣筒状 4 裂花被与 8 枚内藏雄蕊
+第92辑 | 金桂 | jīn guì | Osmanthus fragrans var. thunbergii（金桂栽培群／var. aurantiacus 口径并列） | 木犀属在册属种下栽培群、与在册桂花 Osmanthus fragrans 同种不同型、主题库第 57 辑候选落位、不占种级
+第92辑 | 紫丁香 | zǐ dīng xiāng | Syringa oblata（白丁香 var. alba 栽培型口径并列） | 丁香属、新增 1 属、木犀科在册科内新属、别名紫丁白与华北紫丁香、哈尔滨市花
+第92辑 | 君子兰 | jūn zǐ lán | Clivia miniata（大花君子兰；垂笑君子兰 C. nobilis 近缘口径并列） | 君子兰属、新增 1 属、石蒜科在册科内新属、别名大花君子兰与剑叶石蒜、长春市花
+第92辑 | 铃兰 | líng lán | Convallaria majalis（亦作 C. keiskei 近缘口径并列） | 铃兰属、新增 1 属、天门冬科在册科内新属、别名君影草与山谷百合、芬兰国花
+第92辑 | 琼花 | qióng huā | Viburnum macrocephalum f. keteleeri（旧作 V. macrocephalum var. keteleeri） | 荚蒾属在册属补种、与在册珊瑚树 Viburnum odoratissimum 同属不同种、扬州市花、八仙花口径并列
+第92辑 | 矢车菊 | shǐ chē jú | Centaurea cyanus | 矢车菊属、新增 1 属、菊科在册科内新属、别名蓝芙蓉与车轮花、德国国花
+第92辑 | 雏菊 | chú jú | Bellis perennis（栽培重瓣品种群口径并列） | 雏菊属、新增 1 属、菊科在册科内新属、别名延命菊与春菊、意大利国花
+第92辑 | 帝王花 | dì wáng huā | Protea cynaroides（普蒂亚属／帝王花属） | 帝王花属、新增 1 属、山龙眼科在册科内新属、别名普蒂亚与国帝王花、南非国花
+第92辑 | 刺桐 | cì tóng | Erythrina variegata（亦作 E. indica 口径并列） | 刺桐属、新增 1 属、豆科在册科内新属、别名海桐皮与山芙蓉、泉州市花
+第92辑 | 金合欢 | jīn hé huān | Acacia pycnantha（旧 A. petiolaris 等近缘口径并列） | 相思树属在册属补种、与在册儿茶 Acacia catechu 同属不同种、澳大利亚国花（金合欢类群）
