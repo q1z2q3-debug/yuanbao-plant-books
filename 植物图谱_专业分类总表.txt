@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–93 辑 · 930 种）
+《植物大世界》植物图谱·专业分类总表（1–94 辑 · 940 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -933,3 +933,13 @@
 928 | 第93辑·8 | 杜衡 | dù héng | Asarum forbesii（杜细辛／马蹄香口径并列） | 细辛属、新增 1 属、马兜铃科在册科内新属、《楚辞》「被石兰兮带杜衡」名物、基部被子植物 ANA 级 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 马兜铃科 | Asarum | 全档 | 第 56 辑新增科；药典 2020 版马兜铃科中药细辛所在科；含马兜铃酸、本册绝不凭图采食
 929 | 第93辑·9 | 杜若 | dù ruò | Pollia japonica（竹叶莲口径并列） | 杜若属、新增 1 属、鸭跖草科在册科内新属、《楚辞·九歌》杜若名物古今错位 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 鸭跖草目 Commelinales | 鸭跖草科 | Pollia | 全档 | 
 930 | 第93辑·10 | 薜荔 | bì lì | Ficus pumila（木莲／凉粉果／鬼馒头口径并列） | 榕属在册属补种、与在册榕树、高山榕、印度榕、无花果同属不同种、《楚辞》「贯薜荔之落蕊」名物 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 桑科 | Ficus | 全档 | 
+931 | 第94辑·1 | 菩提树 | pú tí shù | Ficus religiosa（毕钵罗树／觉树口径并列） | 榕属在册属补种、与在册榕树、高山榕、印度榕、无花果、薜荔同属不同种、主题库第 59 辑点名落位、佛教圣树 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 桑科 | Ficus | 全档 | 
+932 | 第94辑·2 | 无忧花 | wú yōu huā | Saraca dives（中国无忧花；S. asoca 无忧树口径并列） | 无忧花属、新增 1 属、豆科在册科内新属、主题库第 59 辑点名落位、佛教无忧树名物多说并列 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Saraca | 全档 | 
+933 | 第94辑·3 | 曼德拉草 | màn dé lā cǎo | Mandragora officinarum（欧茄参／毒参茄口径并列） | 曼德拉草属、新增 1 属、茄科在册科内新属、欧洲巫术与《创世记》"爱情茄"名物两说并列 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 茄目 Solanales | 茄科 | Mandragora | 全档 | 
+934 | 第94辑·4 | 欧洲紫杉 | ōu zhōu zǐ shān | Taxus baccata（浆果紫杉／英吉利紫杉口径并列） | 紫杉属、新增 1 属、红豆杉科在册科内新属、松柏门裸子 1 位、北欧与凯尔特及基督教墓地圣树 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 红豆杉科 | Taxus | 全档 | 旧作红豆杉目
+935 | 第94辑·5 | 欧洲梣 | ōu zhōu chén | Fraxinus excelsior（欧梣／白蜡槭误称口径并列） | 梣属在册属补种、与在册白蜡树、对节白蜡同属不同种、北欧世界树 Yggdrasil 名物两说并列 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 木犀科 | Fraxinus | 全档 | 亦写木樨科
+936 | 第94辑·6 | 蓝睡莲 | lán shuì lián | Nymphaea caerulea（埃及蓝睡莲；N. nouchali var. caerulea 口径并列） | 睡莲属在册属补种、与在册睡莲 Nymphaea 同属不同型、古埃及太阳与重生象征、基部被子植物 ANA 级 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 睡莲目 Nymphaeales | 睡莲科 | Nymphaea | 全档 | 
+937 | 第94辑·7 | 椰枣 | yē zǎo | Phoenix dactylifera（海枣／枣椰／伊拉克蜜枣口径并列） | 海枣属、新增 1 属、棕榈科在册科内新属、《古兰经》与中东绿洲圣树名物 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 棕榈目 Arecales | 棕榈科 | Phoenix | 全档 | 
+938 | 第94辑·8 | 圣罗勒 | shèng luó lè | Ocimum tenuiflorum（亦作 O. sanctum；图尔西 Tulsi） | 罗勒属在册属补种、与在册罗勒 Ocimum basilicum 同属不同种、印度教图尔西圣草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Ocimum | 全档 | 
+939 | 第94辑·9 | 冬青 | dōng qīng | Ilex aquifolium（欧洲冬青／圣诞冬青；枸骨 I. cornuta 在册作对照） | 冬青属在册属补种、与在册枸骨、巴拉圭冬青、苦丁茶同属不同种、欧洲冬至与圣诞常绿圣木 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 冬青目 Aquifoliales | 冬青科 | Ilex | 全档 | 
+940 | 第94辑·10 | 伯利恒之星 | bó lì héng zhī xīng | Ornithogalum umbellatum（伞花虎眼万年青／星百合口径并列） | 虎眼万年青属、新增 1 属、天门冬科在册科内新属、基督教"伯利恒之星"名物多说并列 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Ornithogalum | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
