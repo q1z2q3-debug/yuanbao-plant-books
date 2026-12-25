@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–92 辑 · 920 种）
+《植物大世界》植物图谱·专业分类总表（1–93 辑 · 930 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -923,3 +923,13 @@
 918 | 第92辑·8 | 帝王花 | dì wáng huā | Protea cynaroides（普蒂亚属／帝王花属） | 帝王花属、新增 1 属、山龙眼科在册科内新属、别名普蒂亚与国帝王花、南非国花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 山龙眼科 | Protea | 全档 | 
 919 | 第92辑·9 | 刺桐 | cì tóng | Erythrina variegata（亦作 E. indica 口径并列） | 刺桐属、新增 1 属、豆科在册科内新属、别名海桐皮与山芙蓉、泉州市花 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Erythrina | 全档 | 
 920 | 第92辑·10 | 金合欢 | jīn hé huān | Acacia pycnantha（旧 A. petiolaris 等近缘口径并列） | 相思树属在册属补种、与在册儿茶 Acacia catechu 同属不同种、澳大利亚国花（金合欢类群） | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Acacia | 全档 | 
+921 | 第93辑·1 | 白茅 | bái máo | Imperata cylindrica var. major（亦作 I. cylindrica 口径并列） | 白茅属、新增 1 属、禾本科在册科内新属、主题库第 58 辑链式改选落位、别名茅针与白茅根口径并列 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Imperata | 全档 | 
+922 | 第93辑·2 | 卷耳 | juǎn ěr | Cerastium arvense（原野卷耳；球序卷耳 C. glomeratum 近缘口径并列） | 卷耳属、新增 1 属、石竹科在册科内新属、主题库第 58 辑链式改选落位、《诗经·卷耳》名物两说并列 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 石竹科 | Cerastium | 全档 | 
+923 | 第93辑·3 | 甘棠 | gān táng | Pyrus betulifolia（杜梨；棠梨口径并列） | 梨属在册属补种、与在册梨 Pyrus 同属不同种、《诗经·召南·甘棠》名物 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 蔷薇科 | Pyrus | 全档 | 蔷薇类·豆类
+924 | 第93辑·4 | 佩兰 | pèi lán | Eupatorium fortunei（旧泽兰属口径并列） | 泽兰属、新增 1 属、菊科在册科内新属、《楚辞》「纫秋兰以为佩」名物多说并列 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Eupatorium | 全档 | 菊类
+925 | 第93辑·5 | 芄兰 | wán lán | Metaplexis japonica（萝藦；旧萝藦科 Asclepiadaceae 口径并列） | 萝藦属、新增 1 属、夹竹桃科在册科内新属、《诗经·卫风·芄兰》名物 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 夹竹桃科 | Metaplexis | 全档 | 
+926 | 第93辑·6 | 蓍 | shī | Achillea millefolium（蓍草；亚洲蓍 A. asiatica 近缘口径并列） | 蓍属、新增 1 属、菊科在册科内新属、别名蓍草与羽衣草、《周易》揲蓍名物 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Achillea | 全档 | 菊类
+927 | 第93辑·7 | 荩草 | jìn cǎo | Arthraxon hispidus（旧作 A. ciliaris 近缘口径并列） | 荩草属、新增 1 属、禾本科在册科内新属、别名王刍与黄草、《诗经》「终朝采绿」名物多说并列 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Arthraxon | 全档 | 
+928 | 第93辑·8 | 杜衡 | dù héng | Asarum forbesii（杜细辛／马蹄香口径并列） | 细辛属、新增 1 属、马兜铃科在册科内新属、《楚辞》「被石兰兮带杜衡」名物、基部被子植物 ANA 级 | 植物界 | 被子植物门 Angiospermae | 基部被子植物（ANA 级） | 胡椒目 Piperales | 马兜铃科 | Asarum | 全档 | 第 56 辑新增科；药典 2020 版马兜铃科中药细辛所在科；含马兜铃酸、本册绝不凭图采食
+929 | 第93辑·9 | 杜若 | dù ruò | Pollia japonica（竹叶莲口径并列） | 杜若属、新增 1 属、鸭跖草科在册科内新属、《楚辞·九歌》杜若名物古今错位 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 鸭跖草目 Commelinales | 鸭跖草科 | Pollia | 全档 | 
+930 | 第93辑·10 | 薜荔 | bì lì | Ficus pumila（木莲／凉粉果／鬼馒头口径并列） | 榕属在册属补种、与在册榕树、高山榕、印度榕、无花果同属不同种、《楚辞》「贯薜荔之落蕊」名物 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 蔷薇目 Rosales | 桑科 | Ficus | 全档 | 
