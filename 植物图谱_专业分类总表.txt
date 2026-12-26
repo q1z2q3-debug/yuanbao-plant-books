@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–96 辑 · 960 种）
+《植物大世界》植物图谱·专业分类总表（1–97 辑 · 970 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -963,3 +963,13 @@
 958 | 第96辑·8 | 毛茛 | máo gèn | Ranunculus japonicus（亦作 R. japonicus 毛茛属代表；花毛茛 R. asiaticus 在册作对照） | 毛茛属在册属补种、与在册花毛茛同属不同种、主题库第 61 辑末位「白头翁」同科在册作对照 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 毛茛目 Ranunculales | 毛茛科 | Ranunculus | 全档 | 
 959 | 第96辑·9 | 倒提壶 | dǎo tí hú | Cynoglossum amabile（中国勿忘我／蓝布裙口径并列） | 琉璃草属、新增 1 属、紫草科在册科内新属、别名中国勿忘我 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 紫草目 Boraginales | 紫草科 | Cynoglossum | 全档 | APG IV 未定目，常用 Boraginales
 960 | 第96辑·10 | 毛蕊花 | máo ruǐ huā | Verbascum thapsus（毛瓣花／毒鱼草口径并列） | 毛蕊花属、新增 1 属、玄参科在册科内新属、第 43 辑「旧玄参科四分」从原科侧落位 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 玄参科 | Verbascum | 全档 | APG IV 狭义玄参科；第 43 辑新增科
+961 | 第97辑·1 | 网纹草 | wǎng wén cǎo | Fittonia albivenis（费通花／红网纹草口径并列） | 网纹草属、新增 1 属、爵床科在册科内新属、主题库第 62 辑链式改选末位落位 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 爵床科 | Fittonia | 全档 | 马蓝属等
+962 | 第97辑·2 | 夹竹桃 | jiā zhú táo | Nerium oleander（红花夹竹桃／欧洲夹竹桃口径并列） | 夹竹桃属、新增 1 属、夹竹桃科在册科内新属、别名柳叶桃 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 夹竹桃科 | Nerium | 全档 | 
+963 | 第97辑·3 | 猪殃殃 | zhū yāng yāng | Galium aparine（拉拉藤／八仙草口径并列） | 拉拉藤属、新增 1 属、茜草科在册科内新属、别名拉拉藤 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 龙胆目 Gentianales | 茜草科 | Galium | 全档 | 
+964 | 第97辑·4 | 舞草 | wǔ cǎo | Codariocalyx motorius（亦作 Desmodium gyrans 旧属名口径并列） | 舞草属、新增 1 属、豆科在册科内新属、别名跳舞草与风流草 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Codariocalyx | 全档 | 
+965 | 第97辑·5 | 大叶相思 | dà yè xiāng sī | Acacia auriculiformis（耳叶相思／大叶台湾相思口径并列） | 金合欢属在册属补种、与在册金合欢 A. pycnantha（92 辑）、儿茶 A. catechu（32 辑）同属不同种 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Acacia | 全档 | 
+966 | 第97辑·6 | 假叶树 | jiǎ yè shù | Ruscus aculeatus（叶状枝／假叶树属口径并列） | 假叶树属、新增 1 属、天门冬科在册科内新属、旧假叶树科／旧百合科口径并列 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Ruscus | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+967 | 第97辑·7 | 万年青 | wàn nián qīng | Rohdea japonica（亦作 Rohdea japonica 万年青属代表；旧百合科口径并列） | 万年青属、新增 1 属、天门冬科在册科内新属、别名开口剑与冬不凋草 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Rohdea | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+968 | 第97辑·8 | 淡竹叶 | dàn zhú yè | Lophatherum gracile（竹叶麦冬／山鸡米口径并列） | 淡竹叶属、新增 1 属、禾本科在册科内新属、别名竹叶麦冬 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Lophatherum | 全档 | 
+969 | 第97辑·9 | 银桦 | yín huà | Grevillea robusta（银桦属／绢毛桦口径并列） | 银桦属、新增 1 属、山龙眼科在册科内新属、接第 92 辑帝王花同科不同属 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 山龙眼科 | Grevillea | 全档 | 
+970 | 第97辑·10 | 落叶松 | luò yè sōng | Larix gmelinii（兴安落叶松；L. kaempferi 近缘口径并列） | 落叶松属、新增 1 属、松科在册科内新属、全辑唯一松柏门裸子、别名兴安落叶松 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 松科 | Larix | 全档 | 
