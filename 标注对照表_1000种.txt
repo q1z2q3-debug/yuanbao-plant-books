@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–99 辑 · 990 种）
+《植物大世界》田字格标注对照表（1–100 辑 · 1000 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -991,3 +991,13 @@
 第99辑 | 轻木 | qīng mù | Ochroma pyramidale（巴沙木／轻木／巴尔沙口径并列；旧木棉科并入锦葵科） | 轻木属、新增 1 属、锦葵科在册科内新属、旧木棉科口径并列
 第99辑 | 白皮松 | bái pí sōng | Pinus bungeana（白骨松／蛇皮松／虎皮松口径并列） | 松属在册属补种、与在册松树、黑松（90 辑）同属不同种
 第99辑 | 云杉 | yún shān | Picea asperata（粗枝云杉／鳞皮云杉口径并列） | 云杉属、新增 1 属、松科在册科内新属、别名粗枝云杉
+第100辑 | 水晶兰 | shuǐ jīng lán | Monotropa uniflora（梦兰花／银锁匙／幽灵草；旧水晶兰科口径并列） | 水晶兰属、新增 1 属、杜鹃花科在册科内新属、菌根异养第一位
+第100辑 | 松下兰 | sōng xià lán | Hypopitys monotropa（亦作 Monotropa hypopitys；锡杖花口径并列） | 松下兰属、新增 1 属、杜鹃花科在册科内新属、菌根异养第二位
+第100辑 | 鸟巢兰 | niǎo cháo lán | Neottia nidus-avis（旧作 Listera nidus-avis 相近口径并列） | 鸟巢兰属、新增 1 属、兰科在册科内新属、兰科菌根异养第一位
+第100辑 | 斑叶兰 | bān yè lán | Goodyera schlechtendaliana（大斑叶兰／小斑叶兰近缘口径并列） | 斑叶兰属、新增 1 属、兰科在册科内新属、兰科菌根常规型第一位
+第100辑 | 胡颓子 | hú tuí zǐ | Elaeagnus pungens（羊奶子／牛奶子近缘口径并列） | 胡颓子属在册属补种、与在册沙枣 E. angustifolia（81 辑）同属不同种
+第100辑 | 沙棘 | shā jí | Hippophae rhamnoides（醋柳／酸刺柳／沙棘属口径并列） | 沙棘属、新增 1 属、胡颓子科在册科内新属、放线菌根瘤第二位
+第100辑 | 蚕豆 | cán dòu | Vicia faba（南豆／胡豆／佛豆口径并列） | 野豌豆属在册属补种、与在册救荒野豌豆 V. sativa（7 辑）、毛叶苕子 V. villosa（83 辑）同属不同种
+第100辑 | 蜜环菌 | mì huán jūn | Armillaria mellea（蜜环蕈／榛蘑／根状菌索；现代多归膨瑚菌科 Physalacriaceae 口径并列） | 蜜环菌属、新增 1 属、口蘑科在册科内新属、真菌伙伴第一位
+第100辑 | 松乳菇 | sōng rǔ gū | Lactarius deliciosus（松菌／橙盖乳菇近缘口径并列） | 乳菇属、新增 1 属、红菇科在册科内新属、真菌伙伴第二位
+第100辑 | 号角树 | hào jiǎo shù | Cecropia peltata（蚁栖树／伞树；旧伞树科 Cecropiaceae 口径并列） | 号角树属、新增 1 属、荨麻科在册科内新属、蚁－植物共生第一位
