@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–97 辑 · 970 种）
+《植物大世界》植物图谱·专业分类总表（1–98 辑 · 980 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -973,3 +973,13 @@
 968 | 第97辑·8 | 淡竹叶 | dàn zhú yè | Lophatherum gracile（竹叶麦冬／山鸡米口径并列） | 淡竹叶属、新增 1 属、禾本科在册科内新属、别名竹叶麦冬 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 禾本目 Poales | 禾本科 | Lophatherum | 全档 | 
 969 | 第97辑·9 | 银桦 | yín huà | Grevillea robusta（银桦属／绢毛桦口径并列） | 银桦属、新增 1 属、山龙眼科在册科内新属、接第 92 辑帝王花同科不同属 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 山龙眼目 Proteales | 山龙眼科 | Grevillea | 全档 | 
 970 | 第97辑·10 | 落叶松 | luò yè sōng | Larix gmelinii（兴安落叶松；L. kaempferi 近缘口径并列） | 落叶松属、新增 1 属、松科在册科内新属、全辑唯一松柏门裸子、别名兴安落叶松 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 松科 | Larix | 全档 | 
+971 | 第98辑·1 | 何首乌 | hé shǒu wū | Fallopia multiflora（旧作 Polygonum multiflorum 口径并列） | 何首乌属、新增 1 属、蓼科在册科内新属、主题库第 63 辑点名误记勘误落位、别名夜交藤与多花蓼 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 蓼科 | Fallopia | 全档 | 
+972 | 第98辑·2 | 芋 | yù | Colocasia esculenta（芋头／毛芋／里芋口径并列） | 芋属、新增 1 属、天南星科在册科内新属、别名芋头与毛芋 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 天南星科 | Colocasia | 全档 | 浮萍亚科（旧浮萍科）并入
+973 | 第98辑·3 | 豆薯 | dòu shǔ | Pachyrhizus erosus（凉薯／地瓜／葛薯口径并列） | 豆薯属、新增 1 属、豆科在册科内新属、别名凉薯与地瓜 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Pachyrhizus | 全档 | 
+974 | 第98辑·4 | 土圞儿 | tǔ luán ér | Apios fortunei（地栗子／九子羊口径并列） | 土圞儿属、新增 1 属、豆科在册科内新属、别名地栗子 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Apios | 全档 | 
+975 | 第98辑·5 | 蕉芋 | jiāo yù | Canna edulis（蕉藕／芭蕉芋；亦作 Canna indica 食用群口径并列） | 美人蕉属在册属补种、与在册美人蕉 Canna indica（45 辑）同属不同种或食用群 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 姜目 Zingiberales | 美人蕉科 | Canna | 全档 | 第 45 辑新增科
+976 | 第98辑·6 | 大黄 | dà huáng | Rheum officinale（药用大黄；掌叶大黄 R. palmatum 近缘口径并列） | 大黄属在册属补种、与在册塔黄 R. nobile（68 辑）同属不同种 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 石竹目 Caryophyllales | 蓼科 | Rheum | 全档 | 
+977 | 第98辑·7 | 牛蒡 | niú bàng | Arctium lappa（恶实／大力子口径并列） | 牛蒡属、新增 1 属、菊科在册科内新属、别名恶实与大力子 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 菊目 Asterales | 菊科 | Arctium | 全档 | 菊类
+978 | 第98辑·8 | 泽泻 | zé xiè | Alisma plantago-aquatica（东方泽泻 A. orientale 近缘口径并列） | 泽泻属、新增 1 属、泽泻科在册科内新属、别名水泽与如意菜 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 泽泻科 | Alisma | 全档 | 
+979 | 第98辑·9 | 天门冬 | tiān mén dōng | Asparagus cochinchinensis（天冬草／武竹近缘口径并列） | 天门冬属在册属补种、与在册文竹 A. setaceus（4 辑）同属不同种 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Asparagus | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
+980 | 第98辑·10 | 白蔹 | bái liàn | Ampelopsis japonica（白蔹根／山地瓜口径并列） | 蛇葡萄属、新增 1 属、葡萄科在册科内新属、别名山地瓜与五爪藤 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 葡萄目 Vitales | 葡萄科 | Ampelopsis | 全档 | 蔷薇类基部独立目
