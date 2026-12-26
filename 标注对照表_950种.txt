@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–94 辑 · 940 种）
+《植物大世界》田字格标注对照表（1–95 辑 · 950 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -941,3 +941,13 @@
 第94辑 | 圣罗勒 | shèng luó lè | Ocimum tenuiflorum（亦作 O. sanctum；图尔西 Tulsi） | 罗勒属在册属补种、与在册罗勒 Ocimum basilicum 同属不同种、印度教图尔西圣草
 第94辑 | 冬青 | dōng qīng | Ilex aquifolium（欧洲冬青／圣诞冬青；枸骨 I. cornuta 在册作对照） | 冬青属在册属补种、与在册枸骨、巴拉圭冬青、苦丁茶同属不同种、欧洲冬至与圣诞常绿圣木
 第94辑 | 伯利恒之星 | bó lì héng zhī xīng | Ornithogalum umbellatum（伞花虎眼万年青／星百合口径并列） | 虎眼万年青属、新增 1 属、天门冬科在册科内新属、基督教"伯利恒之星"名物多说并列
+第95辑 | 苍耳 | cāng ěr | Xanthium strumarium（亦作 X. sibiricum 近缘口径并列） | 苍耳属、新增 1 属、菊科在册科内新属、主题库第 60 辑点名误记勘误落位、别名葈耳与胡枲
+第95辑 | 鬼针草 | guǐ zhēn cǎo | Bidens pilosa（白花鬼针草；B. pilosa var. radiata 口径并列） | 鬼针草属、新增 1 属、菊科在册科内新属、主题库第 60 辑点名误记勘误落位、别名金盏银盘与盲肠草
+第95辑 | 元宝槭 | yuán bǎo qì | Acer truncatum（元宝枫／平基槭口径并列） | 槭属在册属补种、与在册糖槭 A. saccharum、红枫叶 A. palmatum、复叶槭 A. negundo 同属不同种、主题库第 60 辑候选改具体种落位
+第95辑 | 栾树 | luán shù | Koelreuteria paniculata（全缘叶栾树 K. bipinnata 近缘口径并列） | 栾属、新增 1 属、无患子科在册科内新属、别名灯笼树与摇钱树
+第95辑 | 木蝴蝶 | mù hú dié | Oroxylum indicum（千张纸／玉蝴蝶口径并列） | 木蝴蝶属、新增 1 属、紫葳科在册科内新属、别名千张纸与破故纸
+第95辑 | 柳兰 | liǔ lán | Chamerion angustifolium（旧作 Epilobium angustifolium 口径并列） | 柳兰属、新增 1 属、柳叶菜科在册科内新属、别名火草与查干诺尔
+第95辑 | 牻牛儿苗 | máng niú ér miáo | Erodium stephanianum（太阳花／老鹳草近缘口径并列） | 牻牛儿苗属、新增 1 属、牻牛儿苗科在册科内新属、别名太阳花与车车路
+第95辑 | 椰子 | yē zi | Cocos nucifera（椰子树口径并列） | 椰子属、新增 1 属、棕榈科在册科内新属、全辑唯一单子叶
+第95辑 | 紫堇 | zǐ jǐn | Corydalis edulis（亦作 C. edulis 紫堇属代表；旧紫堇科 Fumariaceae 口径并列） | 紫堇属、新增 1 属、罂粟科在册科内新属、别名楚葵与蝎子花
+第95辑 | 花楸 | huā qiū | Sorbus pohuashanensis（花楸树／百华花楸口径并列） | 花楸属、新增 1 属、蔷薇科在册科内新属、别名花楸树与山楸子
