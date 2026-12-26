@@ -1,4 +1,4 @@
-《植物大世界》田字格标注对照表（1–95 辑 · 950 种）
+《植物大世界》田字格标注对照表（1–96 辑 · 960 种）
 格式：辑次 | 中文名 | 拼音 | 学名 | 俗名
 
 第01辑 | 向日葵 | xiàng rì kuí | Helianthus annuus | 葵花、朝阳花
@@ -951,3 +951,13 @@
 第95辑 | 椰子 | yē zi | Cocos nucifera（椰子树口径并列） | 椰子属、新增 1 属、棕榈科在册科内新属、全辑唯一单子叶
 第95辑 | 紫堇 | zǐ jǐn | Corydalis edulis（亦作 C. edulis 紫堇属代表；旧紫堇科 Fumariaceae 口径并列） | 紫堇属、新增 1 属、罂粟科在册科内新属、别名楚葵与蝎子花
 第95辑 | 花楸 | huā qiū | Sorbus pohuashanensis（花楸树／百华花楸口径并列） | 花楸属、新增 1 属、蔷薇科在册科内新属、别名花楸树与山楸子
+第96辑 | 蜡菊 | là jú | Xerochrysum bracteatum（旧作 Helichrysum bracteatum 口径并列） | 蜡菊属、新增 1 属、菊科在册科内新属、主题库第 61 辑「总苞」泛称改具体种落位、别名麦秆菊与不凋花
+第96辑 | 芫荽 | yán suī | Coriandrum sativum（香菜／胡荽口径并列） | 芫荽属、新增 1 属、伞形科在册科内新属、主题库第 61 辑「伞形花序用植物」泛称改具体种落位
+第96辑 | 百子莲 | bǎi zǐ lián | Agapanthus africanus（亦作 A. umbellatus 口径并列；旧百子莲科并入石蒜科） | 百子莲属、新增 1 属、石蒜科在册科内新属、别名蓝雪花与爱情花口径并列
+第96辑 | 魔芋 | mó yù | Amorphophallus konjac（蒟蒻／鬼芋口径并列） | 魔芋属、新增 1 属、天南星科在册科内新属、别名蒟蒻与鬼芋
+第96辑 | 刺楸 | cì qiū | Kalopanax septemlobus（旧作 K. pictus、Acanthopanax septemlobus 口径并列） | 刺楸属、新增 1 属、五加科在册科内新属、别名刺枫与鸟不宿
+第96辑 | 毛白杨 | máo bái yáng | Populus tomentosa（响杨／大叶杨口径并列） | 杨属在册属补种、与在册胡杨 P. euphratica 同属不同种、别名响杨
+第96辑 | 大戟 | dà jǐ | Euphorbia pekinensis（京大戟／北京大戟口径并列） | 大戟属在册属补种、与在册一品红、泽漆、续随子、光棍树等同属不同种
+第96辑 | 毛茛 | máo gèn | Ranunculus japonicus（亦作 R. japonicus 毛茛属代表；花毛茛 R. asiaticus 在册作对照） | 毛茛属在册属补种、与在册花毛茛同属不同种、主题库第 61 辑末位「白头翁」同科在册作对照
+第96辑 | 倒提壶 | dǎo tí hú | Cynoglossum amabile（中国勿忘我／蓝布裙口径并列） | 琉璃草属、新增 1 属、紫草科在册科内新属、别名中国勿忘我
+第96辑 | 毛蕊花 | máo ruǐ huā | Verbascum thapsus（毛瓣花／毒鱼草口径并列） | 毛蕊花属、新增 1 属、玄参科在册科内新属、第 43 辑「旧玄参科四分」从原科侧落位
