@@ -1,4 +1,4 @@
-《植物大世界》植物图谱·专业分类总表（1–98 辑 · 980 种）
+《植物大世界》植物图谱·专业分类总表（1–99 辑 · 990 种）
 分类口径：被子植物 APG IV(2016)；蕨类/石松类 PPG I(2016)；裸子植物 Christenhusz et al.(2011)；
 　　　　　苔藓三门系统；藻类/真菌常用门纲目；蓝藻按细菌域蓝藻门。
 格式：编号 | 辑次·位次 | 中文名 | 拼音 | 学名 | 俗名 | 界 | 门 | 纲(分支) | 目 | 科 | 属 | 档案 | 分类备注
@@ -983,3 +983,13 @@
 978 | 第98辑·8 | 泽泻 | zé xiè | Alisma plantago-aquatica（东方泽泻 A. orientale 近缘口径并列） | 泽泻属、新增 1 属、泽泻科在册科内新属、别名水泽与如意菜 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 泽泻目 Alismatales | 泽泻科 | Alisma | 全档 | 
 979 | 第98辑·9 | 天门冬 | tiān mén dōng | Asparagus cochinchinensis（天冬草／武竹近缘口径并列） | 天门冬属在册属补种、与在册文竹 A. setaceus（4 辑）同属不同种 | 植物界 | 被子植物门 Angiospermae | 单子叶植物 Liliopsida | 天门冬目 Asparagales | 天门冬科 | Asparagus | 全档 | 含旧龙舌兰科／龙血树属／虎尾兰属／风信子
 980 | 第98辑·10 | 白蔹 | bái liàn | Ampelopsis japonica（白蔹根／山地瓜口径并列） | 蛇葡萄属、新增 1 属、葡萄科在册科内新属、别名山地瓜与五爪藤 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 葡萄目 Vitales | 葡萄科 | Ampelopsis | 全档 | 蔷薇类基部独立目
+981 | 第99辑·1 | 檀香紫檀 | tán xiāng zǐ tán | Pterocarpus santalinus（紫檀／小叶紫檀口径并列） | 紫檀属、新增 1 属、豆科在册科内新属、主题库第 64 辑「紫檀」商品名改具体种落位 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Pterocarpus | 全档 | 
+982 | 第99辑·2 | 降香黄檀 | jiàng xiāng huáng tán | Dalbergia odorifera（黄花梨／海南黄花梨／降香口径并列） | 黄檀属、新增 1 属、豆科在册科内新属、主题库第 64 辑「黄花梨」商品名改具体种落位 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Dalbergia | 全档 | 
+983 | 第99辑·3 | 印度紫檀 | yìn dù zǐ tán | Pterocarpus indicus（花梨类／安达曼红木口径并列） | 紫檀属本辑同属补种、与檀香紫檀 P. santalinus 同属不同种 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 豆目 Fabales | 豆科 | Pterocarpus | 全档 | 
+984 | 第99辑·4 | 麻栎 | má lì | Quercus acutissima（栎／橡树／柞栎口径并列） | 栎属在册属补种、与在册栓皮栎 Q. variabilis（50 辑）、青冈（50 辑）同属不同种 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 壳斗科 | Quercus | 全档 | 
+985 | 第99辑·5 | 纸皮桦 | zhǐ pí huà | Betula papyrifera（纸桦／北美白桦／独木舟桦口径并列） | 桦木属在册属补种、与在册白桦 B. platyphylla（50 辑）、矮桦同属不同种 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 壳斗目 Fagales | 桦木科 | Betula | 全档 | 
+986 | 第99辑·6 | 柚木 | yòu mù | Tectona grandis（旧马鞭草科 Verbenaceae／今唇形科口径并列） | 柚木属、新增 1 属、唇形科在册科内新属、第 97／98 辑家长页「柚木叶背星状毛」前瞻引用本辑补正 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 唇形目 Lamiales | 唇形科 | Tectona | 全档 | 
+987 | 第99辑·7 | 乌木 | wū mù | Diospyros ebenum（乌木／黑檀／乌文木口径并列） | 柿属在册属补种、与在册柿、金弹子（90 辑）、老鸦柿（90 辑）同属不同种 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 杜鹃花目 Ericales | 柿科 | Diospyros | 全档 | 
+988 | 第99辑·8 | 轻木 | qīng mù | Ochroma pyramidale（巴沙木／轻木／巴尔沙口径并列；旧木棉科并入锦葵科） | 轻木属、新增 1 属、锦葵科在册科内新属、旧木棉科口径并列 | 植物界 | 被子植物门 Angiospermae | 真双子叶植物 Rosopsida | 锦葵目 Malvales | 锦葵科 | Ochroma | 全档 | 旧梧桐科／木棉科并入
+989 | 第99辑·9 | 白皮松 | bái pí sōng | Pinus bungeana（白骨松／蛇皮松／虎皮松口径并列） | 松属在册属补种、与在册松树、黑松（90 辑）同属不同种 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 松科 | Pinus | 全档 | 
+990 | 第99辑·10 | 云杉 | yún shān | Picea asperata（粗枝云杉／鳞皮云杉口径并列） | 云杉属、新增 1 属、松科在册科内新属、别名粗枝云杉 | 植物界 | 松柏门 Pinophyta | 松柏纲 Pinopsida | 松柏目 Pinales | 松科 | Picea | 全档 | 
